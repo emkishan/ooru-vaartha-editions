@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "locality": "visakhapatnam",
+ "editions": [
+  {
+   "date": "2026-12-25",
+   "path": "visakhapatnam/2026/2026-12/2026-12-25.json",
+   "brief_count": 29,
+   "corrected": false
+  }
+ ],
+ "held_dates": []
+}
