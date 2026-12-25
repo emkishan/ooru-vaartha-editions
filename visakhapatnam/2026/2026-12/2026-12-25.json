@@ -1,0 +1,679 @@
+{
+ "schema_version": 1,
+ "locality": "visakhapatnam",
+ "edition_date": "2026-12-25",
+ "published_at": "2026-12-25T06:00:00+05:30",
+ "briefs": [
+  {
+   "id": "2026-12-25-001",
+   "category": "sanitation",
+   "tags": [
+    "gvmc"
+   ],
+   "headline": {
+    "en": "No garbage collection today; keep waste at home",
+    "te": "నేడు చెత్త సేకరణ లేదు; వ్యర్థాలు ఇంట్లోనే ఉంచండి"
+   },
+   "body": {
+    "en": "Sanitation workers have a holiday today, Friday 25 December, so door-to-door garbage collection will not happen. GVMC Commissioner Ketan Garg has asked residents to store wet and dry waste at home instead of dumping it on roads or in drains, and to hand it over when collection resumes on Saturday.",
+    "te": "నేడు శుక్రవారం, డిసెంబర్ 25న పారిశుద్ధ్య కార్మికులకు సెలవు కావడంతో ఇంటింటి చెత్త సేకరణ జరగదు. తడి, పొడి వ్యర్థాలను రోడ్లపై లేదా కాలువల్లో వేయకుండా ఇంట్లోనే నిల్వ చేయాలని, శనివారం సేకరణ పునఃప్రారంభమైనప్పుడు అప్పగించాలని GVMC కమిషనర్ కేతన్ గార్గ్ కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-001.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo: public waste-segregation bins.",
+     "te": "ప్రాతినిధ్య చిత్రం: ప్రజా వ్యర్థాల వేరుచేసే డబ్బాలు."
+    },
+    "credit": "MaplesyrupSushi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-002",
+   "category": "water",
+   "tags": [
+    "madhavadhara"
+   ],
+   "headline": {
+    "en": "New water pipeline bursts at Madhavadhara; third burst on the project",
+    "te": "మాధవధారలో కొత్త నీటి పైప్‌లైన్ పగిలింది; ప్రాజెక్టులో ఇది మూడోసారి"
+   },
+   "body": {
+    "en": "A newly laid drinking-water pipeline burst at Madhavadhara–Muralinagar on Thursday, gouging a pit in the road, flooding nearby houses and shops, and injuring a woman who was taken to hospital. The line is part of the ADB-funded 24×7 water-supply project; papers report this is the third burst and question whether the project was inaugurated before works were complete. GVMC officials inspected the site, ordered immediate repairs and alternative drinking-water supply, and assured support to the injured woman's family. Residents have asked for pressure-testing of the line.",
+    "te": "గురువారం మాధవధార–మురళీనగర్ వద్ద కొత్తగా వేసిన తాగునీటి పైప్‌లైన్ పగలడంతో రోడ్డులో గుంత ఏర్పడి, సమీప ఇళ్లు, దుకాణాల్లోకి నీరు చేరింది; ఒక మహిళ గాయపడి ఆసుపత్రిలో చేరారు. ADB నిధులతో చేపట్టిన 24×7 నీటి సరఫరా ప్రాజెక్టులో ఇది మూడో పేలుడు అని, పనులు పూర్తికాకముందే ప్రాజెక్టు ప్రారంభించారా అని పత్రికలు ప్రశ్నిస్తున్నాయి. GVMC అధికారులు పరిశీలించి, వెంటనే మరమ్మతులు, ప్రత్యామ్నాయ నీటి సరఫరా చేయాలని ఆదేశించారు; గాయపడిన మహిళ కుటుంబానికి మద్దతు హామీ ఇచ్చారు. పైప్‌లైన్‌కు ప్రెషర్ టెస్టింగ్ చేయాలని నివాసితులు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-002.svg",
+    "kind": "illustration",
+    "caption": {
+     "en": "Illustration — not a photograph of the incident.",
+     "te": "చిత్రీకరణ — ఘటన ఫోటో కాదు."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2026-12-25-003",
+   "category": "education",
+   "tags": [
+    "dsc"
+   ],
+   "headline": {
+    "en": "DSC teacher exams begin tomorrow; 11,783 candidates in Vizag district",
+    "te": "రేపటి నుంచి DSC ఉపాధ్యాయ పరీక్షలు; విశాఖ జిల్లాలో 11,783 మంది అభ్యర్థులు"
+   },
+   "body": {
+    "en": "DSC teacher-recruitment exams run from 26 December to 9 January. In Visakhapatnam district, 11,783 candidates will appear at eight centres, in two shifts a day. The Collector has directed officials to conduct the exams transparently with police bandobast at centres and no disruption for candidates.",
+    "te": "DSC ఉపాధ్యాయ నియామక పరీక్షలు డిసెంబర్ 26 నుంచి జనవరి 9 వరకు జరుగుతాయి. విశాఖపట్నం జిల్లాలో ఎనిమిది కేంద్రాల్లో 11,783 మంది అభ్యర్థులు రోజుకు రెండు షిఫ్టుల్లో పరీక్ష రాస్తారు. పారదర్శకంగా, పోలీసు బందోబస్తుతో, అభ్యర్థులకు ఇబ్బంది లేకుండా పరీక్షలు నిర్వహించాలని కలెక్టర్ అధికారులను ఆదేశించారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-003.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo: candidates outside an examination centre.",
+     "te": "ప్రాతినిధ్య చిత్రం: పరీక్షా కేంద్రం వెలుపల అభ్యర్థులు."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-25-004",
+   "category": "welfare",
+   "tags": [
+    "pensions"
+   ],
+   "headline": {
+    "en": "Social pensions a day early, on 31 December",
+    "te": "సామాజిక పింఛన్లు ఒక రోజు ముందుగా, డిసెంబర్ 31నే"
+   },
+   "body": {
+    "en": "NTR Bharosa social-security pensions for January will be distributed a day early, on 31 December from 8 a.m., since 1 January is a holiday. About ₹2,679 crore has been released statewide, including pensions for newly sanctioned beneficiaries. Distribution is through ward and village secretariats, with staff reaching beneficiaries at home. A pilot to credit pensions directly to bank accounts is running in Bheemunipatnam.",
+    "te": "జనవరి నెల NTR భరోసా సామాజిక పింఛన్లు జనవరి 1 సెలవు కావడంతో ఒక రోజు ముందుగా డిసెంబర్ 31 ఉదయం 8 గంటల నుంచి పంపిణీ చేస్తారు. రాష్ట్రవ్యాప్తంగా సుమారు ₹2,679 కోట్లు విడుదలయ్యాయి. వార్డు, గ్రామ సచివాలయాల ద్వారా, లబ్ధిదారుల ఇళ్ల వద్దే పంపిణీ జరుగుతుంది. భీమునిపట్నంలో పింఛన్ నేరుగా బ్యాంకు ఖాతాల్లో జమ చేసే ప్రయోగం కూడా నడుస్తోంది."
+   },
+   "image": {
+    "file": "images/2026-12-25-004.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jahnvi Verma, Pexels"
+   }
+  },
+  {
+   "id": "2026-12-25-005",
+   "category": "transport",
+   "tags": [
+    "sankranti",
+    "apsrtc"
+   ],
+   "headline": {
+    "en": "Sankranti travel: 7,554 special buses, special trains via Vizag",
+    "te": "సంక్రాంతి ప్రయాణం: 7,554 ప్రత్యేక బస్సులు, విశాఖ మీదుగా ప్రత్యేక రైళ్లు"
+   },
+   "body": {
+    "en": "APSRTC will run 7,554 special bus services for the Sankranti rush at regular fares with no festival surcharge; advance booking is open. Special trains include Visakhapatnam–Nanded services (07671/07672) and Secunderabad–Saharsa specials passing through the region in January. Passengers are asked to check schedules before travelling.",
+    "te": "సంక్రాంతి రద్దీ కోసం APSRTC 7,554 ప్రత్యేక బస్సు సర్వీసులు సాధారణ ఛార్జీలకే, పండుగ అదనపు ఛార్జీ లేకుండా నడుపుతుంది; ముందస్తు బుకింగ్ ప్రారంభమైంది. విశాఖపట్నం–నాందేడ్ (07671/07672) సహా ప్రత్యేక రైళ్లు కూడా ఉన్నాయి. ప్రయాణానికి ముందు షెడ్యూల్ చూసుకోవాలని ప్రయాణికులను కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-005.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo: a public bus.",
+     "te": "ప్రాతినిధ్య చిత్రం: ప్రజా బస్సు."
+    },
+    "credit": "Trishik Bose, Pexels"
+   }
+  },
+  {
+   "id": "2026-12-25-006",
+   "category": "jobs",
+   "tags": [
+    "anakapalli"
+   ],
+   "headline": {
+    "en": "Two giant data centres cleared for Anakapalli; thousands of jobs expected",
+    "te": "అనకాపల్లిలో రెండు భారీ డేటా సెంటర్లకు ఆమోదం; వేలాది ఉద్యోగాల అంచనా"
+   },
+   "body": {
+    "en": "The state cabinet has cleared two 1,800 MW hyperscale data-centre campuses at Rambilli and Thutipala in Anakapalli district, on about 550 acres, as part of an investment package reported at over ₹1 lakh crore. The projects are expected to create about 3,120 direct and 4,700 indirect jobs. A state rare-earth development corporation was also approved.",
+    "te": "అనకాపల్లి జిల్లా రాంబిల్లి, తుటిపాలలో సుమారు 550 ఎకరాల్లో రెండు 1,800 MW హైపర్‌స్కేల్ డేటా సెంటర్ క్యాంపస్‌లకు రాష్ట్ర మంత్రివర్గం ఆమోదం తెలిపింది; మొత్తం పెట్టుబడుల ప్యాకేజీ లక్ష కోట్ల రూపాయలకు పైగా అని నివేదించారు. సుమారు 3,120 ప్రత్యక్ష, 4,700 పరోక్ష ఉద్యోగాలు వస్తాయని అంచనా. రాష్ట్ర రేర్ ఎర్త్ అభివృద్ధి సంస్థ ఏర్పాటుకు కూడా ఆమోదం లభించింది."
+   },
+   "image": {
+    "file": "images/2026-12-25-006.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Server racks inside a data centre. Representative photo.",
+     "te": "డేటా సెంటర్‌లో సర్వర్ రాక్‌లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Robert Scoble, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-25-007",
+   "category": "transport",
+   "tags": [
+    "maddilapalem"
+   ],
+   "headline": {
+    "en": "City bus services cut at Maddilapalem; 30 electric buses promised by 10 January",
+    "te": "మద్దిలపాలెంలో నగర బస్సు సర్వీసులు తగ్గాయి; జనవరి 10 నాటికి 30 ఎలక్ట్రిక్ బస్సుల హామీ"
+   },
+   "body": {
+    "en": "Passengers at Maddilapalem RTC complex say many city services have been cut or reduced, leaving students, employees and women passengers waiting long and forced into autos. RTC officials say 30 new electric buses will arrive by 10 January and services will be restored on routes where demand is high.",
+    "te": "మద్దిలపాలెం RTC కాంప్లెక్స్ వద్ద అనేక నగర సర్వీసులు తగ్గించడంతో విద్యార్థులు, ఉద్యోగులు, మహిళా ప్రయాణికులు ఎక్కువసేపు వేచి ఉండి ఆటోలను ఆశ్రయించాల్సి వస్తోందని ప్రయాణికులు చెబుతున్నారు. జనవరి 10 నాటికి 30 కొత్త ఎలక్ట్రిక్ బస్సులు వస్తాయని, డిమాండ్ ఉన్న మార్గాల్లో సర్వీసులు పునరుద్ధరిస్తామని RTC అధికారులు తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-007.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Passengers waiting for a bus in Hyderabad. Representative photo.",
+     "te": "హైదరాబాద్‌లో బస్సు కోసం ఎదురుచూస్తున్న ప్రయాణికులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "ReDHumus.Org Abonamos el cambio, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-25-008",
+   "category": "transport",
+   "tags": [
+    "simhachalam"
+   ],
+   "headline": {
+    "en": "Simhachalam station rebuilt and ready, but inauguration still pending",
+    "te": "సింహాచలం స్టేషన్ పునర్నిర్మాణం పూర్తి, ప్రారంభోత్సవం మాత్రం పెండింగ్"
+   },
+   "body": {
+    "en": "Simhachalam railway station, redeveloped under the Amrit Bharat scheme for about ₹19.98 crore with a waiting hall, lifts, parking, digital boards and CCTV, is ready — but its formal inauguration is still pending. About 5,000 passengers use the station daily; locals want it opened for full use immediately.",
+    "te": "అమృత్ భారత్ పథకంలో సుమారు ₹19.98 కోట్లతో వేచి ఉండే హాలు, లిఫ్టులు, పార్కింగ్, డిజిటల్ బోర్డులు, CCTVతో పునర్నిర్మించిన సింహాచలం రైల్వే స్టేషన్ సిద్ధంగా ఉంది; అధికారిక ప్రారంభోత్సవం మాత్రం ఇంకా పెండింగ్‌లో ఉంది. రోజుకు సుమారు 5,000 మంది ప్రయాణికులు వాడే ఈ స్టేషన్‌ను వెంటనే పూర్తి స్థాయిలో ప్రారంభించాలని స్థానికులు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-008.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Visakhapatnam Junction railway station. Representative photo.",
+     "te": "విశాఖపట్నం జంక్షన్ రైల్వే స్టేషన్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-009",
+   "category": "civic-works",
+   "tags": [
+    "vmrda"
+   ],
+   "headline": {
+    "en": "Stalled 'wonder' projects: science museum, planetarium, history park",
+    "te": "నిలిచిపోయిన 'అద్భుత' ప్రాజెక్టులు: సైన్స్ మ్యూజియం, ప్లానిటోరియం, హిస్టరీ పార్క్"
+   },
+   "body": {
+    "en": "Several VMRDA tourism and science projects announced years ago remain stalled: the Science Museum is incomplete after initial works, the Kailasagiri planetarium estimate rose to about ₹97 crore and stopped, and the Kapuluppada History Park is stuck at the report and funding stage. Citizens are asking the government to either complete them or say clearly what happens next.",
+    "te": "ఏళ్ల క్రితం ప్రకటించిన VMRDA పర్యాటక, విజ్ఞాన ప్రాజెక్టులు పలువు నిలిచిపోయాయి: సైన్స్ మ్యూజియం ప్రాథమిక పనుల తర్వాత అసంపూర్తిగా ఉంది, కైలాసగిరి ప్లానిటోరియం అంచనా సుమారు ₹97 కోట్లకు పెరిగి ఆగిపోయింది, కాపులుప్పాడ హిస్టరీ పార్క్ నివేదిక, నిధుల దశలోనే ఉంది. వీటిని పూర్తి చేయాలని లేదా తదుపరి ఏమిటో స్పష్టంగా చెప్పాలని పౌరులు ప్రభుత్వాన్ని కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-009.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Guwahati Planetarium. Representative photo.",
+     "te": "గువాహటి ప్లానెటోరియం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Vikramjit Kakati, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-010",
+   "category": "civic-works",
+   "tags": [
+    "vepagunta"
+   ],
+   "headline": {
+    "en": "VMRDA housing project at Vepagunta put on hold",
+    "te": "వేపగుంటలో VMRDA గృహ ప్రాజెక్టుకు బ్రేక్"
+   },
+   "body": {
+    "en": "VMRDA's affordable gated-community housing project at Vepagunta/Madhurawada has been put on hold for six months on government instruction, with a decision to hand it over in PPP mode. The project, of roughly 800–1,600 flats, has faced single-bid criticism and a court stay. Buyers and residents are waiting for clarity.",
+    "te": "వేపగుంట/మధురవాడలో VMRDA చేపట్టిన సరసమైన గేటెడ్ కమ్యూనిటీ గృహ ప్రాజెక్టును ప్రభుత్వ ఆదేశంతో ఆరు నెలలు నిలిపివేశారు; PPP విధానంలో అప్పగించాలని నిర్ణయించారు. సుమారు 800–1,600 ఫ్లాట్ల ఈ ప్రాజెక్టుపై ఏకైక బిడ్ విమర్శలు, కోర్టు స్టే కూడా ఉన్నాయి. కొనుగోలుదారులు, నివాసితులు స్పష్టత కోసం ఎదురుచూస్తున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-010.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "An apartment building under construction in Kolkata. Representative photo.",
+     "te": "కోల్‌కతాలో నిర్మాణంలో ఉన్న అపార్ట్‌మెంట్ భవనం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-25-011",
+   "category": "other",
+   "tags": [
+    "rythu-bazaar"
+   ],
+   "headline": {
+    "en": "Rythu Bazaars overcharging, say shoppers; onion prices ease",
+    "te": "రైతుబజార్లలో అధిక ధరలని కొనుగోలుదారుల ఆరోపణ; ఉల్లి ధరలు తగ్గాయి"
+   },
+   "body": {
+    "en": "Shoppers allege Visakhapatnam's Rythu Bazaars are selling poor-quality vegetables at high prices even as wholesale prices fall, blaming trader collusion and unresponsive officials. Separately, onion prices have eased, with government procurement from farmers begun and onions sold through Rythu Bazaars.",
+    "te": "హోల్‌సేల్ ధరలు తగ్గుతున్నా విశాఖ రైతుబజార్లలో నాసిరకం కూరగాయలు అధిక ధరలకు అమ్ముతున్నారని, వ్యాపారుల కుమ్మక్కు, అధికారుల నిర్లక్ష్యమే కారణమని కొనుగోలుదారులు ఆరోపిస్తున్నారు. మరోవైపు ఉల్లి ధరలు తగ్గాయి; ప్రభుత్వం రైతుల నుంచి కొనుగోలు ప్రారంభించి రైతుబజార్లలో అమ్ముతోంది."
+   },
+   "image": {
+    "file": "images/2026-12-25-011.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Vegetable stalls at a market in Jodhpur. Representative photo.",
+     "te": "జోధ్‌పూర్ మార్కెట్‌లో కూరగాయల దుకాణాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Acred99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-25-012",
+   "category": "welfare",
+   "tags": [
+    "ration"
+   ],
+   "headline": {
+    "en": "Ration changes: cash-transfer pilot in Vizag, 579 rice bags missing at Chodavaram",
+    "te": "రేషన్ మార్పులు: విశాఖలో నగదు బదిలీ ప్రయోగం, చోడవరంలో 579 బియ్యం బస్తాలు మాయం"
+   },
+   "body": {
+    "en": "A pilot in Visakhapatnam district is testing transferring ration-rice money to beneficiaries through Central Bank Digital Currency instead of supply through ration shops; officials are collecting beneficiary details. Meanwhile, vigilance officials found 579 bags of PDS rice missing from the Chodavaram civil-supplies godown; the godown in-charge was suspended and a case registered. Cardholders elsewhere complain of meagre ration and higher toor-dal prices in fair-price shops.",
+    "te": "రేషన్ దుకాణాల ద్వారా బియ్యం బదులు, సెంట్రల్ బ్యాంక్ డిజిటల్ కరెన్సీ ద్వారా లబ్ధిదారులకు నగదు బదిలీ చేసే ప్రయోగం విశాఖ జిల్లాలో నడుస్తోంది; అధికారులు లబ్ధిదారుల వివరాలు సేకరిస్తున్నారు. ఇదిలా ఉండగా చోడవరం పౌర సరఫరాల గోదాంలో 579 బస్తాల PDS బియ్యం మాయమైనట్లు విజిలెన్స్ అధికారులు గుర్తించారు; గోదాం ఇన్‌ఛార్జిని సస్పెండ్ చేసి కేసు నమోదు చేశారు. ఇతర చోట్ల కార్డుదారులు తక్కువ రేషన్, చౌక దుకాణాల్లో కందిపప్పు అధిక ధరలపై ఫిర్యాదు చేస్తున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-012.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "A fair-price (ration) shop board in Telugu. Representative photo.",
+     "te": "చౌక ధరల దుకాణం బోర్డు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Rajasekhar1961, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-013",
+   "category": "water",
+   "tags": [
+    "gajuwaka",
+    "srinagar"
+   ],
+   "headline": {
+    "en": "Stinking tap water in Srinagar, Gajuwaka, for six months",
+    "te": "గాజువాక శ్రీనగర్‌లో ఆరు నెలలుగా కంపుగొడుతున్న కుళాయి నీరు"
+   },
+   "body": {
+    "en": "Residents of Srinagar in the Gajuwaka area say their tap water has been foul-smelling and unfit to drink for about six months, forcing families to buy drinking water. Women residents have repeatedly complained; supply has not improved. They want GVMC to find and fix the source of contamination.",
+    "te": "గాజువాక ప్రాంత శ్రీనగర్ నివాసితులకు సుమారు ఆరు నెలలుగా కుళాయి నీరు దుర్వాసనతో, తాగడానికి పనికిరాకుండా వస్తోందని, కుటుంబాలు డబ్బులు పెట్టి తాగునీరు కొనుక్కోవాల్సి వస్తోందని చెబుతున్నారు. మహిళలు పలుమార్లు ఫిర్యాదు చేసినా సరఫరా మెరుగుపడలేదు. కాలుష్య మూలాన్ని కనుగొని సరిచేయాలని GVMCని కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-013.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Water flowing from a tap. Representative photo.",
+     "te": "కుళాయి నుంచి వస్తున్న నీరు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Vershita yadav, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-014",
+   "category": "civic-works",
+   "tags": [
+    "registration"
+   ],
+   "headline": {
+    "en": "Registration offices slowed by server failures for a week",
+    "te": "వారం రోజులుగా సర్వర్ లోపాలతో నెమ్మదించిన రిజిస్ట్రేషన్ కార్యాలయాలు"
+   },
+   "body": {
+    "en": "Sub-registrar office servers across the district have been malfunctioning for about a week, delaying property registrations, wasting booked slots and forcing users, including the elderly, to queue repeatedly. The problem comes amid debate over outsourcing land-record and registration survey work to private agencies.",
+    "te": "జిల్లావ్యాప్తంగా సబ్‌రిజిస్ట్రార్ కార్యాలయాల సర్వర్లు సుమారు వారం రోజులుగా సరిగా పనిచేయక, ఆస్తి రిజిస్ట్రేషన్లు ఆలస్యమవుతున్నాయి; బుక్ చేసిన స్లాట్లు వృథా అయి, వృద్ధులతో సహా ప్రజలు పదేపదే క్యూలో నిలబడాల్సి వస్తోంది. భూ రికార్డులు, రిజిస్ట్రేషన్ సర్వే పనులను ప్రైవేటు సంస్థలకు అప్పగించడంపై చర్చ నడుస్తున్న సమయంలోనే ఈ సమస్య వచ్చింది."
+   },
+   "image": {
+    "file": "images/2026-12-25-014.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "A sub-registrar office at Thiruporur. Representative photo.",
+     "te": "తిరుపోరూర్‌లో సబ్‌రిజిస్ట్రార్ కార్యాలయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-015",
+   "category": "civic-works",
+   "tags": [
+    "jagadamba",
+    "one-town"
+   ],
+   "headline": {
+    "en": "Illegal parking at Jagadamba, illegal buildings in One Town",
+    "te": "జగదాంబలో అక్రమ పార్కింగ్, వన్‌టౌన్‌లో అక్రమ నిర్మాణాలు"
+   },
+   "body": {
+    "en": "An unauthorised paid-parking racket at Jagadamba junction is allegedly collecting about ₹3,000 a day and obstructing traffic, angering the public. In One Town, builders are accused of unauthorised constructions in violation of norms, with officials looking the other way and buyers left cheated. Residents in both areas demand action.",
+    "te": "జగదాంబ జంక్షన్‌లో అనుమతి లేని పార్కింగ్ దందా రోజుకు సుమారు ₹3,000 వసూలు చేస్తూ ట్రాఫిక్‌కు అడ్డుపడుతోందని ప్రజలు ఆగ్రహిస్తున్నారు. వన్‌టౌన్‌లో నిబంధనలు ఉల్లంఘించి బిల్డర్లు అక్రమ నిర్మాణాలు చేస్తున్నారని, అధికారులు చూసీచూడనట్లు ఉంటున్నారని, కొనుగోలుదారులు మోసపోతున్నారని ఆరోపణలు ఉన్నాయి. రెండు ప్రాంతాల నివాసితులు చర్యలు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-015.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Cars parked along a street in Indore. Representative photo.",
+     "te": "ఇండోర్‌లో రోడ్డు పక్కన నిలిపిన కార్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Ashish Choudhary, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2026-12-25-016",
+   "category": "safety",
+   "tags": [
+    "kasinkota",
+    "nh-16"
+   ],
+   "headline": {
+    "en": "Lorry hits auto on NH-16 at Kasinkota; two workers dead, five injured",
+    "te": "కసింకోట NH-16పై ఆటోను ఢీకొట్టిన లారీ; ఇద్దరు కార్మికుల మృతి, ఐదుగురికి గాయాలు"
+   },
+   "body": {
+    "en": "A speeding lorry hit an auto carrying seven workers near Jammulapalem bridge at Kasinkota on NH-16 on Thursday. Two workers died and five were injured and taken to hospital, the seriously injured to KGH in Visakhapatnam. Police registered a case and urged speed control on the highway.",
+    "te": "గురువారం కసింకోట జమ్ములపాలెం వంతెన సమీపంలో NH-16పై ఏడుగురు కార్మికులతో వెళ్తున్న ఆటోను వేగంగా వచ్చిన లారీ ఢీకొట్టింది. ఇద్దరు కార్మికులు మృతి చెందగా, ఐదుగురు గాయపడి ఆసుపత్రిలో చేరారు; తీవ్రంగా గాయపడినవారిని విశాఖ KGHకు తరలించారు. పోలీసులు కేసు నమోదు చేసి, జాతీయ రహదారిపై వేగ నియంత్రణ పాటించాలని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-016.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "A lorry on a highway near Hyderabad. Representative photo.",
+     "te": "హైదరాబాద్ సమీపంలో రహదారిపై లారీ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Wasiul Bahar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-017",
+   "category": "safety",
+   "tags": [
+    "acb"
+   ],
+   "headline": {
+    "en": "VRO caught taking ₹15,000 bribe for land passbook work",
+    "te": "భూ పాస్‌బుక్ పని కోసం ₹15,000 లంచం తీసుకుంటూ పట్టుబడ్డ VRO"
+   },
+   "body": {
+    "en": "Anti-Corruption Bureau officials caught a village revenue officer at G. Kothapalli secretariat red-handed while taking ₹15,000 for land passbook work. He had allegedly demanded ₹1 lakh and settled for ₹40,000, of which this was the first instalment. A case was registered and records seized.",
+    "te": "జి.కొత్తపల్లి సచివాలయంలో భూ పాస్‌బుక్ పని కోసం ₹15,000 లంచం తీసుకుంటున్న గ్రామ రెవెన్యూ అధికారిని అవినీతి నిరోధక శాఖ అధికారులు పట్టుకున్నారు. ముందు లక్ష రూపాయలు డిమాండ్ చేసి, ₹40,000కు ఒప్పందం కుదుర్చుకున్నారని, ఇది మొదటి వాయిదా అని ఆరోపణ. కేసు నమోదు చేసి రికార్డులు స్వాధీనం చేసుకున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-017.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Indian ₹100 banknotes held in a hand. Representative photo.",
+     "te": "చేతిలో ఉన్న ₹100 నోట్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sourabh Jatav, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2026-12-25-018",
+   "category": "safety",
+   "tags": [
+    "narava"
+   ],
+   "headline": {
+    "en": "New police outpost and library open at Narava",
+    "te": "నరవలో కొత్త పోలీసు అవుట్‌పోస్టు, లైబ్రరీ ప్రారంభం"
+   },
+   "body": {
+    "en": "A new police outpost, with a library for local youth, has opened at Narava. Residents earlier had to travel about 13 km to Pendurthi police station. The Police Commissioner said staff will be available round the clock to cut response time for local grievances.",
+    "te": "నరవలో స్థానిక యువత కోసం లైబ్రరీతో కూడిన కొత్త పోలీసు అవుట్‌పోస్టు ప్రారంభమైంది. ఇంతకుముందు నివాసితులు సుమారు 13 కి.మీ. దూరంలోని పెందుర్తి పోలీస్ స్టేషన్‌కు వెళ్లాల్సి వచ్చేది. స్థానిక సమస్యలకు వేగంగా స్పందించేందుకు సిబ్బంది 24 గంటలు అందుబాటులో ఉంటారని పోలీస్ కమిషనర్ తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-018.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "James Street police station, Hyderabad. Representative photo.",
+     "te": "హైదరాబాద్‌లోని జేమ్స్ స్ట్రీట్ పోలీస్ స్టేషన్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-019",
+   "category": "civic-works",
+   "tags": [
+    "ward-16"
+   ],
+   "headline": {
+    "en": "Ward 16 gets ₹77.72 lakh road and drain works",
+    "te": "16వ వార్డుకు ₹77.72 లక్షల రోడ్డు, కాలువ పనులు"
+   },
+   "body": {
+    "en": "Foundation has been laid for cement road and drain works worth ₹77.72 lakh in GVMC Ward 16 (Srikrishnapuram/Arilova area), a long-pending demand of residents. Officials said all streets in the locality will get drains under the works.",
+    "te": "GVMC 16వ వార్డు (శ్రీకృష్ణాపురం/అరిలోవ ప్రాంతం)లో నివాసితుల చిరకాల డిమాండ్ అయిన ₹77.72 లక్షల సిమెంట్ రోడ్డు, కాలువ పనులకు శంకుస్థాపన జరిగింది. ఈ పనుల్లో ప్రాంతంలోని అన్ని వీధులకు కాలువలు వేస్తామని అధికారులు తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-019.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Flyover construction on Sinhgad Road, Pune. Representative photo.",
+     "te": "పుణెలో ఫ్లైఓవర్ నిర్మాణ పనులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "DesiBoy101, CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-020",
+   "category": "health",
+   "tags": [
+    "baby-kits"
+   ],
+   "headline": {
+    "en": "NTR Baby Kits restart tomorrow; 200 kits for Vizag district",
+    "te": "రేపటి నుంచి NTR బేబీ కిట్లు పునఃప్రారంభం; విశాఖ జిల్లాకు 200 కిట్లు"
+   },
+   "body": {
+    "en": "NTR Baby Kits — 14 essential items for newborns and mothers at government hospitals — restart from 26 December, to be handed over at discharge. Visakhapatnam district receives 200 kits in the first phase, including for KGH and VGH.",
+    "te": "ప్రభుత్వ ఆసుపత్రుల్లో నవజాత శిశువులు, తల్లుల కోసం 14 అవసరమైన వస్తువులతో కూడిన NTR బేబీ కిట్లు డిసెంబర్ 26 నుంచి పునఃప్రారంభమవుతాయి; డిశ్చార్జి సమయంలో అందజేస్తారు. మొదటి దశలో విశాఖపట్నం జిల్లాకు KGH, VGHతో సహా 200 కిట్లు వస్తాయి."
+   },
+   "image": {
+    "file": "images/2026-12-25-020.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "A mother with her newborn in Odisha. Representative photo.",
+     "te": "ఒడిశాలో నవజాత శిశువుతో తల్లి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pippa Ranger/Department for International Development, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-25-021",
+   "category": "health",
+   "tags": [
+    "railway"
+   ],
+   "headline": {
+    "en": "Demand for a full railway hospital in Visakhapatnam",
+    "te": "విశాఖలో పూర్తి స్థాయి రైల్వే ఆసుపత్రి ఏర్పాటు చేయాలని డిమాండ్"
+   },
+   "body": {
+    "en": "Visakhapatnam's MP has written to the Railway Minister seeking a full-fledged zonal railway hospital in the city for South Coast Railway staff and pensioners — about 80,000 employees and 1.10 lakh pensioner families are cited — saying the existing divisional hospital is inadequate.",
+    "te": "సౌత్ కోస్ట్ రైల్వే సిబ్బంది, పింఛన్‌దారుల కోసం నగరంలో పూర్తి స్థాయి జోనల్ రైల్వే ఆసుపత్రి ఏర్పాటు చేయాలని విశాఖ ఎంపీ రైల్వే మంత్రికి లేఖ రాశారు. సుమారు 80,000 మంది ఉద్యోగులు, 1.10 లక్షల పింఛన్ కుటుంబాలు ఉన్నాయని, ప్రస్తుత డివిజనల్ ఆసుపత్రి సరిపోదని ఆయన పేర్కొన్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-25-021.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Entrance to a subdivisional hospital at Kamakhyanagar. Representative photo.",
+     "te": "కామాఖ్యానగర్‌లో ఆసుపత్రి ప్రవేశద్వారం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-25-022",
+   "category": "events",
+   "tags": [
+    "visakha-utsav"
+   ],
+   "headline": {
+    "en": "Visakha Utsav 1–3 January; Beach Road to be a festival street",
+    "te": "విశాఖ ఉత్సవ్ జనవరి 1–3; బీచ్ రోడ్డు ఫెస్టివల్ స్ట్రీట్‌గా"
+   },
+   "body": {
+    "en": "Visakha Utsav will be held from 1 to 3 January, centred on RK Beach, with Beach Road as a no-vehicle festival street: concerts, water sports, hot-air balloons, food stalls, beach sports and a flower show. Events are also planned at Rushikonda, Gokul Park, City Central Park and Bheemili.",
+    "te": "విశాఖ ఉత్సవ్ జనవరి 1 నుంచి 3 వరకు RK బీచ్ కేంద్రంగా జరుగుతుంది; బీచ్ రోడ్డు వాహనాలు లేని ఫెస్టివల్ స్ట్రీట్‌గా మారుతుంది: సంగీత కచేరీలు, వాటర్ స్పోర్ట్స్, హాట్ ఎయిర్ బెలూన్లు, ఆహార స్టాళ్లు, బీచ్ క్రీడలు, పుష్ప ప్రదర్శన ఉంటాయి. రుషికొండ, గోకుల్ పార్క్, సిటీ సెంట్రల్ పార్క్, భీమిలిలో కూడా కార్యక్రమాలు ఉన్నాయి."
+   },
+   "image": {
+    "file": "images/2026-12-25-022.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Evening crowd at RK Beach, Visakhapatnam. Representative photo.",
+     "te": "విశాఖపట్నం ఆర్కే బీచ్‌లో సాయంత్రం జనం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Udhay7, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-023",
+   "category": "events",
+   "tags": [
+    "rushikonda"
+   ],
+   "headline": {
+    "en": "Rushikonda complex opens to visitors from 27 December",
+    "te": "డిసెంబర్ 27 నుంచి సందర్శకులకు రుషికొండ కాంప్లెక్స్ ప్రారంభం"
+   },
+   "body": {
+    "en": "The Rushikonda complex will open to the public from 27 December, with 400 visitors a day in guided batches of 50, between 10 a.m. and 6 p.m. Tickets are ₹100 for adults and ₹50 for children.",
+    "te": "రుషికొండ కాంప్లెక్స్ డిసెంబర్ 27 నుంచి ప్రజలకు తెరుచుకుంటుంది. రోజుకు 400 మంది సందర్శకులను 50 మంది చొప్పున గైడెడ్ బ్యాచుల్లో ఉదయం 10 నుంచి సాయంత్రం 6 వరకు అనుమతిస్తారు. టిక్కెట్లు పెద్దలకు ₹100, పిల్లలకు ₹50."
+   },
+   "image": {
+    "file": "images/2026-12-25-023.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Rushikonda beach, Visakhapatnam. Representative photo.",
+     "te": "విశాఖపట్నంలోని రుషికొండ బీచ్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-024",
+   "category": "events",
+   "tags": [
+    "organic-mela"
+   ],
+   "headline": {
+    "en": "Organic Mela begins today at Andhra University",
+    "te": "నేటి నుంచి ఆంధ్రా యూనివర్సిటీలో ఆర్గానిక్ మేళా"
+   },
+   "body": {
+    "en": "The seventh Visakha Organic Mela runs 25–28 December at Andhra University Grounds, with over 200 stalls of organic produce, millets, pulses, cold-pressed oils, khadi and eco-products, plus workshops on terrace gardening, composting and organic cooking. Bring your own bags; the venue is plastic-free.",
+    "te": "ఏడో విశాఖ ఆర్గానిక్ మేళా డిసెంబర్ 25–28 మధ్య ఆంధ్రా యూనివర్సిటీ మైదానంలో జరుగుతుంది. 200కు పైగా స్టాళ్లలో సేంద్రీయ ఉత్పత్తులు, చిరుధాన్యాలు, పప్పులు, చల్లగా నొక్కిన నూనెలు, ఖాదీ, పర్యావరణ ఉత్పత్తులు ఉంటాయి; మిద్దె తోట, కంపోస్టింగ్, సేంద్రీయ వంటపై వర్క్‌షాపులు కూడా ఉన్నాయి. సొంత సంచులు తెచ్చుకోవాలి; ప్రాంగణం ప్లాస్టిక్ రహితం."
+   },
+   "image": {
+    "file": "images/2026-12-25-024.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Organic vegetables at a market stall. Representative photo.",
+     "te": "మార్కెట్‌లో సేంద్రీయ కూరగాయలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Compassfoodie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-025",
+   "category": "weather",
+   "tags": [],
+   "headline": {
+    "en": "Clear, dry Christmas day for Vizag",
+    "te": "విశాఖకు స్పష్టమైన, పొడి క్రిస్మస్ రోజు"
+   },
+   "body": {
+    "en": "Friday is forecast clear and dry in Visakhapatnam, around 28°C by day and 18–20°C at night, with no rain or weather warning expected over the next two days.",
+    "te": "శుక్రవారం విశాఖపట్నంలో వాతావరణం స్పష్టంగా, పొడిగా ఉంటుందని, పగలు సుమారు 28°C, రాత్రి 18–20°C ఉంటుందని, రాబోయే రెండు రోజుల్లో వర్షం లేదా వాతావరణ హెచ్చరిక లేదని అంచనా."
+   },
+   "image": {
+    "file": "images/2026-12-25-025.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "The Visakhapatnam coastline. Representative photo.",
+     "te": "విశాఖపట్నం తీరం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Drashokk, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-026",
+   "category": "safety",
+   "tags": [
+    "consumer"
+   ],
+   "headline": {
+    "en": "Stay alert against online frauds, consumer officials warn",
+    "te": "ఆన్‌లైన్ మోసాలపై అప్రమత్తంగా ఉండాలని వినియోగదారుల అధికారుల హెచ్చరిక"
+   },
+   "body": {
+    "en": "District consumer officials used National Consumer Day programmes in Visakhapatnam to warn residents against online shopping fraud and misleading advertisements, and to explain where complaints can be filed. They urged people to check bills and digital-payment records and to approach the consumer commission when refunds or services are denied.",
+    "te": "జాతీయ వినియోగదారుల దినోత్సవ కార్యక్రమాల్లో జిల్లా వినియోగదారుల అధికారులు ఆన్‌లైన్ షాపింగ్ మోసాలు, తప్పుదోవ పట్టించే ప్రకటనలపై విశాఖ నివాసితులను హెచ్చరించారు. బిల్లులు, డిజిటల్ చెల్లింపు రికార్డులు సరిచూసుకోవాలని, రీఫండ్ లేదా సేవ నిరాకరించినప్పుడు వినియోగదారుల కమిషన్‌ను ఆశ్రయించాలని సూచించారు."
+   }
+  },
+  {
+   "id": "2026-12-25-027",
+   "category": "health",
+   "tags": [
+    "hospitals"
+   ],
+   "headline": {
+    "en": "100-bed multi-specialty hospital planned for every constituency",
+    "te": "ప్రతి నియోజకవర్గంలో 100 పడకల మల్టీ స్పెషాలిటీ ఆసుపత్రి ప్రణాళిక"
+   },
+   "body": {
+    "en": "The state government plans one 100-bed multi-specialty hospital in every Assembly constituency, with priority to 63 backward constituencies. Officials have been asked to prepare policy proposals and to expedite digital health cards for NTR Vaidya Seva beneficiaries.",
+    "te": "ప్రతి అసెంబ్లీ నియోజకవర్గంలో ఒక 100 పడకల మల్టీ స్పెషాలిటీ ఆసుపత్రిని ఏర్పాటు చేయాలని రాష్ట్ర ప్రభుత్వం ప్రణాళిక చేస్తోంది; 63 వెనుకబడిన నియోజకవర్గాలకు ప్రాధాన్యం ఇస్తారు. విధాన ప్రతిపాదనలు సిద్ధం చేయాలని, NTR వైద్య సేవ లబ్ధిదారులకు డిజిటల్ హెల్త్ కార్డులు వేగవంతం చేయాలని అధికారులను ఆదేశించారు."
+   }
+  },
+  {
+   "id": "2026-12-25-028",
+   "category": "roads",
+   "tags": [
+    "black-spots"
+   ],
+   "headline": {
+    "en": "396 accident black spots identified on AP roads; 21 in Vizag district",
+    "te": "AP రోడ్లపై 396 ప్రమాద బ్లాక్ స్పాట్లు గుర్తింపు; విశాఖ జిల్లాలో 21"
+   },
+   "body": {
+    "en": "Officials have identified about 396 accident black spots on national and R&B roads in Andhra Pradesh, including 21 in Visakhapatnam district and 33 in Anakapalli district, as printed. Rectification works are sanctioned for a set of spots on the Anakapalli–Atchutapuram NH-16 stretch to cut rear-end collisions.",
+    "te": "ఆంధ్రప్రదేశ్‌లో జాతీయ, R&B రోడ్లపై సుమారు 396 ప్రమాద బ్లాక్ స్పాట్లను అధికారులు గుర్తించారు; వాటిలో విశాఖపట్నం జిల్లాలో 21, అనకాపల్లి జిల్లాలో 33 ఉన్నట్లు పత్రిక తెలిపింది. వెనుక నుంచి ఢీకొనే ప్రమాదాలు తగ్గించేందుకు అనకాపల్లి–అచ్యుతాపురం NH-16 మార్గంలో కొన్ని స్పాట్ల సరిదిద్దు పనులకు నిధులు మంజూరయ్యాయి."
+   },
+   "image": {
+    "file": "images/2026-12-25-028.svg",
+    "kind": "photo",
+    "caption": {
+     "en": "Raipur–Visakhapatnam expressway interchange. Representative photo.",
+     "te": "రాయ్‌పూర్–విశాఖపట్నం ఎక్స్‌ప్రెస్‌వే ఇంటర్‌చేంజ్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Saiphani02, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-25-029",
+   "category": "safety",
+   "tags": [
+    "ceir"
+   ],
+   "headline": {
+    "en": "Lost phone traced to Kenya and recovered via CEIR portal",
+    "te": "CEIR పోర్టల్ ద్వారా కెన్యాలో ఉన్న పోగొట్టుకున్న ఫోన్ గుర్తించి తిరిగి తెచ్చారు"
+   },
+   "body": {
+    "en": "Visakhapatnam police traced a lost mobile phone to a person in Kenya through the central CEIR portal and recovered it with the user's cooperation. Police say the portal is helping recover lost and stolen phones; residents who lose a phone should report it on CEIR.",
+    "te": "కేంద్ర CEIR పోర్టల్ ద్వారా పోగొట్టుకున్న మొబైల్ ఫోన్ కెన్యాలోని ఒక వ్యక్తి వద్ద ఉన్నట్లు గుర్తించి, వినియోగదారు సహకారంతో విశాఖ పోలీసులు దానిని తిరిగి తెచ్చారు. పోగొట్టుకున్న, దొంగిలించబడిన ఫోన్లను గుర్తించడంలో ఈ పోర్టల్ ఉపయోగపడుతోందని, ఫోన్ పోయిన వారు CEIRలో నివేదించాలని పోలీసులు తెలిపారు."
+   }
+  }
+ ]
+}
