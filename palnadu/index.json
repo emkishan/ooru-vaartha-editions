@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "locality": "palnadu",
+ "editions": [
+  {
+   "date": "2026-12-27",
+   "path": "palnadu/2026/2026-12/2026-12-27.json",
+   "brief_count": 33,
+   "corrected": false
+  }
+ ],
+ "held_dates": []
+}

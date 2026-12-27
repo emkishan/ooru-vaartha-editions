@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "locality": "chittoor",
+ "editions": [
+  {
+   "date": "2026-12-27",
+   "path": "chittoor/2026/2026-12/2026-12-27.json",
+   "brief_count": 29,
+   "corrected": false
+  }
+ ],
+ "held_dates": []
+}

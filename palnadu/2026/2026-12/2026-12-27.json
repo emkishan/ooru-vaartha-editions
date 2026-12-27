@@ -1,0 +1,774 @@
+{
+ "schema_version": 1,
+ "locality": "palnadu",
+ "edition_date": "2026-12-27",
+ "published_at": "2026-12-27T06:00:00+05:30",
+ "briefs": [
+  {
+   "id": "2026-12-27-001",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "paddy"
+   ],
+   "headline": {
+    "en": "Paddy hoarding crackdown: thousands of bags seized across Palnadu",
+    "te": "పల్నాడులో ధాన్యం నిల్వలపై దాడులు: వేల బస్తాలు సీజ్"
+   },
+   "body": {
+    "en": "Officials seized thousands of bags of illegally stocked paddy in godowns across the district in two days, including about 4,700 bags at Challagundla. Reports say big traders stocked paddy procured from farmers to push up prices. Cases were registered and the seized stock was handed over to civil supplies officials.",
+    "te": "జిల్లాలో రెండు రోజుల్లో గోదాముల్లో అక్రమంగా నిల్వ చేసిన వేలాది ధాన్యం బస్తాలను అధికారులు సీజ్ చేశారు. చల్లగుండ్లలో సుమారు 4,700 బస్తాలు పట్టుబడ్డాయి. రైతుల నుంచి కొన్న ధాన్యాన్ని ధరలు పెంచేందుకు పెద్ద వ్యాపారులు నిల్వ చేశారని నివేదికలు చెబుతున్నాయి. కేసులు నమోదు చేసి సీజ్ చేసిన సరుకును పౌరసరఫరాల అధికారులకు అప్పగించారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-001.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-002",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "baby"
+   ],
+   "headline": {
+    "en": "Baby kits and health checks reach hospitals across Palnadu",
+    "te": "పల్నాడు ఆసుపత్రుల్లో బేబీ కిట్లు, ఆరోగ్య పరీక్షలు"
+   },
+   "body": {
+    "en": "NTR baby kits were distributed to mothers on Saturday at Narasaraopet, Gurajala, Pedakurapadu and other health centres under the Sanjeevani programme. Officials urged pregnant women to use free health checks so illness is found early and said hospital deliveries are safest for mother and child.",
+    "te": "శనివారం నరసరావుపేట, గురజాల, పెదకూరపాడు తదితర ఆరోగ్య కేంద్రాల్లో సంజీవని కార్యక్రమంలో భాగంగా తల్లులకు ఎన్టీఆర్ బేబీ కిట్లు పంపిణీ చేశారు. వ్యాధులు ముందస్తుగా గుర్తించేందుకు గర్భిణులు ఉచిత ఆరోగ్య పరీక్షలు వినియోగించుకోవాలని, తల్లీబిడ్డలకు ఆసుపత్రి ప్రసవాలే సురక్షితమని అధికారులు చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-002.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pippa Ranger/Department for International Development, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-27-003",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "ganja"
+   ],
+   "headline": {
+    "en": "Six youths arrested for selling ganja in Narasaraopet",
+    "te": "నరసరావుపేటలో గంజాయి విక్రయిస్తున్న ఆరుగురు యువకుల అరెస్ట్"
+   },
+   "body": {
+    "en": "Police arrested six youths allegedly selling ganja in Ambedkar Nagar, Narasaraopet, and seized about 1,250 grams. The SP said special surveillance is being kept on drug sales in the district.",
+    "te": "నరసరావుపేట అంబేడ్కర్ నగర్‌లో గంజాయి విక్రయిస్తున్నారనే ఆరోపణలపై ఆరుగురు యువకులను పోలీసులు అరెస్ట్ చేసి సుమారు 1,250 గ్రాములు స్వాధీనం చేసుకున్నారు. జిల్లాలో మత్తు పదార్థాల విక్రయాలపై ప్రత్యేక నిఘా ఉంచామని ఎస్పీ తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-003.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-004",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "pending"
+   ],
+   "headline": {
+    "en": "Police told to speed up disposal of pending cases",
+    "te": "పెండింగ్ కేసుల పరిష్కారం వేగవంతం చేయాలని పోలీసులకు ఆదేశాలు"
+   },
+   "body": {
+    "en": "The district SP directed investigating officers and court-monitoring staff to speed up disposal of pending cases and ensure witnesses attend court on time. Crime control was reviewed at the district police meeting.",
+    "te": "పెండింగ్ కేసుల పరిష్కారాన్ని వేగవంతం చేయాలని, సాక్షులు సమయానికి కోర్టుకు హాజరయ్యేలా చూడాలని జిల్లా ఎస్పీ దర్యాప్తు అధికారులను, కోర్టు పర్యవేక్షణ సిబ్బందిని ఆదేశించారు. జిల్లా పోలీసు సమావేశంలో నేర నియంత్రణను సమీక్షించారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-004.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Syced, CC0"
+   }
+  },
+  {
+   "id": "2026-12-27-005",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "tiger"
+   ],
+   "headline": {
+    "en": "Tiger movement near forest fringe villages; villagers alerted",
+    "te": "అటవీ సరిహద్దు గ్రామాల వైపు పెద్దపులి సంచారం; గ్రామస్తులకు హెచ్చరిక"
+   },
+   "body": {
+    "en": "Forest officials are tracking tiger movement near Achampet and Macherla forest fringe villages through radio collars and pugmarks. Fishermen near Anupu were warned not to venture out, and villagers were asked to stay alert and not panic.",
+    "te": "అచ్చంపేట, మాచర్ల అటవీ సరిహద్దు గ్రామాల సమీపంలో పెద్దపులి సంచారాన్ని అటవీ అధికారులు రేడియో కాలర్లు, పాదముద్రల ద్వారా గమనిస్తున్నారు. అనుపు సమీపంలో మత్స్యకారులు వేటకు వెళ్లవద్దని హెచ్చరించారు. గ్రామస్తులు అప్రమత్తంగా ఉండాలని, భయపడవద్దని కోరారు."
+   }
+  },
+  {
+   "id": "2026-12-27-006",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "sankranti"
+   ],
+   "headline": {
+    "en": "73 special buses for Sankranti from Narasaraopet",
+    "te": "సంక్రాంతికి నరసరావుపేట నుంచి 73 ప్రత్యేక బస్సులు"
+   },
+   "body": {
+    "en": "The RTC will run 73 special buses from Narasaraopet for Sankranti, mainly towards Hyderabad, from January 8. Passengers were advised to reserve in advance as festival demand is expected to be high.",
+    "te": "సంక్రాంతి కోసం నరసరావుపేట నుంచి ప్రధానంగా హైదరాబాద్ వైపు జనవరి 8 నుంచి 73 ప్రత్యేక బస్సులు నడపనున్నట్లు ఆర్టీసీ తెలిపింది. పండుగ రద్దీ ఎక్కువగా ఉంటుందని ప్రయాణికులు ముందస్తు రిజర్వేషన్ చేసుకోవాలని సూచించారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-006.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Trishik Bose, Pexels"
+   }
+  },
+  {
+   "id": "2026-12-27-007",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "homeless"
+   ],
+   "headline": {
+    "en": "Homeless struggle for warm shelter in severe cold",
+    "te": "వణికించే చలిలో నిరాశ్రయులకు వెచ్చని ఆశ్రయం కరువు"
+   },
+   "body": {
+    "en": "Homeless people in Narasaraopet town are struggling to find warm shelter in the severe cold. The existing night shelter can hold only about a hundred people, and locals have urged authorities to arrange more space.",
+    "te": "నరసరావుపేట పట్టణంలో తీవ్ర చలిలో నిరాశ్రయులు వెచ్చని ఆశ్రయం కోసం ఇబ్బంది పడుతున్నారు. ఉన్న రాత్రి ఆశ్రయ కేంద్రంలో సుమారు వంద మందికే చోటు ఉందని, మరింత ఏర్పాటు చేయాలని స్థానికులు అధికారులను కోరారు."
+   }
+  },
+  {
+   "id": "2026-12-27-008",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "toor"
+   ],
+   "headline": {
+    "en": "Poor-quality toor dal sent back; subsidised dal from December 30",
+    "te": "నాణ్యత లేని కందిపప్పు వెనక్కి; డిసెంబర్ 30 నుంచి సబ్సిడీ కందిపప్పు"
+   },
+   "body": {
+    "en": "About 27 metric tonnes of poor-quality toor dal meant for ration supply was sent back from godowns. Separately, subsidised toor dal at Rs 100 a kilo will be supplied through ration shops from December 30.",
+    "te": "రేషన్ సరఫరా కోసం వచ్చిన నాణ్యత లేని సుమారు 27 మెట్రిక్ టన్నుల కందిపప్పును గోదాముల నుంచి వెనక్కి పంపారు. మరోవైపు డిసెంబర్ 30 నుంచి రేషన్ షాపుల ద్వారా కిలో రూ.100కే సబ్సిడీ కందిపప్పు సరఫరా చేయనున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-008.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Rajasekhar1961, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-009",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "society"
+   ],
+   "headline": {
+    "en": "Crop loan interest burden rises for society farmers",
+    "te": "సొసైటీ రైతులపై పంట రుణ వడ్డీ భారం పెరిగింది"
+   },
+   "body": {
+    "en": "Interest on crop loans through cooperative societies has been raised by 0.45 percentage points, adding to the burden on farmers who borrow for the season. Farmers urged that the hike be rolled back.",
+    "te": "సహకార సంఘాల ద్వారా ఇచ్చే పంట రుణాలపై వడ్డీని 0.45 శాతం పాయింట్లు పెంచడంతో సీజన్ కోసం రుణం తీసుకునే రైతులపై భారం పెరిగింది. పెంపును వెనక్కి తీసుకోవాలని రైతులు కోరారు."
+   }
+  },
+  {
+   "id": "2026-12-27-010",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "rural"
+   ],
+   "headline": {
+    "en": "Technical glitches in job attendance cost workers wages",
+    "te": "ఉపాధి హాజరులో సాంకేతిక సమస్యలు; కూలీలకు వేతన నష్టం"
+   },
+   "body": {
+    "en": "Rural employment workers in Chilakaluripet mandal say face-authentication failures and geo-tagging limits in the new mobile attendance system are costing them workdays and wages. Workers demanded the glitches be fixed so wages are paid in full.",
+    "te": "చిలకలూరిపేట మండలంలో ఉపాధి కూలీలు కొత్త మొబైల్ హాజరు విధానంలో ముఖ గుర్తింపు వైఫల్యాలు, జియో-ట్యాగింగ్ పరిమితుల వల్ల పనిదినాలు, వేతనాలు కోల్పోతున్నామని చెబుతున్నారు. సమస్యలు సరిచేసి పూర్తి వేతనం చెల్లించాలని వారు కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-010.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Bianca ciw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-011",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "highway"
+   ],
+   "headline": {
+    "en": "Dark highway stretch near Narasaraopet invites accidents",
+    "te": "నరసరావుపేట సమీపంలో చీకటి హైవే ప్రమాదాలకు ఆహ్వానం"
+   },
+   "body": {
+    "en": "A national highway stretch near Narasaraopet lacks streetlights, and frequent night accidents have been reported. Locals demanded lighting and other safety measures on the stretch.",
+    "te": "నరసరావుపేట సమీపంలోని జాతీయ రహదారి భాగంలో వీధి దీపాలు లేకపోవడంతో రాత్రి వేళ తరచూ ప్రమాదాలు జరుగుతున్నాయి. ఆ భాగంలో దీపాలు, ఇతర భద్రతా చర్యలు ఏర్పాటు చేయాలని స్థానికులు కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-011.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-012",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "village"
+   ],
+   "headline": {
+    "en": "Villages wait for roads, drainage and basic amenities",
+    "te": "రోడ్లు, డ్రైనేజీ, మౌలిక సదుపాయాల కోసం గ్రామాల ఎదురుచూపు"
+   },
+   "body": {
+    "en": "Residents of Kondamodu and nearby villages near Sattenapalli, and several villages around Chilakaluripet and Macherla, say damaged roads, missing drainage and poor amenities make daily travel difficult. They demanded repairs before the festival season.",
+    "te": "సత్తెనపల్లి సమీపంలోని కొండమోడు తదితర గ్రామాలు, చిలకలూరిపేట, మాచర్ల చుట్టూ పలు గ్రామాల ప్రజలు దెబ్బతిన్న రోడ్లు, డ్రైనేజీ లేకపోవడం, మౌలిక సదుపాయాల లోపంతో రోజువారీ ప్రయాణం కష్టమవుతోందని చెబుతున్నారు. పండుగ సీజన్‌కు ముందే మరమ్మతులు చేయాలని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-012.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "DesiBoy101, CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-013",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "sarpanch"
+   ],
+   "headline": {
+    "en": "Sarpanch lays village road with own funds",
+    "te": "సొంత నిధులతో గ్రామ రోడ్డు వేసిన సర్పంచ్"
+   },
+   "body": {
+    "en": "The Manchikallu sarpanch spent about Rs 11 lakh of personal funds to lay a village road after promised funds did not arrive, easing travel for residents.",
+    "te": "వాగ్దానం చేసిన నిధులు రాకపోవడంతో మంచికల్లు సర్పంచ్ సుమారు రూ.11 లక్షల సొంత నిధులతో గ్రామ రోడ్డు వేశారు. దీంతో గ్రామస్తుల ప్రయాణం సులభమైంది."
+   }
+  },
+  {
+   "id": "2026-12-27-014",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "nal"
+   ],
+   "headline": {
+    "en": "Nal Jal Mitras to maintain panchayat drinking water",
+    "te": "పంచాయతీ తాగునీటి నిర్వహణకు నల్ జల్ మిత్రులు"
+   },
+   "body": {
+    "en": "Nal Jal Mitras will be appointed to maintain panchayat drinking-water schemes, roughly one for every 500 households, to attend to repairs and supply problems locally.",
+    "te": "పంచాయతీ తాగునీటి పథకాల నిర్వహణ కోసం సుమారు ప్రతి 500 కుటుంబాలకు ఒకరు చొప్పున నల్ జల్ మిత్రులను నియమించనున్నారు. మరమ్మతులు, సరఫరా సమస్యలను స్థానికంగా పరిష్కరించడం వారి పని."
+   }
+  },
+  {
+   "id": "2026-12-27-015",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "dsc"
+   ],
+   "headline": {
+    "en": "DSC exams begin peacefully at Narasaraopet",
+    "te": "నరసరావుపేటలో ప్రశాంతంగా డీఎస్సీ పరీక్షలు ప్రారంభం"
+   },
+   "body": {
+    "en": "DSC teacher recruitment exams began peacefully at Narasaraopet centres on Saturday, with most allotted candidates attending. Officials said arrangements were in place for the remaining days.",
+    "te": "శనివారం నరసరావుపేట కేంద్రాల్లో డీఎస్సీ ఉపాధ్యాయ నియామక పరీక్షలు ప్రశాంతంగా ప్రారంభమయ్యాయి. కేటాయించిన అభ్యర్థుల్లో ఎక్కువ మంది హాజరయ్యారు. మిగిలిన రోజులకు ఏర్పాట్లు చేశామని అధికారులు తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-015.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-016",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "electoral"
+   ],
+   "headline": {
+    "en": "Electoral roll revision: large deletions in Palnadu",
+    "te": "ఓటరు జాబితా సవరణ: పల్నాడులో భారీగా తొలగింపులు"
+   },
+   "body": {
+    "en": "The special intensive revision of electoral rolls has ended with large deletions in Palnadu, and notices have been issued to many voters to verify their details. Voters who received notices were asked to respond so eligible names are not removed.",
+    "te": "ఓటరు జాబితా ప్రత్యేక సమగ్ర సవరణ పల్నాడులో భారీ తొలగింపులతో ముగిసింది. చాలా మంది ఓటర్లకు వివరాలు ధ్రువీకరించుకోవాలని నోటీసులు జారీ చేశారు. అర్హుల పేర్లు తొలగించకుండా నోటీసు అందినవారు స్పందించాలని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-016.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Election Commission of India, GODL-India"
+   }
+  },
+  {
+   "id": "2026-12-27-017",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "grievance"
+   ],
+   "headline": {
+    "en": "Speedy resolution promised for grievance petitions",
+    "te": "అర్జీలకు సత్వర పరిష్కారం హామీ"
+   },
+   "body": {
+    "en": "Officials received petitions at a special grievance programme at the Palnadu collectorate and directed departments to resolve them quickly, including issues of SC, ST and disabled petitioners.",
+    "te": "పల్నాడు కలెక్టరేట్‌లో ప్రత్యేక గ్రీవెన్స్ కార్యక్రమంలో అధికారులు అర్జీలు స్వీకరించి, ఎస్సీ, ఎస్టీ, దివ్యాంగుల సమస్యలతో సహా వాటిని త్వరగా పరిష్కరించాలని శాఖలను ఆదేశించారు."
+   }
+  },
+  {
+   "id": "2026-12-27-018",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "nutri"
+   ],
+   "headline": {
+    "en": "Home nutri-gardens urged for nutrition and income",
+    "te": "పోషణ, ఆదాయం కోసం ఇంటింటా న్యూట్రీ గార్డెన్లు"
+   },
+   "body": {
+    "en": "Women were urged to grow vegetables in home nutri-gardens for family nutrition and extra income, and inputs were distributed to women groups at Nadendla and Chilakaluripet programmes.",
+    "te": "కుటుంబ పోషణ, అదనపు ఆదాయం కోసం ఇంటింటా న్యూట్రీ గార్డెన్లలో కూరగాయలు పండించాలని మహిళలను కోరారు. నాదెండ్ల, చిలకలూరిపేట కార్యక్రమాల్లో మహిళా సంఘాలకు ఉపకరణాలు పంపిణీ చేశారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-018.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Compassfoodie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-019",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "hospital"
+   ],
+   "headline": {
+    "en": "Kayakalpa team inspects hospital services",
+    "te": "ఆసుపత్రి సేవలపై కాయకల్ప బృందం తనిఖీ"
+   },
+   "body": {
+    "en": "A Kayakalpa assessment team inspected services, records and facilities at the Narasaraopet area hospital and reviewed cleanliness and patient care arrangements.",
+    "te": "నరసరావుపేట ఏరియా ఆసుపత్రిలో సేవలు, రికార్డులు, సదుపాయాలను కాయకల్ప మూల్యాంకన బృందం తనిఖీ చేసి పరిశుభ్రత, రోగుల సంరక్షణ ఏర్పాట్లను సమీక్షించింది."
+   },
+   "image": {
+    "file": "images/2026-12-27-019.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-020",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "bus"
+   ],
+   "headline": {
+    "en": "Jewellery stolen at Narasaraopet bus stand; caution urged",
+    "te": "నరసరావుపేట బస్టాండ్‌లో నగలు చోరీ; జాగ్రత్త అవసరం"
+   },
+   "body": {
+    "en": "Gold ornaments were stolen from a woman at the Narasaraopet RTC bus stand and a police case was registered. Passengers were urged to guard valuables in crowded festival travel.",
+    "te": "నరసరావుపేట ఆర్టీసీ బస్టాండ్‌లో ఓ మహిళ వద్ద బంగారు నగలు చోరీ అయ్యాయి. పోలీసులు కేసు నమోదు చేశారు. పండుగ రద్దీ ప్రయాణాల్లో విలువైన వస్తువులపై జాగ్రత్త వహించాలని ప్రయాణికులను కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-020.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Representative photo.",
+     "te": "ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "ReDHumus.Org Abonamos el cambio, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-27-021",
+   "category": "health",
+   "section": "state",
+   "tags": [
+    "sanjeevani",
+    "health"
+   ],
+   "headline": {
+    "en": "Sanjeevani statewide from January 23: 41 free tests, digital health cards",
+    "te": "జనవరి 23 నుంచి రాష్ట్రవ్యాప్తంగా సంజీవని: 41 ఉచిత పరీక్షలు, డిజిటల్ ఆరోగ్య కార్డులు"
+   },
+   "body": {
+    "en": "Chief Minister N. Chandrababu Naidu announced the Sanjeevani programme will be implemented statewide from January 23, 2027, with 41 types of free health tests, digital health cards and online health records for about 5.30 crore people. Screening aims to identify serious illness among about 71 lakh people and arrange better treatment. Every mother will receive an NTR baby kit worth about Rs 1,400, benefiting about 2.45 lakh newborns a year, the health minister said.",
+    "te": "జనవరి 23, 2027 నుంచి సంజీవని కార్యక్రమాన్ని రాష్ట్రవ్యాప్తంగా అమలు చేస్తామని, సుమారు 5.30 కోట్ల మందికి 41 రకాల ఉచిత ఆరోగ్య పరీక్షలు, డిజిటల్ ఆరోగ్య కార్డులు, ఆన్‌లైన్ ఆరోగ్య రికార్డులు ఉంటాయని ముఖ్యమంత్రి ఎన్. చంద్రబాబు నాయుడు ప్రకటించారు. సుమారు 71 లక్షల మందిలో తీవ్ర అనారోగ్యాన్ని గుర్తించి మెరుగైన చికిత్స ఏర్పాటు చేయడమే లక్ష్యం. ప్రతి తల్లికి సుమారు రూ.1,400 విలువైన ఎన్టీఆర్ బేబీ కిట్ అందుతుందని, ఏటా సుమారు 2.45 లక్షల నవజాత శిశువులకు లబ్ధి చేకూరుతుందని ఆరోగ్య మంత్రి చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-021.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A smartphone showing health apps. Representative photo.",
+     "te": "స్మార్ట్‌ఫోన్‌లో ఆరోగ్య యాప్‌లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Intel Free Press, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-27-022",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "ration",
+    "toor-dal"
+   ],
+   "headline": {
+    "en": "Toor dal at Rs 100 a kilo through ration shops from December 30",
+    "te": "డిసెంబర్ 30 నుంచి రేషన్ దుకాణాల్లో కిలో కందిపప్పు రూ.100"
+   },
+   "body": {
+    "en": "Subsidised toor dal will be sold at Rs 100 per kilo, against about Rs 170 in the open market, through 29,800 ration shops statewide from December 30, Civil Supplies Minister Nadendla Manohar said. About 1.48 crore ration-card families will benefit and about 14,000 metric tonnes are ready; subsidised palm oil will follow, he said.",
+    "te": "బహిరంగ మార్కెట్‌లో సుమారు రూ.170 ఉన్న కందిపప్పును డిసెంబర్ 30 నుంచి రాష్ట్రవ్యాప్తంగా 29,800 రేషన్ దుకాణాల్లో కిలో రూ.100కు విక్రయిస్తామని పౌర సరఫరాల మంత్రి నాదెండ్ల మనోహర్ చెప్పారు. సుమారు 1.48 కోట్ల రేషన్ కార్డు కుటుంబాలకు లబ్ధి చేకూరుతుందని, సుమారు 14,000 మెట్రిక్ టన్నులు సిద్ధంగా ఉన్నాయని, తర్వాత సబ్సిడీ పామాయిల్ వస్తుందని అన్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-022.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A ration shop. Representative photo.",
+     "te": "రేషన్ దుకాణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Rajasekhar1961, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-023",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "dsc",
+    "exams"
+   ],
+   "headline": {
+    "en": "DSC exams for 2,721 teacher posts begin; over 92% attend on day one, till January 9",
+    "te": "2,721 ఉపాధ్యాయ పోస్టులకు డీఎస్సీ పరీక్షలు ప్రారంభం; తొలిరోజు 92%కు పైగా హాజరు, జనవరి 9 వరకు"
+   },
+   "body": {
+    "en": "DSC-2026 teacher recruitment exams for 2,721 posts began peacefully on Saturday, with 92.43 percent attendance in the morning session and 93.10 percent in the afternoon. Computer-based tests in two sessions daily will continue until January 9, with no exam on January 1. Candidates were advised to reach centres an hour early without phones or gadgets.",
+    "te": "2,721 పోస్టులకు డీఎస్సీ-2026 ఉపాధ్యాయ నియామక పరీక్షలు శనివారం ప్రశాంతంగా ప్రారంభమయ్యాయి; ఉదయం సెషన్‌లో 92.43 శాతం, మధ్యాహ్నం సెషన్‌లో 93.10 శాతం హాజరయ్యారు. రోజుకు రెండు సెషన్లలో కంప్యూటర్ ఆధారిత పరీక్షలు జనవరి 9 వరకు కొనసాగుతాయి, జనవరి 1న పరీక్ష లేదు. ఫోన్లు, గాడ్జెట్లు లేకుండా గంట ముందే కేంద్రాలకు చేరుకోవాలని అభ్యర్థులకు సూచించారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-023.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Candidates at an exam centre. Representative photo.",
+     "te": "పరీక్షా కేంద్రంలో అభ్యర్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-024",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "pensions"
+   ],
+   "headline": {
+    "en": "NTR Bharosa pensions a day early on December 31, from 8 a.m. at homes",
+    "te": "డిసెంబర్ 31న రోజు ముందుగా ఎన్టీఆర్ భరోసా పింఛన్లు, ఉదయం 8 నుంచి ఇళ్ల వద్దే"
+   },
+   "body": {
+    "en": "NTR Bharosa pensions will be distributed a day early on December 31 from 8 a.m. as a New Year gift, with Rs 2,679.45 crore released and pensions delivered at homes through village and ward secretariat staff. New pensioners approved in December will also receive pensions from the New Year.",
+    "te": "కొత్త ఏడాది కానుకగా ఎన్టీఆర్ భరోసా పింఛన్లను డిసెంబర్ 31న ఉదయం 8 గంటల నుంచి రోజు ముందుగా పంపిణీ చేస్తారు; రూ.2,679.45 కోట్లు విడుదల చేసి గ్రామ, వార్డు సచివాలయ సిబ్బంది ద్వారా ఇళ్ల వద్దే పింఛన్లు అందజేస్తారు. డిసెంబర్‌లో ఆమోదం పొందిన కొత్త పింఛన్‌దారులకు కూడా కొత్త ఏడాది నుంచి పింఛన్లు అందుతాయి."
+   },
+   "image": {
+    "file": "images/2026-12-27-024.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A government office counter. Representative photo.",
+     "te": "ప్రభుత్వ కార్యాలయ కౌంటర్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-025",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "family-aid"
+   ],
+   "headline": {
+    "en": "Rs 20,000 aid for poor families that lost main earner; apply through secretariats",
+    "te": "ప్రధాన సంపాదకుడిని కోల్పోయిన పేద కుటుంబాలకు రూ.20,000 సహాయం; సచివాలయాల ద్వారా దరఖాస్తు"
+   },
+   "body": {
+    "en": "Poor families that lost their main earner will get one-time assistance of Rs 20,000 credited directly to bank accounts, Minister Kondapalli Srinivas said. The deceased must have been aged 18-60, families of those who died on or after April 1, 2026 may apply through village and ward secretariats, and the 2026-27 target is 10,906 beneficiaries across 28 districts.",
+    "te": "ప్రధాన సంపాదకుడిని కోల్పోయిన పేద కుటుంబాలకు ఒకేసారి రూ.20,000 సహాయం నేరుగా బ్యాంక్ ఖాతాల్లో జమ చేస్తామని మంత్రి కొండపల్లి శ్రీనివాస్ చెప్పారు. మరణించినవారి వయసు 18-60 మధ్య ఉండాలని, 2026 ఏప్రిల్ 1న లేదా తర్వాత మరణించినవారి కుటుంబాలు గ్రామ, వార్డు సచివాలయాల ద్వారా దరఖాస్తు చేసుకోవచ్చని, 2026-27లో 28 జిల్లాల్లో 10,906 మంది లబ్ధిదారులు లక్ష్యమని తెలిపారు."
+   }
+  },
+  {
+   "id": "2026-12-27-026",
+   "category": "jobs",
+   "section": "state",
+   "tags": [
+    "excise",
+    "jobs"
+   ],
+   "headline": {
+    "en": "Notification soon for 400 excise constable posts",
+    "te": "400 ఎక్సైజ్ కానిస్టేబుల్ పోస్టులకు త్వరలో నోటిఫికేషన్"
+   },
+   "body": {
+    "en": "The finance department has approved filling 400 constable posts in the state excise department, including 100 approved earlier, through direct recruitment. The excise department is preparing the notification with details of the recruiting agency, exam pattern, qualifications, age limit and selection process.",
+    "te": "గతంలో ఆమోదించిన 100 పోస్టులతో సహా రాష్ట్ర ఎక్సైజ్ శాఖలో 400 కానిస్టేబుల్ పోస్టులను ప్రత్యక్ష నియామకం ద్వారా భర్తీ చేయడానికి ఆర్థిక శాఖ ఆమోదం తెలిపింది. నియామక సంస్థ, పరీక్ష విధానం, అర్హతలు, వయోపరిమితి, ఎంపిక ప్రక్రియ వివరాలతో ఎక్సైజ్ శాఖ నోటిఫికేషన్ సిద్ధం చేస్తోంది."
+   },
+   "image": {
+    "file": "images/2026-12-27-026.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A police outpost. Representative photo.",
+     "te": "పోలీస్ అవుట్‌పోస్ట్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-027",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "class-10",
+    "exams"
+   ],
+   "headline": {
+    "en": "Mission March 2027: 100-day plan for Class 10 public exams",
+    "te": "మిషన్ మార్చి 2027: పదో తరగతి పబ్లిక్ పరీక్షలకు 100 రోజుల ప్రణాళిక"
+   },
+   "body": {
+    "en": "The school education department launched Mission March-2027, a 100-day plan aiming at 100 percent pass results in Class 10 public exams from March 15 to 31, 2027. It includes special teaching in three student categories, daily slip tests, subject-wise revision, answer scripts evaluated within 24 hours, formative assessment in January and pre-finals in February.",
+    "te": "2027 మార్చి 15 నుంచి 31 వరకు జరిగే పదో తరగతి పబ్లిక్ పరీక్షల్లో 100 శాతం ఉత్తీర్ణత లక్ష్యంగా పాఠశాల విద్యా శాఖ మిషన్ మార్చి-2027 అనే 100 రోజుల ప్రణాళికను ప్రారంభించింది. మూడు విద్యార్థి వర్గాల్లో ప్రత్యేక బోధన, రోజువారీ స్లిప్ టెస్టులు, సబ్జెక్టుల వారీగా పునశ్చరణ, 24 గంటల్లో జవాబు పత్రాల మూల్యాంకనం, జనవరిలో ఫార్మేటివ్ అసెస్‌మెంట్, ఫిబ్రవరిలో ప్రీ-ఫైనల్స్ ఇందులో ఉన్నాయి."
+   },
+   "image": {
+    "file": "images/2026-12-27-027.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students preparing for exams. Representative photo.",
+     "te": "పరీక్షలకు సిద్ధమవుతున్న విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Alison wood, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-028",
+   "category": "weather",
+   "section": "state",
+   "tags": [
+    "fog",
+    "vijayawada-airport",
+    "flights"
+   ],
+   "headline": {
+    "en": "Dense fog delays flights at Vijayawada airport; low pressure expected December 29-30",
+    "te": "దట్టమైన పొగమంచుతో విజయవాడ విమానాశ్రయంలో విమానాలు ఆలస్యం; డిసెంబర్ 29-30న అల్పపీడనం అవకాశం"
+   },
+   "body": {
+    "en": "Dense fog delayed flight operations at Vijayawada (Gannavaram) airport on Saturday, with flights from Delhi, Chennai and Hyderabad arriving late and departing flights held for visibility clearance. Nellore district recorded a low of 8 degrees Celsius, and a low-pressure area is expected around December 29 or 30, bringing rain to the south coast and Rayalaseema.",
+    "te": "శనివారం దట్టమైన పొగమంచుతో విజయవాడ (గన్నవరం) విమానాశ్రయంలో విమాన రాకపోకలు ఆలస్యమయ్యాయి; ఢిల్లీ, చెన్నై, హైదరాబాద్ నుంచి వచ్చే విమానాలు ఆలస్యంగా చేరుకున్నాయి, బయలుదేరే విమానాలను దృశ్యమానత స్పష్టమయ్యే వరకు నిలిపారు. నెల్లూరు జిల్లాలో కనిష్ఠ ఉష్ణోగ్రత 8 డిగ్రీల సెల్సియస్ నమోదైంది; డిసెంబర్ 29 లేదా 30 ప్రాంతంలో అల్పపీడనం ఏర్పడి దక్షిణ కోస్తా, రాయలసీమలో వర్షం కురిసే అవకాశం ఉంది."
+   },
+   "image": {
+    "file": "images/2026-12-27-028.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Dense fog over hills. Representative photo.",
+     "te": "కొండలపై దట్టమైన పొగమంచు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Raneakshay00, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-029",
+   "category": "education",
+   "section": "national",
+   "tags": [
+    "kendriya-vidyalaya",
+    "admissions"
+   ],
+   "headline": {
+    "en": "Kendriya Vidyalaya admissions: Class 1 applications January 4 to 23",
+    "te": "కేంద్రీయ విద్యాలయ ప్రవేశాలు: ఒకటో తరగతి దరఖాస్తులు జనవరి 4 నుంచి 23 వరకు"
+   },
+   "body": {
+    "en": "Kendriya Vidyalaya Sangathan announced the 2027-28 admission schedule: online applications for Class 1 and Balvatika-1 and Balvatika-3 run from January 4 to 23, 2027, while Balvatika-2 and Classes 2 to 8 registrations will be taken in the first week of April, subject to vacancies. Parents should keep documents ready and check the official website for full guidelines.",
+    "te": "కేంద్రీయ విద్యాలయ సంగఠన్ 2027-28 ప్రవేశ షెడ్యూల్‌ను ప్రకటించింది: ఒకటో తరగతి, బాలవాటిక-1, బాలవాటిక-3 కోసం ఆన్‌లైన్ దరఖాస్తులు 2027 జనవరి 4 నుంచి 23 వరకు, బాలవాటిక-2, 2 నుంచి 8 తరగతుల నమోదులు ఖాళీలను బట్టి ఏప్రిల్ మొదటి వారంలో తీసుకుంటారు. తల్లిదండ్రులు పత్రాలు సిద్ధంగా ఉంచుకుని పూర్తి మార్గదర్శకాల కోసం అధికారిక వెబ్‌సైట్ చూడాలి."
+   },
+   "image": {
+    "file": "images/2026-12-27-029.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A school campus. Representative photo.",
+     "te": "పాఠశాల ప్రాంగణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-030",
+   "category": "health",
+   "section": "national",
+   "tags": [
+    "medicines",
+    "generics"
+   ],
+   "headline": {
+    "en": "Generic medicine supply could get harder, pharma alliance warns on data exclusivity",
+    "te": "డేటా ప్రత్యేకతపై హెచ్చరిక: జెనరిక్ మందుల సరఫరా కష్టమవుతుంది"
+   },
+   "body": {
+    "en": "The Indian Pharmaceutical Alliance opposed introducing clinical-trial data exclusivity in India, warning it would delay generic medicine launches, raise prices and create monopoly-like conditions. Its secretary general said exclusivity would block generic companies from using originator clinical data for a fixed period and urged the government not to implement the provision in the proposed drug law, as it would hurt the generic industry and patients.",
+    "te": "భారతదేశంలో క్లినికల్ ట్రయల్ డేటా ప్రత్యేకతను ప్రవేశపెట్టడాన్ని ఇండియన్ ఫార్మాస్యూటికల్ అలయన్స్ వ్యతిరేకించింది; ఇది జెనరిక్ మందుల ప్రారంభాన్ని ఆలస్యం చేసి ధరలు పెంచి గుత్తాధిపత్యం లాంటి పరిస్థితులు సృష్టిస్తుందని హెచ్చరించింది. నిర్ణీత కాలం పాటు జెనరిక్ కంపెనీలు మూల సంస్థ క్లినికల్ డేటాను వినియోగించకుండా ఇది అడ్డుకుంటుందని, జెనరిక్ పరిశ్రమకు, రోగులకు హాని చేస్తుందని ప్రతిపాదిత ఔషధ చట్టంలో ఈ నిబంధనను అమలు చేయవద్దని దాని సెక్రటరీ జనరల్ ప్రభుత్వాన్ని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-030.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Medical training. Representative photo.",
+     "te": "వైద్య శిక్షణ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Roseli1990, CC0"
+   }
+  },
+  {
+   "id": "2026-12-27-031",
+   "category": "welfare",
+   "section": "national",
+   "tags": [
+    "cooking-gas"
+   ],
+   "headline": {
+    "en": "Kharge flags cooking-gas price burden on poor families",
+    "te": "పేద కుటుంబాలపై వంటగ్యాస్ ధర భారాన్ని ప్రస్తావించిన ఖర్గే"
+   },
+   "body": {
+    "en": "Congress president Mallikarjun Kharge criticised the Centre over cooking-gas prices, saying the Ujjwala subsidy has been cut and poor families now pay far more per cylinder than earlier. The figures he cited were not independently verified in the report.",
+    "te": "వంటగ్యాస్ ధరలపై కాంగ్రెస్ అధ్యక్షుడు మల్లికార్జున ఖర్గే కేంద్రాన్ని విమర్శించారు; ఉజ్వల సబ్సిడీ తగ్గించారని, పేద కుటుంబాలు ఇప్పుడు సిలిండర్‌కు గతంలో కంటే చాలా ఎక్కువ చెల్లిస్తున్నాయని అన్నారు. ఆయన పేర్కొన్న గణాంకాలు నివేదికలో స్వతంత్రంగా ధ్రువీకరించబడలేదు."
+   }
+  },
+  {
+   "id": "2026-12-27-032",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "cyber-fraud",
+    "rbi",
+    "refund"
+   ],
+   "headline": {
+    "en": "Cyber fraud: report within three working days for full refund if not your fault",
+    "te": "సైబర్ మోసం: మీ తప్పు లేకపోతే మూడు పని దినాల్లో తెలిపితే పూర్తి వాపసు"
+   },
+   "body": {
+    "en": "Under Reserve Bank rules, if money is lost from an account due to bank negligence or a third-party breach without the customer’s fault, the customer bears no liability and gets a full refund if the bank is informed within three working days of the alert message, with partial liability for later reporting. Victims should also register complaints on the 1930 helpline and the cyber crime portal; new rules from January 1, 2027 will give customers more protection.",
+    "te": "రిజర్వ్ బ్యాంక్ నియమాల ప్రకారం, వినియోగదారు తప్పు లేకుండా బ్యాంక్ నిర్లక్ష్యం లేదా మూడో పక్షం ఉల్లంఘన వల్ల ఖాతా నుంచి డబ్బు పోతే, అలర్ట్ సందేశం వచ్చిన మూడు పని దినాల్లో బ్యాంక్‌కు తెలిపితే వినియోగదారుకు బాధ్యత ఉండదు, పూర్తి డబ్బు వాపసు వస్తుంది; ఆలస్యంగా తెలిపితే పాక్షిక బాధ్యత ఉంటుంది. బాధితులు 1930 హెల్ప్‌లైన్, సైబర్ క్రైమ్ పోర్టల్‌లోనూ ఫిర్యాదు నమోదు చేయాలి; 2027 జనవరి 1 నుంచి కొత్త నియమాలు వినియోగదారులకు మరింత రక్షణ ఇస్తాయి."
+   },
+   "image": {
+    "file": "images/2026-12-27-032.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A mobile payment at a card terminal. Representative photo.",
+     "te": "కార్డ్ టెర్మినల్ వద్ద మొబైల్ చెల్లింపు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "HLundgaard, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-033",
+   "category": "transport",
+   "section": "national",
+   "tags": [
+    "railways",
+    "stone-pelting",
+    "fine"
+   ],
+   "headline": {
+    "en": "Draft rules: Rs 3,000 fine for pelting stones at trains",
+    "te": "ముసాయిదా నియమాలు: రైళ్లపై రాళ్లు రువ్వితే రూ.3,000 జరిమానా"
+   },
+   "body": {
+    "en": "The Centre has drafted strict rules in a Railway Act amendment bill to be introduced in the Rajya Sabha on Monday: pelting stones, blankets and similar items at trains or passengers will draw a Rs 3,000 fine, and failure to pay means 24 hours in jail or a Rs 10,000 fine. Damaging railway property can bring a year in jail or a Rs 5,000 fine, repeat offences up to three years, and throwing blankets and similar items that endanger passengers a Rs 2,000 fine.",
+    "te": "సోమవారం రాజ్యసభలో ప్రవేశపెట్టనున్న రైల్వే చట్ట సవరణ బిల్లులో కేంద్రం కఠిన నియమాల ముసాయిదా రూపొందించింది: రైళ్లు లేదా ప్రయాణికులపై రాళ్లు, దుప్పట్లు వంటివి రువ్వితే రూ.3,000 జరిమానా, చెల్లించకపోతే 24 గంటల జైలు లేదా రూ.10,000 జరిమానా. రైల్వే ఆస్తిని ధ్వంసం చేస్తే ఏడాది జైలు లేదా రూ.5,000 జరిమానా, పునరావృత నేరాలకు మూడేళ్ల వరకు శిక్ష, ప్రయాణికులకు ప్రమాదం కలిగించే దుప్పట్లు వంటివి విసిరితే రూ.2,000 జరిమానా విధించవచ్చు."
+   },
+   "image": {
+    "file": "images/2026-12-27-033.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Visakhapatnam Junction railway station. Representative photo.",
+     "te": "విశాఖపట్నం జంక్షన్ రైల్వే స్టేషన్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  }
+ ]
+}

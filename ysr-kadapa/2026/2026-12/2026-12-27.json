@@ -1,0 +1,933 @@
+{
+ "schema_version": 1,
+ "locality": "ysr-kadapa",
+ "edition_date": "2026-12-27",
+ "published_at": "2026-12-27T06:00:00+05:30",
+ "briefs": [
+  {
+   "id": "2026-12-27-001",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "sanjeevani",
+    "baby-kits"
+   ],
+   "headline": {
+    "en": "Sanjeevani and NTR baby kits launched at B. Kodur",
+    "te": "బి.కోడూరులో సంజీవని, ఎన్టీఆర్ బేబీ కిట్ల ప్రారంభం"
+   },
+   "body": {
+    "en": "The Sanjeevani programme and NTR baby-kit distribution were launched at B. Kodur government hospital, with officials explaining digital health records, free tests and mother-and-child care. Baby kits worth about Rs 1,400 with 14 newborn-care items will go to mothers delivering in government hospitals. The B. Kodur primary health centre was praised for its performance.",
+    "te": "బి.కోడూరు ప్రభుత్వ ఆసుపత్రిలో సంజీవని కార్యక్రమం, ఎన్టీఆర్ బేబీ కిట్ల పంపిణీ ప్రారంభమయ్యాయి. డిజిటల్ ఆరోగ్య రికార్డులు, ఉచిత పరీక్షలు, తల్లీబిడ్డల సంరక్షణ గురించి అధికారులు వివరించారు. ప్రభుత్వ ఆసుపత్రుల్లో ప్రసవించిన తల్లులకు సుమారు రూ.1,400 విలువైన, 14 వస్తువుల బేబీ కిట్లు ఇస్తారు. బి.కోడూరు ప్రాథమిక ఆరోగ్య కేంద్రం పనితీరును ప్రశంసించారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-001.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A health worker with a mother and baby. Representative photo.",
+     "te": "తల్లీబిడ్డలతో ఆరోగ్య కార్యకర్త. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pippa Ranger/Department for International Development, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-27-002",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "velugonda",
+    "badvel"
+   ],
+   "headline": {
+    "en": "Velugonda phase-two water promised to Badvel",
+    "te": "బద్వేలుకు వెలిగొండ రెండో దశ నీళ్లు"
+   },
+   "body": {
+    "en": "Completion of Velugonda phase two to bring irrigation water to Badvel was promised at the B. Kodur meeting, along with new gates for the Tungabhadra project and Godavari-Kaveri linkage for a drought-free Rayalaseema. Farmers say pending irrigation projects must be finished on a deadline so ayacut lands actually receive water.",
+    "te": "వెలిగొండ రెండో దశ పూర్తి చేసి బద్వేలుకు సాగునీరు తెస్తామని బి.కోడూరు సభలో హామీ ఇచ్చారు. తుంగభద్ర ప్రాజెక్టుకు కొత్త గేట్లు, కరువు రహిత రాయలసీమ కోసం గోదావరి-కావేరి అనుసంధానం కూడా ప్రస్తావించారు. ఆయకట్టు భూములకు నిజంగా నీరు అందేలా పెండింగ్ సాగునీటి ప్రాజెక్టులు గడువులోగా పూర్తి చేయాలని రైతులు అంటున్నారు."
+   }
+  },
+  {
+   "id": "2026-12-27-003",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "dsc",
+    "exams"
+   ],
+   "headline": {
+    "en": "DSC exams begin in Kadapa: 2,047 present on day one",
+    "te": "కడపలో డీఎస్సీ పరీక్షలు ప్రారంభం: తొలిరోజు 2,047 మంది హాజరు"
+   },
+   "body": {
+    "en": "DSC teacher-recruitment exams began across Kadapa district with 2,047 candidates present on the first day in two sessions. Officials inspected centres and said arrangements were in place. Candidates should carry hall tickets and reach centres well before reporting time for the remaining sessions.",
+    "te": "కడప జిల్లాలో డీఎస్సీ ఉపాధ్యాయ నియామక పరీక్షలు ప్రారంభమయ్యాయి, తొలిరోజు రెండు సెషన్లలో 2,047 మంది అభ్యర్థులు హాజరయ్యారు. అధికారులు కేంద్రాలను తనిఖీ చేసి ఏర్పాట్లు ఉన్నాయని తెలిపారు. మిగిలిన సెషన్లకు అభ్యర్థులు హాల్ టికెట్లతో రిపోర్టింగ్ సమయానికి ముందే కేంద్రాలకు చేరుకోవాలి."
+   },
+   "image": {
+    "file": "images/2026-12-27-003.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Candidates at an exam centre. Representative photo.",
+     "te": "పరీక్షా కేంద్రంలో అభ్యర్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-004",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "biomedical-waste",
+    "hospitals"
+   ],
+   "headline": {
+    "en": "Strict action ordered on biomedical waste in Proddatur hospitals",
+    "te": "ప్రొద్దుటూరు ఆసుపత్రుల్లో బయో మెడికల్ వ్యర్థాలపై కఠిన చర్యలు"
+   },
+   "body": {
+    "en": "The health minister directed that biomedical waste management in Proddatur hospitals must have no lapses, after locals complained private hospitals were not handling waste properly. The municipal commissioner was told to issue notices to all hospitals in town and act on waste disposal. Improper biomedical waste endangers patients, staff and neighbourhoods.",
+    "te": "ప్రొద్దుటూరు ఆసుపత్రుల్లో బయో మెడికల్ వ్యర్థాల నిర్వహణలో లోపాలు ఉండకూడదని ఆరోగ్య మంత్రి ఆదేశించారు. ప్రైవేటు ఆసుపత్రులు వ్యర్థాలను సరిగా నిర్వహించడం లేదని స్థానికులు ఫిర్యాదు చేశారు. పట్టణంలోని అన్ని ఆసుపత్రులకు నోటీసులు ఇచ్చి వ్యర్థాల పారవేతపై చర్యలు తీసుకోవాలని మునిసిపల్ కమిషనర్‌ను ఆదేశించారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-004.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A hospital building. Representative photo.",
+     "te": "ఆసుపత్రి భవనం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-005",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "rims",
+    "cancer-care",
+    "drinking-water"
+   ],
+   "headline": {
+    "en": "Drinking-water shortage at RIMS cancer care, Kadapa",
+    "te": "కడప రిమ్స్ క్యాన్సర్ కేర్‌లో తాగునీటి కష్టాలు"
+   },
+   "body": {
+    "en": "Patients and staff at the RIMS cancer care hospital in Kadapa face drinking-water shortage, with water cans being fetched from outside for about 200 people a day. Staff say no permanent drinking-water facility has been created even years after the hospital started and demand immediate arrangements.",
+    "te": "కడప రిమ్స్ క్యాన్సర్ కేర్ ఆసుపత్రిలో రోగులు, సిబ్బంది తాగునీటి కొరత ఎదుర్కొంటున్నారు, రోజుకు సుమారు 200 మంది కోసం బయటి నుంచి నీటి క్యాన్లు తెస్తున్నారు. ఆసుపత్రి ప్రారంభమై ఏళ్లు గడిచినా శాశ్వత తాగునీటి వసతి కల్పించలేదని, వెంటనే ఏర్పాట్లు చేయాలని సిబ్బంది కోరుతున్నారు."
+   }
+  },
+  {
+   "id": "2026-12-27-006",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "fly-ash",
+    "pollution"
+   ],
+   "headline": {
+    "en": "Fly ash from cement industry chokes Yerraguntla",
+    "te": "ఎర్రగుంట్లలో ఫ్లైయాష్‌తో నరకయాతన"
+   },
+   "body": {
+    "en": "Residents of industrial Yerraguntla say fly ash from cement-related transport settles on roads, homes, tanks and crops, causing breathing problems. Hundreds of lorries and tankers move ash daily, often uncovered or overloaded, damaging roads. People demand covered transport, road repairs and strict enforcement against owners and officials who ignore violations.",
+    "te": "పారిశ్రామిక ఎర్రగుంట్ల ప్రజలు సిమెంట్ సంబంధిత రవాణా నుంచి ఫ్లైయాష్ రోడ్లు, ఇళ్లు, చెరువులు, పంటలపై పడి శ్వాస సమస్యలు కలిగిస్తోందని చెబుతున్నారు. రోజూ వందల లారీలు, ట్యాంకర్లు తరచుగా మూత లేకుండా, అధిక లోడుతో బూడిద తరలిస్తున్నాయి. మూతతో రవాణా, రోడ్ల మరమ్మతులు, ఉల్లంఘనలపై కఠిన అమలు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-006.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Vehicles on a road. Representative photo.",
+     "te": "రోడ్డుపై వాహనాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Ashish Choudhary, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2026-12-27-007",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "forest",
+    "encroachment"
+   ],
+   "headline": {
+    "en": "Questions over forest raid reversal in Ontimitta sanctuary area",
+    "te": "ఒంటిమిట్ట అభయారణ్య ప్రాంతంలో అటవీ దాడి వెనుకడుగుపై ప్రశ్నలు"
+   },
+   "body": {
+    "en": "Questions are being raised after forest officials who seized fencing wire, electric lines and solar kits from an encroached farm near Ontimitta sanctuary allegedly returned them to the same farmer under political pressure, without registering a case. Locals demand a vigilance inquiry, protection of sanctuary land and equal enforcement against all encroachments.",
+    "te": "ఒంటిమిట్ట అభయారణ్యం సమీప ఆక్రమిత పొలం నుంచి కంచె తీగలు, విద్యుత్ లైన్లు, సోలార్ కిట్లు స్వాధీనం చేసుకున్న అటవీ అధికారులు, కేసు నమోదు చేయకుండా రాజకీయ ఒత్తిడితో అవే రైతుకు తిరిగి ఇచ్చారనే ఆరోపణలపై ప్రశ్నలు తలెత్తుతున్నాయి. విజిలెన్స్ విచారణ, అభయారణ్య భూమి రక్షణ, అన్ని ఆక్రమణలపై సమాన అమలు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-007.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Farmers in a field. Representative photo.",
+     "te": "పొలంలో రైతులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-008",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "pond",
+    "encroachment"
+   ],
+   "headline": {
+    "en": "Who permitted filling of pond land in Proddatur?",
+    "te": "ప్రొద్దుటూరులో కుంట భూముల పూడ్చివేతకు ఎవరు అనుమతిచ్చారు?"
+   },
+   "body": {
+    "en": "Former MLA Rachamallu questioned who permitted filling of pond land on Pottipadu road in Proddatur, saying tanks, ponds and river lands cannot be diverted against court orders. He demanded the Collector, RDO and tahsildar clarify the permission and protect waterbodies, warning officials who support illegal filling will face consequences.",
+    "te": "ప్రొద్దుటూరు పొట్టిపాడు రోడ్డులో కుంట భూముల పూడ్చివేతకు ఎవరు అనుమతిచ్చారని మాజీ ఎమ్మెల్యే రాచమల్లు ప్రశ్నించారు. చెరువులు, కుంటలు, నదీ భూములను న్యాయస్థాన ఆదేశాలకు విరుద్ధంగా మళ్లించకూడదన్నారు. అనుమతిపై కలెక్టర్, ఆర్డీఓ, తహసీల్దార్ స్పష్టత ఇచ్చి నీటి వనరులను కాపాడాలని కోరారు."
+   }
+  },
+  {
+   "id": "2026-12-27-009",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "mortuary",
+    "pulivendula"
+   ],
+   "headline": {
+    "en": "Defunct body freezers trouble families at Pulivendula",
+    "te": "పులివెందులలో పనికిరాని బాడీ ఫ్రీజర్లు"
+   },
+   "body": {
+    "en": "Body freezers at Pulivendula government hospital mortuary are reportedly defunct, forcing families to pay for private freezer boxes. Relatives allege official negligence and no supervision, while hospital authorities say they were unaware. Families demand immediate repair so bodies can be preserved with dignity without extra cost.",
+    "te": "పులివెందుల ప్రభుత్వ ఆసుపత్రి మార్చురీలో బాడీ ఫ్రీజర్లు పనిచేయడం లేదని, కుటుంబాలు ప్రైవేటు ఫ్రీజర్ బాక్సులకు డబ్బు చెల్లించాల్సి వస్తోందని నివేదికలు చెబుతున్నాయి. అధికారుల నిర్లక్ష్యం, పర్యవేక్షణ లోపం ఉందని బంధువులు ఆరోపిస్తున్నారు. అదనపు ఖర్చు లేకుండా మృతదేహాలు భద్రపరిచేలా వెంటనే మరమ్మతులు చేయాలని కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-009.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A hospital building. Representative photo.",
+     "te": "ఆసుపత్రి భవనం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-010",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "village-health-clinic"
+   ],
+   "headline": {
+    "en": "Village health clinic construction stalled, 13 villages wait",
+    "te": "విలేజ్ హెల్త్ క్లినిక్ నిర్మాణం నిలిచిపోయింది, 13 గ్రామాలు ఎదురుచూపు"
+   },
+   "body": {
+    "en": "Construction of a village health clinic at Peddapalle in Siddavatam mandal has stalled half-built, leaving people of 13 villages without nearby medical care. Residents, especially elderly, women and children, must travel far for treatment and demand funds be released to complete the clinic.",
+    "te": "సిద్దవటం మండలం పెద్దపల్లెలో విలేజ్ హెల్త్ క్లినిక్ నిర్మాణం అసంపూర్తిగా నిలిచిపోయింది, 13 గ్రామాల ప్రజలకు సమీప వైద్యం అందడం లేదు. వృద్ధులు, మహిళలు, పిల్లలు చికిత్స కోసం దూరం ప్రయాణించాల్సి వస్తోందని, క్లినిక్ పూర్తి చేయడానికి నిధులు విడుదల చేయాలని ప్రజలు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-010.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A building under construction. Representative photo.",
+     "te": "నిర్మాణంలో ఉన్న భవనం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-011",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "drought",
+    "farmers",
+    "compensation"
+   ],
+   "headline": {
+    "en": "Farmers demand drought relief, crop insurance and loan waiver",
+    "te": "కరువు సహాయం, పంట బీమా, రుణమాఫీ కోరుతున్న రైతులు"
+   },
+   "body": {
+    "en": "Farmers and opposition parties held a dharna in Kadapa demanding drought relief, crop-loss compensation, input subsidy, insurance payment and loan waiver, saying crops dried up and trees withered in Rayalaseema's severe drought. They also sought completion of pending irrigation projects and said memoranda to the Chief Minister were blocked.",
+    "te": "రాయలసీమ తీవ్ర కరువులో పంటలు ఎండిపోయి చెట్లు వాడిపోయాయని, కరువు సహాయం, పంట నష్ట పరిహారం, ఇన్‌పుట్ సబ్సిడీ, బీమా చెల్లింపు, రుణమాఫీ కోరుతూ రైతులు, ప్రతిపక్షాలు కడపలో ధర్నా చేశారు. పెండింగ్ సాగునీటి ప్రాజెక్టులు పూర్తి చేయాలని, ముఖ్యమంత్రికి వినతిపత్రం ఇవ్వకుండా అడ్డుకున్నారని కూడా చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-011.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Farmers in a field. Representative photo.",
+     "te": "పొలంలో రైతులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-012",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "anganwadi",
+    "jobs"
+   ],
+   "headline": {
+    "en": "Anganwadi worker and helper posts: apply by January 4",
+    "te": "అంగన్‌వాడీ కార్యకర్త, సహాయకురాలి పోస్టులు: జనవరి 4 లోగా దరఖాస్తు"
+   },
+   "body": {
+    "en": "Applications are invited for vacant anganwadi worker and helper posts in Rayachoti, Ramasamudram, Valmikipuram, Galiveedu and Punganur areas, including 60 posts in Punganur project. Eligible local married women aged 21 to 35 with required education should apply with certificates, Aadhaar and residence proof by January 4.",
+    "te": "రాయచోటి, రామసముద్రం, వాల్మీకిపురం, గాలివీడు, పుంగనూరు ప్రాంతాల్లో ఖాళీ అంగన్‌వాడీ కార్యకర్త, సహాయకురాలి పోస్టులకు దరఖాస్తులు ఆహ్వానిస్తున్నారు, పుంగనూరు ప్రాజెక్టులో 60 పోస్టులు ఉన్నాయి. 21 నుంచి 35 ఏళ్ల వయసు, అవసరమైన విద్యార్హత ఉన్న స్థానిక వివాహిత మహిళలు ధ్రువీకరణ పత్రాలు, ఆధార్, నివాస ధ్రువీకరణతో జనవరి 4 లోగా దరఖాస్తు చేయాలి."
+   },
+   "image": {
+    "file": "images/2026-12-27-012.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Young people at a public camp. Representative photo.",
+     "te": "ప్రజా శిబిరంలో యువత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Bianca ciw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-013",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "job-mela",
+    "madanapalle"
+   ],
+   "headline": {
+    "en": "Job mela in Madanapalle on December 28, 300 vacancies",
+    "te": "డిసెంబర్ 28న మదనపల్లెలో జాబ్ మేళా, 300 ఖాళీలు"
+   },
+   "body": {
+    "en": "A job mela will be held in Madanapalle on December 28 from 9 a.m. to 2 p.m. with about 300 vacancies, including 250 for men and 50 for women. Intermediate, diploma and degree holders can attend with certificates. Unemployed youth were urged to use the opportunity.",
+    "te": "డిసెంబర్ 28న ఉదయం 9 గంటల నుంచి మధ్యాహ్నం 2 గంటల వరకు మదనపల్లెలో జాబ్ మేళా నిర్వహిస్తారు, సుమారు 300 ఖాళీలు ఉన్నాయి, వాటిలో పురుషులకు 250, మహిళలకు 50. ఇంటర్మీడియట్, డిప్లొమా, డిగ్రీ అభ్యర్థులు ధ్రువీకరణ పత్రాలతో హాజరుకావచ్చు. నిరుద్యోగ యువత ఈ అవకాశాన్ని వినియోగించుకోవాలని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-013.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Young people at a job fair. Representative photo.",
+     "te": "జాబ్ ఫెయిర్‌లో యువత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Bianca ciw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-014",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "rtc",
+    "compassionate-appointments"
+   ],
+   "headline": {
+    "en": "RTC compassionate appointments pending since 2020, families wait",
+    "te": "2020 నుంచి పెండింగ్‌లో ఆర్టీసీ కారుణ్య నియామకాలు"
+   },
+   "body": {
+    "en": "Families of deceased RTC employees say compassionate appointments in Kadapa division have been pending since 2020, with dozens waiting and more families in distress. Union leaders demanded appointments be completed quickly so dependents get livelihood support.",
+    "te": "మృతి చెందిన ఆర్టీసీ ఉద్యోగుల కుటుంబాలు కడప డివిజన్‌లో కారుణ్య నియామకాలు 2020 నుంచి పెండింగ్‌లో ఉన్నాయని, పదుల సంఖ్యలో కుటుంబాలు ఎదురుచూస్తున్నాయని చెబుతున్నారు. ఆధారపడిన వారికి జీవనోపాధి దొరికేలా నియామకాలు త్వరగా పూర్తి చేయాలని యూనియన్ నాయకులు కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-014.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A bus. Representative photo.",
+     "te": "బస్సు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Trishik Bose, Pexels"
+   }
+  },
+  {
+   "id": "2026-12-27-015",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "market",
+    "traders",
+    "proddatur"
+   ],
+   "headline": {
+    "en": "Proddatur market traders form association to solve long-pending problems",
+    "te": "దీర్ఘకాల సమస్యల పరిష్కారానికి ప్రొద్దుటూరు మార్కెట్ వ్యాపారుల సంఘం"
+   },
+   "body": {
+    "en": "Vegetable market traders in Proddatur formed a new association to resolve long-pending problems, saying the temporary market opposite Reliance Mart lacks facilities and traffic congestion hurts business. They sought municipal action on space, sanitation and traffic so small traders and customers are not inconvenienced.",
+    "te": "ప్రొద్దుటూరు కూరగాయల మార్కెట్ వ్యాపారులు దీర్ఘకాల సమస్యల పరిష్కారానికి కొత్త సంఘం ఏర్పాటు చేశారు. తాత్కాలిక మార్కెట్‌లో సదుపాయాలు లేవని, ట్రాఫిక్ రద్దీ వ్యాపారాన్ని దెబ్బతీస్తోందని చెప్పారు. చిన్న వ్యాపారులు, వినియోగదారులు ఇబ్బంది పడకుండా స్థలం, పరిశుభ్రత, ట్రాఫిక్‌పై మునిసిపల్ చర్యలు కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-015.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Vegetable stalls at a market. Representative photo.",
+     "te": "మార్కెట్‌లో కూరగాయల దుకాణాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Acred99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-016",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "cyber-fraud",
+    "elderly"
+   ],
+   "headline": {
+    "en": "Digital fraudsters target elderly savings in Kadapa district",
+    "te": "కడప జిల్లాలో పెద్దల సొమ్ములను లక్ష్యంగా డిజిటల్ మోసాలు"
+   },
+   "body": {
+    "en": "Digital arrest and investment frauds targeting elderly people are rising in Kadapa district, with victims losing large savings to callers posing as officials. Police advise never to transfer money on unknown calls, not to share OTPs or bank details, and to report fraud immediately on 112 or 1930.",
+    "te": "కడప జిల్లాలో వృద్ధులను లక్ష్యంగా డిజిటల్ అరెస్ట్, పెట్టుబడి మోసాలు పెరుగుతున్నాయి, అధికారులమని చెప్పే కాలర్లకు బాధితులు పెద్ద మొత్తంలో పొదుపులు కోల్పోతున్నారు. తెలియని కాల్స్‌పై డబ్బు బదిలీ చేయకూడదని, ఓటీపీలు, బ్యాంకు వివరాలు పంచుకోకూడదని, మోసం జరిగితే వెంటనే 112 లేదా 1930కు తెలియజేయాలని పోలీసులు సూచిస్తున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-016.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A mobile payment. Representative photo.",
+     "te": "మొబైల్ చెల్లింపు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "HLundgaard, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-017",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "red-sanders"
+   ],
+   "headline": {
+    "en": "Red sanders smuggling network from Kadapa to Kolkata busted",
+    "te": "కడప నుంచి కోల్‌కతాకు ఎర్రచందనం అక్రమ రవాణా వలయం"
+   },
+   "body": {
+    "en": "Police say a red sanders smuggling network moving logs from Kadapa forests through lorry drivers to Kolkata was busted, with arrests and seizure of logs. Officials said forest produce smuggling harms the Seshachalam forests and strict checks will continue on transport routes.",
+    "te": "కడప అడవుల నుంచి లారీ డ్రైవర్ల ద్వారా కోల్‌కతాకు ఎర్రచందనం దుంగలు తరలించే వలయాన్ని ఛేదించామని, అరెస్టులు చేసి దుంగలు స్వాధీనం చేసుకున్నామని పోలీసులు తెలిపారు. అటవీ ఉత్పత్తుల అక్రమ రవాణా శేషాచలం అడవులకు హాని చేస్తుందని, రవాణా మార్గాల్లో కఠిన తనిఖీలు కొనసాగుతాయని అధికారులు చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-017.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A police outpost. Representative photo.",
+     "te": "పోలీస్ అవుట్‌పోస్ట్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-018",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation",
+    "proddatur"
+   ],
+   "headline": {
+    "en": "Garbage and sewage trouble Proddatur villages",
+    "te": "ప్రొద్దుటూరు గ్రామాల్లో చెత్త, మురుగు సమస్యలు"
+   },
+   "body": {
+    "en": "Villages in Proddatur area report garbage dumps beside roads, sewage stagnation and poor sanitation despite cleanliness drives. Residents demand regular waste collection, drain cleaning and removal of dumps near homes and schools to prevent disease.",
+    "te": "ప్రొద్దుటూరు ప్రాంత గ్రామాల్లో రోడ్ల పక్కన చెత్త కుప్పలు, మురుగు నిల్వ, పారిశుధ్య లోపం ఉన్నాయని ప్రజలు చెబుతున్నారు. వ్యాధులు రాకుండా క్రమం తప్పకుండా చెత్త సేకరణ, కాలువల శుభ్రత, ఇళ్లు, పాఠశాలల సమీప కుప్పల తొలగింపు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-018.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Waste bins and a city street. Representative photo.",
+     "te": "చెత్త డబ్బాలు, నగర వీధి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "MaplesyrupSushi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-019",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "kadapa",
+    "colonies"
+   ],
+   "headline": {
+    "en": "Peripheral colonies in Kadapa city lack basic facilities",
+    "te": "కడప నగర శివారు కాలనీల్లో మౌలిక సదుపాయాల కొరత"
+   },
+   "body": {
+    "en": "Residents of peripheral colonies in Kadapa city say drains overflow, roads are muddy and officials do not inspect despite complaints, leading to disease risk. They demand drain construction, road repairs and regular sanitation in expanding colonies.",
+    "te": "కడప నగర శివారు కాలనీల ప్రజలు కాలువలు పొంగుతున్నాయని, రోడ్లు బురదగా ఉన్నాయని, ఫిర్యాదులు చేసినా అధికారులు తనిఖీ చేయడం లేదని, వ్యాధుల ప్రమాదం ఉందని చెబుతున్నారు. విస్తరిస్తున్న కాలనీల్లో కాలువల నిర్మాణం, రోడ్ల మరమ్మతులు, క్రమ పారిశుధ్యం కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-019.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A city street with waste bins. Representative photo.",
+     "te": "చెత్త డబ్బాలు, నగర వీధి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "MaplesyrupSushi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-020",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "kc-canal"
+   ],
+   "headline": {
+    "en": "Water hyacinth chokes KC canal in Kadapa",
+    "te": "కడపలో కేసీ కాలువను కప్పేసిన గుర్రపు డెక్క"
+   },
+   "body": {
+    "en": "Water hyacinth has spread across the KC canal in Kadapa, obstructing flow and raising fears of stagnation and mosquito breeding. Residents and farmers demand immediate clearing of weeds so canal water reaches fields and neighbourhoods are not flooded.",
+    "te": "కడపలో కేసీ కాలువ అంతటా గుర్రపు డెక్క వ్యాపించి ప్రవాహాన్ని అడ్డుకుంటోంది, నీరు నిలిచి దోమలు పెరిగే ప్రమాదం ఉంది. కాలువ నీరు పొలాలకు చేరేలా, నివాస ప్రాంతాలు మునగకుండా కలుపును వెంటనే తొలగించాలని ప్రజలు, రైతులు కోరుతున్నారు."
+   }
+  },
+  {
+   "id": "2026-12-27-021",
+   "category": "events",
+   "section": "local",
+   "tags": [
+    "gandikota",
+    "tourism"
+   ],
+   "headline": {
+    "en": "Tourist rush at Gandikota; Krishna water reaches reservoirs",
+    "te": "గండికోటకు పర్యాటకుల తాకిడి; జలాశయాలకు కృష్ణా నీరు"
+   },
+   "body": {
+    "en": "Tourists thronged Gandikota in large numbers, with heavy vehicle queues at viewpoints, while Krishna water releases reached Gandikota and downstream reservoirs. Visitors and locals seek organised parking, drinking water and toilets to handle holiday crowds safely.",
+    "te": "గండికోటకు పర్యాటకులు పెద్ద సంఖ్యలో వచ్చారు, వ్యూ పాయింట్ల వద్ద వాహనాల క్యూలు ఏర్పడ్డాయి. కృష్ణా నీటి విడుదల గండికోట, దిగువ జలాశయాలకు చేరింది. సెలవు రద్దీని సురక్షితంగా నిర్వహించేలా క్రమబద్ధ పార్కింగ్, తాగునీరు, మరుగుదొడ్లు ఏర్పాటు చేయాలని సందర్శకులు, స్థానికులు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-021.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "People waiting at a city stop. Representative photo.",
+     "te": "నగర స్టాప్ వద్ద ఎదురుచూస్తున్న ప్రజలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "ReDHumus.Org Abonamos el cambio, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-27-022",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "cmrf",
+    "pulivendula"
+   ],
+   "headline": {
+    "en": "CM relief fund cheques worth Rs 20 lakh for 31 people in Pulivendula",
+    "te": "పులివెందులలో 31 మందికి రూ.20 లక్షల సీఎంఆర్ఎఫ్ చెక్కులు"
+   },
+   "body": {
+    "en": "Chief Minister's Relief Fund cheques worth about Rs 20 lakh were distributed to 31 beneficiaries in Pulivendula for medical expenses. Officials said poor and middle-class families should not fall into debt due to treatment costs and eligible patients can apply with medical bills.",
+    "te": "పులివెందులలో వైద్య ఖర్చుల కోసం 31 మంది లబ్ధిదారులకు సుమారు రూ.20 లక్షల ముఖ్యమంత్రి సహాయ నిధి చెక్కులు పంపిణీ చేశారు. చికిత్స ఖర్చుల వల్ల పేద, మధ్యతరగతి కుటుంబాలు అప్పుల్లో పడకూడదని, అర్హులైన రోగులు వైద్య బిల్లులతో దరఖాస్తు చేసుకోవచ్చని అధికారులు తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-022.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "People at a public programme. Representative photo.",
+     "te": "ప్రజా కార్యక్రమంలో ప్రజలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Intel Free Press, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-27-023",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "pileru",
+    "jjm"
+   ],
+   "headline": {
+    "en": "Rs 3 crore JJM funds to solve Pileru drinking-water problem",
+    "te": "రూ.3 కోట్ల జేజేఎం నిధులతో పీలేరు తాగునీటి సమస్యకు పరిష్కారం"
+   },
+   "body": {
+    "en": "Pileru panchayat resolved to use about Rs 3 crore Jal Jeevan Mission funds for tanks, pipelines and new borewells to permanently solve drinking-water problems, with special focus on stray dogs, pigs, plastic and gutka. Officials were told to keep panchayat accounts transparent and act strictly if funds are diverted.",
+    "te": "పీలేరు పంచాయతీ సుమారు రూ.3 కోట్ల జలజీవన్ మిషన్ నిధులతో ట్యాంకులు, పైప్‌లైన్లు, కొత్త బోర్లు ఏర్పాటు చేసి తాగునీటి సమస్యను శాశ్వతంగా పరిష్కరించాలని తీర్మానించింది. వీధి కుక్కలు, పందులు, ప్లాస్టిక్, గుట్కాపై ప్రత్యేక దృష్టి పెడతారు. పంచాయతీ ఖాతాలు పారదర్శకంగా ఉంచాలని, నిధులు పక్కదారి పడితే కఠిన చర్యలు తీసుకుంటామని అధికారులు హెచ్చరించారు."
+   }
+  },
+  {
+   "id": "2026-12-27-024",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "disability",
+    "vehicles"
+   ],
+   "headline": {
+    "en": "Applications invited for subsidised motorised vehicles for disabled",
+    "te": "దివ్యాంగులకు సబ్సిడీ మోటరైజ్డ్ వాహనాలకు దరఖాస్తులు"
+   },
+   "body": {
+    "en": "Applications are invited for 100 percent subsidised motorised vehicles for eligible disabled persons aged 18 to 45 with at least 70 percent disability and family income within limits. Students, employees and self-employed disabled persons can apply through the welfare department with certificates.",
+    "te": "18 నుంచి 45 ఏళ్ల వయసు, కనీసం 70 శాతం వైకల్యం, నిర్దిష్ట ఆదాయ పరిమితిలో ఉన్న అర్హులైన దివ్యాంగులకు 100 శాతం సబ్సిడీతో మోటరైజ్డ్ వాహనాల కోసం దరఖాస్తులు ఆహ్వానిస్తున్నారు. విద్యార్థులు, ఉద్యోగులు, స్వయం ఉపాధి దివ్యాంగులు ధ్రువీకరణ పత్రాలతో సంక్షేమ శాఖ ద్వారా దరఖాస్తు చేసుకోవచ్చు."
+   },
+   "image": {
+    "file": "images/2026-12-27-024.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Young people at a public camp. Representative photo.",
+     "te": "ప్రజా శిబిరంలో యువత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Bianca ciw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-025",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "gambling",
+    "yerraguntla"
+   ],
+   "headline": {
+    "en": "Gambling dens thrive in Yerraguntla, residents seek police action",
+    "te": "ఎర్రగుంట్లలో జోరుగా జూదం, పోలీసు చర్యలు కోరుతున్న ప్రజలు"
+   },
+   "body": {
+    "en": "Residents allege gambling, including matka and card games, is thriving in industrial Yerraguntla, pushing workers, employees and youth into debt. They demand police raids and strict action against organisers before more families are ruined.",
+    "te": "పారిశ్రామిక ఎర్రగుంట్లలో మట్కా, పేకాట సహా జూదం జోరుగా సాగుతోందని, కార్మికులు, ఉద్యోగులు, యువత అప్పుల్లో కూరుకుపోతున్నారని ప్రజలు ఆరోపిస్తున్నారు. మరిన్ని కుటుంబాలు నాశనం కాకముందే పోలీసు దాడులు, నిర్వాహకులపై కఠిన చర్యలు కోరుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-025.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A police outpost. Representative photo.",
+     "te": "పోలీస్ అవుట్‌పోస్ట్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-026",
+   "category": "health",
+   "section": "state",
+   "tags": [
+    "sanjeevani",
+    "health"
+   ],
+   "headline": {
+    "en": "Sanjeevani statewide from January 23: 41 free tests, digital health cards",
+    "te": "జనవరి 23 నుంచి రాష్ట్రవ్యాప్తంగా సంజీవని: 41 ఉచిత పరీక్షలు, డిజిటల్ ఆరోగ్య కార్డులు"
+   },
+   "body": {
+    "en": "Chief Minister N. Chandrababu Naidu announced the Sanjeevani programme will be implemented statewide from January 23, 2027, with 41 types of free health tests, digital health cards and online health records for about 5.30 crore people. Screening aims to identify serious illness among about 71 lakh people and arrange better treatment. Every mother will receive an NTR baby kit worth about Rs 1,400, benefiting about 2.45 lakh newborns a year, the health minister said.",
+    "te": "జనవరి 23, 2027 నుంచి సంజీవని కార్యక్రమాన్ని రాష్ట్రవ్యాప్తంగా అమలు చేస్తామని, సుమారు 5.30 కోట్ల మందికి 41 రకాల ఉచిత ఆరోగ్య పరీక్షలు, డిజిటల్ ఆరోగ్య కార్డులు, ఆన్‌లైన్ ఆరోగ్య రికార్డులు ఉంటాయని ముఖ్యమంత్రి ఎన్. చంద్రబాబు నాయుడు ప్రకటించారు. సుమారు 71 లక్షల మందిలో తీవ్ర అనారోగ్యాన్ని గుర్తించి మెరుగైన చికిత్స ఏర్పాటు చేయడమే లక్ష్యం. ప్రతి తల్లికి సుమారు రూ.1,400 విలువైన ఎన్టీఆర్ బేబీ కిట్ అందుతుందని, ఏటా సుమారు 2.45 లక్షల నవజాత శిశువులకు లబ్ధి చేకూరుతుందని ఆరోగ్య మంత్రి చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-026.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A smartphone showing health apps. Representative photo.",
+     "te": "స్మార్ట్‌ఫోన్‌లో ఆరోగ్య యాప్‌లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Intel Free Press, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-27-027",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "ration",
+    "toor-dal"
+   ],
+   "headline": {
+    "en": "Toor dal at Rs 100 a kilo through ration shops from December 30",
+    "te": "డిసెంబర్ 30 నుంచి రేషన్ దుకాణాల్లో కిలో కందిపప్పు రూ.100"
+   },
+   "body": {
+    "en": "Subsidised toor dal will be sold at Rs 100 per kilo, against about Rs 170 in the open market, through 29,800 ration shops statewide from December 30, Civil Supplies Minister Nadendla Manohar said. About 1.48 crore ration-card families will benefit and about 14,000 metric tonnes are ready; subsidised palm oil will follow, he said.",
+    "te": "బహిరంగ మార్కెట్‌లో సుమారు రూ.170 ఉన్న కందిపప్పును డిసెంబర్ 30 నుంచి రాష్ట్రవ్యాప్తంగా 29,800 రేషన్ దుకాణాల్లో కిలో రూ.100కు విక్రయిస్తామని పౌర సరఫరాల మంత్రి నాదెండ్ల మనోహర్ చెప్పారు. సుమారు 1.48 కోట్ల రేషన్ కార్డు కుటుంబాలకు లబ్ధి చేకూరుతుందని, సుమారు 14,000 మెట్రిక్ టన్నులు సిద్ధంగా ఉన్నాయని, తర్వాత సబ్సిడీ పామాయిల్ వస్తుందని అన్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-027.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A ration shop. Representative photo.",
+     "te": "రేషన్ దుకాణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Rajasekhar1961, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-028",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "dsc",
+    "exams"
+   ],
+   "headline": {
+    "en": "DSC exams for 2,721 teacher posts begin; over 92% attend on day one, till January 9",
+    "te": "2,721 ఉపాధ్యాయ పోస్టులకు డీఎస్సీ పరీక్షలు ప్రారంభం; తొలిరోజు 92%కు పైగా హాజరు, జనవరి 9 వరకు"
+   },
+   "body": {
+    "en": "DSC-2026 teacher recruitment exams for 2,721 posts began peacefully on Saturday, with 92.43 percent attendance in the morning session and 93.10 percent in the afternoon. Computer-based tests in two sessions daily will continue until January 9, with no exam on January 1. Candidates were advised to reach centres an hour early without phones or gadgets.",
+    "te": "2,721 పోస్టులకు డీఎస్సీ-2026 ఉపాధ్యాయ నియామక పరీక్షలు శనివారం ప్రశాంతంగా ప్రారంభమయ్యాయి; ఉదయం సెషన్‌లో 92.43 శాతం, మధ్యాహ్నం సెషన్‌లో 93.10 శాతం హాజరయ్యారు. రోజుకు రెండు సెషన్లలో కంప్యూటర్ ఆధారిత పరీక్షలు జనవరి 9 వరకు కొనసాగుతాయి, జనవరి 1న పరీక్ష లేదు. ఫోన్లు, గాడ్జెట్లు లేకుండా గంట ముందే కేంద్రాలకు చేరుకోవాలని అభ్యర్థులకు సూచించారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-028.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Candidates at an exam centre. Representative photo.",
+     "te": "పరీక్షా కేంద్రంలో అభ్యర్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-029",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "pensions"
+   ],
+   "headline": {
+    "en": "NTR Bharosa pensions a day early on December 31, from 8 a.m. at homes",
+    "te": "డిసెంబర్ 31న రోజు ముందుగా ఎన్టీఆర్ భరోసా పింఛన్లు, ఉదయం 8 నుంచి ఇళ్ల వద్దే"
+   },
+   "body": {
+    "en": "NTR Bharosa pensions will be distributed a day early on December 31 from 8 a.m. as a New Year gift, with Rs 2,679.45 crore released and pensions delivered at homes through village and ward secretariat staff. New pensioners approved in December will also receive pensions from the New Year.",
+    "te": "కొత్త ఏడాది కానుకగా ఎన్టీఆర్ భరోసా పింఛన్లను డిసెంబర్ 31న ఉదయం 8 గంటల నుంచి రోజు ముందుగా పంపిణీ చేస్తారు; రూ.2,679.45 కోట్లు విడుదల చేసి గ్రామ, వార్డు సచివాలయ సిబ్బంది ద్వారా ఇళ్ల వద్దే పింఛన్లు అందజేస్తారు. డిసెంబర్‌లో ఆమోదం పొందిన కొత్త పింఛన్‌దారులకు కూడా కొత్త ఏడాది నుంచి పింఛన్లు అందుతాయి."
+   },
+   "image": {
+    "file": "images/2026-12-27-029.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A government office counter. Representative photo.",
+     "te": "ప్రభుత్వ కార్యాలయ కౌంటర్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-030",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "family-aid"
+   ],
+   "headline": {
+    "en": "Rs 20,000 aid for poor families that lost main earner; apply through secretariats",
+    "te": "ప్రధాన సంపాదకుడిని కోల్పోయిన పేద కుటుంబాలకు రూ.20,000 సహాయం; సచివాలయాల ద్వారా దరఖాస్తు"
+   },
+   "body": {
+    "en": "Poor families that lost their main earner will get one-time assistance of Rs 20,000 credited directly to bank accounts, Minister Kondapalli Srinivas said. The deceased must have been aged 18-60, families of those who died on or after April 1, 2026 may apply through village and ward secretariats, and the 2026-27 target is 10,906 beneficiaries across 28 districts.",
+    "te": "ప్రధాన సంపాదకుడిని కోల్పోయిన పేద కుటుంబాలకు ఒకేసారి రూ.20,000 సహాయం నేరుగా బ్యాంక్ ఖాతాల్లో జమ చేస్తామని మంత్రి కొండపల్లి శ్రీనివాస్ చెప్పారు. మరణించినవారి వయసు 18-60 మధ్య ఉండాలని, 2026 ఏప్రిల్ 1న లేదా తర్వాత మరణించినవారి కుటుంబాలు గ్రామ, వార్డు సచివాలయాల ద్వారా దరఖాస్తు చేసుకోవచ్చని, 2026-27లో 28 జిల్లాల్లో 10,906 మంది లబ్ధిదారులు లక్ష్యమని తెలిపారు."
+   }
+  },
+  {
+   "id": "2026-12-27-031",
+   "category": "jobs",
+   "section": "state",
+   "tags": [
+    "excise",
+    "jobs"
+   ],
+   "headline": {
+    "en": "Notification soon for 400 excise constable posts",
+    "te": "400 ఎక్సైజ్ కానిస్టేబుల్ పోస్టులకు త్వరలో నోటిఫికేషన్"
+   },
+   "body": {
+    "en": "The finance department has approved filling 400 constable posts in the state excise department, including 100 approved earlier, through direct recruitment. The excise department is preparing the notification with details of the recruiting agency, exam pattern, qualifications, age limit and selection process.",
+    "te": "గతంలో ఆమోదించిన 100 పోస్టులతో సహా రాష్ట్ర ఎక్సైజ్ శాఖలో 400 కానిస్టేబుల్ పోస్టులను ప్రత్యక్ష నియామకం ద్వారా భర్తీ చేయడానికి ఆర్థిక శాఖ ఆమోదం తెలిపింది. నియామక సంస్థ, పరీక్ష విధానం, అర్హతలు, వయోపరిమితి, ఎంపిక ప్రక్రియ వివరాలతో ఎక్సైజ్ శాఖ నోటిఫికేషన్ సిద్ధం చేస్తోంది."
+   },
+   "image": {
+    "file": "images/2026-12-27-031.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A police outpost. Representative photo.",
+     "te": "పోలీస్ అవుట్‌పోస్ట్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-032",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "class-10",
+    "exams"
+   ],
+   "headline": {
+    "en": "Mission March 2027: 100-day plan for Class 10 public exams",
+    "te": "మిషన్ మార్చి 2027: పదో తరగతి పబ్లిక్ పరీక్షలకు 100 రోజుల ప్రణాళిక"
+   },
+   "body": {
+    "en": "The school education department launched Mission March-2027, a 100-day plan aiming at 100 percent pass results in Class 10 public exams from March 15 to 31, 2027. It includes special teaching in three student categories, daily slip tests, subject-wise revision, answer scripts evaluated within 24 hours, formative assessment in January and pre-finals in February.",
+    "te": "2027 మార్చి 15 నుంచి 31 వరకు జరిగే పదో తరగతి పబ్లిక్ పరీక్షల్లో 100 శాతం ఉత్తీర్ణత లక్ష్యంగా పాఠశాల విద్యా శాఖ మిషన్ మార్చి-2027 అనే 100 రోజుల ప్రణాళికను ప్రారంభించింది. మూడు విద్యార్థి వర్గాల్లో ప్రత్యేక బోధన, రోజువారీ స్లిప్ టెస్టులు, సబ్జెక్టుల వారీగా పునశ్చరణ, 24 గంటల్లో జవాబు పత్రాల మూల్యాంకనం, జనవరిలో ఫార్మేటివ్ అసెస్‌మెంట్, ఫిబ్రవరిలో ప్రీ-ఫైనల్స్ ఇందులో ఉన్నాయి."
+   },
+   "image": {
+    "file": "images/2026-12-27-032.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students preparing for exams. Representative photo.",
+     "te": "పరీక్షలకు సిద్ధమవుతున్న విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Alison wood, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-033",
+   "category": "weather",
+   "section": "state",
+   "tags": [
+    "fog",
+    "vijayawada-airport",
+    "flights"
+   ],
+   "headline": {
+    "en": "Dense fog delays flights at Vijayawada airport; low pressure expected December 29-30",
+    "te": "దట్టమైన పొగమంచుతో విజయవాడ విమానాశ్రయంలో విమానాలు ఆలస్యం; డిసెంబర్ 29-30న అల్పపీడనం అవకాశం"
+   },
+   "body": {
+    "en": "Dense fog delayed flight operations at Vijayawada (Gannavaram) airport on Saturday, with flights from Delhi, Chennai and Hyderabad arriving late and departing flights held for visibility clearance. Nellore district recorded a low of 8 degrees Celsius, and a low-pressure area is expected around December 29 or 30, bringing rain to the south coast and Rayalaseema.",
+    "te": "శనివారం దట్టమైన పొగమంచుతో విజయవాడ (గన్నవరం) విమానాశ్రయంలో విమాన రాకపోకలు ఆలస్యమయ్యాయి; ఢిల్లీ, చెన్నై, హైదరాబాద్ నుంచి వచ్చే విమానాలు ఆలస్యంగా చేరుకున్నాయి, బయలుదేరే విమానాలను దృశ్యమానత స్పష్టమయ్యే వరకు నిలిపారు. నెల్లూరు జిల్లాలో కనిష్ఠ ఉష్ణోగ్రత 8 డిగ్రీల సెల్సియస్ నమోదైంది; డిసెంబర్ 29 లేదా 30 ప్రాంతంలో అల్పపీడనం ఏర్పడి దక్షిణ కోస్తా, రాయలసీమలో వర్షం కురిసే అవకాశం ఉంది."
+   },
+   "image": {
+    "file": "images/2026-12-27-033.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Dense fog over hills. Representative photo.",
+     "te": "కొండలపై దట్టమైన పొగమంచు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Raneakshay00, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-034",
+   "category": "education",
+   "section": "national",
+   "tags": [
+    "kendriya-vidyalaya",
+    "admissions"
+   ],
+   "headline": {
+    "en": "Kendriya Vidyalaya admissions: Class 1 applications January 4 to 23",
+    "te": "కేంద్రీయ విద్యాలయ ప్రవేశాలు: ఒకటో తరగతి దరఖాస్తులు జనవరి 4 నుంచి 23 వరకు"
+   },
+   "body": {
+    "en": "Kendriya Vidyalaya Sangathan announced the 2027-28 admission schedule: online applications for Class 1 and Balvatika-1 and Balvatika-3 run from January 4 to 23, 2027, while Balvatika-2 and Classes 2 to 8 registrations will be taken in the first week of April, subject to vacancies. Parents should keep documents ready and check the official website for full guidelines.",
+    "te": "కేంద్రీయ విద్యాలయ సంగఠన్ 2027-28 ప్రవేశ షెడ్యూల్‌ను ప్రకటించింది: ఒకటో తరగతి, బాలవాటిక-1, బాలవాటిక-3 కోసం ఆన్‌లైన్ దరఖాస్తులు 2027 జనవరి 4 నుంచి 23 వరకు, బాలవాటిక-2, 2 నుంచి 8 తరగతుల నమోదులు ఖాళీలను బట్టి ఏప్రిల్ మొదటి వారంలో తీసుకుంటారు. తల్లిదండ్రులు పత్రాలు సిద్ధంగా ఉంచుకుని పూర్తి మార్గదర్శకాల కోసం అధికారిక వెబ్‌సైట్ చూడాలి."
+   },
+   "image": {
+    "file": "images/2026-12-27-034.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A school campus. Representative photo.",
+     "te": "పాఠశాల ప్రాంగణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-27-035",
+   "category": "health",
+   "section": "national",
+   "tags": [
+    "medicines",
+    "generics"
+   ],
+   "headline": {
+    "en": "Generic medicine supply could get harder, pharma alliance warns on data exclusivity",
+    "te": "డేటా ప్రత్యేకతపై హెచ్చరిక: జెనరిక్ మందుల సరఫరా కష్టమవుతుంది"
+   },
+   "body": {
+    "en": "The Indian Pharmaceutical Alliance opposed introducing clinical-trial data exclusivity in India, warning it would delay generic medicine launches, raise prices and create monopoly-like conditions. Its secretary general said exclusivity would block generic companies from using originator clinical data for a fixed period and urged the government not to implement the provision in the proposed drug law, as it would hurt the generic industry and patients.",
+    "te": "భారతదేశంలో క్లినికల్ ట్రయల్ డేటా ప్రత్యేకతను ప్రవేశపెట్టడాన్ని ఇండియన్ ఫార్మాస్యూటికల్ అలయన్స్ వ్యతిరేకించింది; ఇది జెనరిక్ మందుల ప్రారంభాన్ని ఆలస్యం చేసి ధరలు పెంచి గుత్తాధిపత్యం లాంటి పరిస్థితులు సృష్టిస్తుందని హెచ్చరించింది. నిర్ణీత కాలం పాటు జెనరిక్ కంపెనీలు మూల సంస్థ క్లినికల్ డేటాను వినియోగించకుండా ఇది అడ్డుకుంటుందని, జెనరిక్ పరిశ్రమకు, రోగులకు హాని చేస్తుందని ప్రతిపాదిత ఔషధ చట్టంలో ఈ నిబంధనను అమలు చేయవద్దని దాని సెక్రటరీ జనరల్ ప్రభుత్వాన్ని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-27-035.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Medical training. Representative photo.",
+     "te": "వైద్య శిక్షణ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Roseli1990, CC0"
+   }
+  },
+  {
+   "id": "2026-12-27-036",
+   "category": "welfare",
+   "section": "national",
+   "tags": [
+    "cooking-gas"
+   ],
+   "headline": {
+    "en": "Kharge flags cooking-gas price burden on poor families",
+    "te": "పేద కుటుంబాలపై వంటగ్యాస్ ధర భారాన్ని ప్రస్తావించిన ఖర్గే"
+   },
+   "body": {
+    "en": "Congress president Mallikarjun Kharge criticised the Centre over cooking-gas prices, saying the Ujjwala subsidy has been cut and poor families now pay far more per cylinder than earlier. The figures he cited were not independently verified in the report.",
+    "te": "వంటగ్యాస్ ధరలపై కాంగ్రెస్ అధ్యక్షుడు మల్లికార్జున ఖర్గే కేంద్రాన్ని విమర్శించారు; ఉజ్వల సబ్సిడీ తగ్గించారని, పేద కుటుంబాలు ఇప్పుడు సిలిండర్‌కు గతంలో కంటే చాలా ఎక్కువ చెల్లిస్తున్నాయని అన్నారు. ఆయన పేర్కొన్న గణాంకాలు నివేదికలో స్వతంత్రంగా ధ్రువీకరించబడలేదు."
+   }
+  },
+  {
+   "id": "2026-12-27-037",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "cyber-fraud",
+    "rbi",
+    "refund"
+   ],
+   "headline": {
+    "en": "Cyber fraud: report within three working days for full refund if not your fault",
+    "te": "సైబర్ మోసం: మీ తప్పు లేకపోతే మూడు పని దినాల్లో తెలిపితే పూర్తి వాపసు"
+   },
+   "body": {
+    "en": "Under Reserve Bank rules, if money is lost from an account due to bank negligence or a third-party breach without the customer’s fault, the customer bears no liability and gets a full refund if the bank is informed within three working days of the alert message, with partial liability for later reporting. Victims should also register complaints on the 1930 helpline and the cyber crime portal; new rules from January 1, 2027 will give customers more protection.",
+    "te": "రిజర్వ్ బ్యాంక్ నియమాల ప్రకారం, వినియోగదారు తప్పు లేకుండా బ్యాంక్ నిర్లక్ష్యం లేదా మూడో పక్షం ఉల్లంఘన వల్ల ఖాతా నుంచి డబ్బు పోతే, అలర్ట్ సందేశం వచ్చిన మూడు పని దినాల్లో బ్యాంక్‌కు తెలిపితే వినియోగదారుకు బాధ్యత ఉండదు, పూర్తి డబ్బు వాపసు వస్తుంది; ఆలస్యంగా తెలిపితే పాక్షిక బాధ్యత ఉంటుంది. బాధితులు 1930 హెల్ప్‌లైన్, సైబర్ క్రైమ్ పోర్టల్‌లోనూ ఫిర్యాదు నమోదు చేయాలి; 2027 జనవరి 1 నుంచి కొత్త నియమాలు వినియోగదారులకు మరింత రక్షణ ఇస్తాయి."
+   },
+   "image": {
+    "file": "images/2026-12-27-037.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A mobile payment at a card terminal. Representative photo.",
+     "te": "కార్డ్ టెర్మినల్ వద్ద మొబైల్ చెల్లింపు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "HLundgaard, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-27-038",
+   "category": "transport",
+   "section": "national",
+   "tags": [
+    "railways",
+    "stone-pelting",
+    "fine"
+   ],
+   "headline": {
+    "en": "Draft rules: Rs 3,000 fine for pelting stones at trains",
+    "te": "ముసాయిదా నియమాలు: రైళ్లపై రాళ్లు రువ్వితే రూ.3,000 జరిమానా"
+   },
+   "body": {
+    "en": "The Centre has drafted strict rules in a Railway Act amendment bill to be introduced in the Rajya Sabha on Monday: pelting stones, blankets and similar items at trains or passengers will draw a Rs 3,000 fine, and failure to pay means 24 hours in jail or a Rs 10,000 fine. Damaging railway property can bring a year in jail or a Rs 5,000 fine, repeat offences up to three years, and throwing blankets and similar items that endanger passengers a Rs 2,000 fine.",
+    "te": "సోమవారం రాజ్యసభలో ప్రవేశపెట్టనున్న రైల్వే చట్ట సవరణ బిల్లులో కేంద్రం కఠిన నియమాల ముసాయిదా రూపొందించింది: రైళ్లు లేదా ప్రయాణికులపై రాళ్లు, దుప్పట్లు వంటివి రువ్వితే రూ.3,000 జరిమానా, చెల్లించకపోతే 24 గంటల జైలు లేదా రూ.10,000 జరిమానా. రైల్వే ఆస్తిని ధ్వంసం చేస్తే ఏడాది జైలు లేదా రూ.5,000 జరిమానా, పునరావృత నేరాలకు మూడేళ్ల వరకు శిక్ష, ప్రయాణికులకు ప్రమాదం కలిగించే దుప్పట్లు వంటివి విసిరితే రూ.2,000 జరిమానా విధించవచ్చు."
+   },
+   "image": {
+    "file": "images/2026-12-27-038.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Visakhapatnam Junction railway station. Representative photo.",
+     "te": "విశాఖపట్నం జంక్షన్ రైల్వే స్టేషన్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  }
+ ]
+}

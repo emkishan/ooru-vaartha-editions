@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "locality": "srikakulam",
+ "editions": [
+  {
+   "date": "2026-12-27",
+   "path": "srikakulam/2026/2026-12/2026-12-27.json",
+   "brief_count": 30,
+   "corrected": false
+  }
+ ],
+ "held_dates": []
+}

@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "locality": "anantapur",
+ "editions": [
+  {
+   "date": "2026-12-27",
+   "path": "anantapur/2026/2026-12/2026-12-27.json",
+   "brief_count": 39,
+   "corrected": false
+  }
+ ],
+ "held_dates": []
+}

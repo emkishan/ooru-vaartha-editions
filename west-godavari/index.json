@@ -1,0 +1,13 @@
+{
+ "schema_version": 1,
+ "locality": "west-godavari",
+ "editions": [
+  {
+   "date": "2026-12-27",
+   "path": "west-godavari/2026/2026-12/2026-12-27.json",
+   "brief_count": 35,
+   "corrected": false
+  }
+ ],
+ "held_dates": []
+}

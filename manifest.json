@@ -10,6 +10,136 @@
    "latest_edition_date": "2026-12-27",
    "latest": "visakhapatnam/2026/2026-12/2026-12-27.json",
    "index": "visakhapatnam/index.json"
+  },
+  {
+   "slug": "amaravati",
+   "name": {
+    "en": "Amaravati",
+    "te": "అమరావతి"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "amaravati/2026/2026-12/2026-12-27.json",
+   "index": "amaravati/index.json"
+  },
+  {
+   "slug": "guntur",
+   "name": {
+    "en": "Guntur",
+    "te": "గుంటూరు"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "guntur/2026/2026-12/2026-12-27.json",
+   "index": "guntur/index.json"
+  },
+  {
+   "slug": "east-godavari",
+   "name": {
+    "en": "East Godavari",
+    "te": "తూర్పు గోదావరి"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "east-godavari/2026/2026-12/2026-12-27.json",
+   "index": "east-godavari/index.json"
+  },
+  {
+   "slug": "srikakulam",
+   "name": {
+    "en": "Srikakulam",
+    "te": "శ్రీకాకుళం"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "srikakulam/2026/2026-12/2026-12-27.json",
+   "index": "srikakulam/index.json"
+  },
+  {
+   "slug": "anantapur",
+   "name": {
+    "en": "Anantapur",
+    "te": "అనంతపురం"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "anantapur/2026/2026-12/2026-12-27.json",
+   "index": "anantapur/index.json"
+  },
+  {
+   "slug": "chittoor",
+   "name": {
+    "en": "Chittoor",
+    "te": "చిత్తూరు"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "chittoor/2026/2026-12/2026-12-27.json",
+   "index": "chittoor/index.json"
+  },
+  {
+   "slug": "palnadu",
+   "name": {
+    "en": "Palnadu",
+    "te": "పల్నాడు"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "palnadu/2026/2026-12/2026-12-27.json",
+   "index": "palnadu/index.json"
+  },
+  {
+   "slug": "ysr-kadapa",
+   "name": {
+    "en": "YSR Kadapa",
+    "te": "వైఎస్ఆర్ కడప"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "ysr-kadapa/2026/2026-12/2026-12-27.json",
+   "index": "ysr-kadapa/index.json"
+  },
+  {
+   "slug": "nellore",
+   "name": {
+    "en": "Nellore",
+    "te": "నెల్లూరు"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "nellore/2026/2026-12/2026-12-27.json",
+   "index": "nellore/index.json"
+  },
+  {
+   "slug": "prakasam",
+   "name": {
+    "en": "Prakasam",
+    "te": "ప్రకాశం"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "prakasam/2026/2026-12/2026-12-27.json",
+   "index": "prakasam/index.json"
+  },
+  {
+   "slug": "anakapalli",
+   "name": {
+    "en": "Anakapalli",
+    "te": "అనకాపల్లి"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "anakapalli/2026/2026-12/2026-12-27.json",
+   "index": "anakapalli/index.json"
+  },
+  {
+   "slug": "vizianagaram",
+   "name": {
+    "en": "Vizianagaram",
+    "te": "విజయనగరం"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "vizianagaram/2026/2026-12/2026-12-27.json",
+   "index": "vizianagaram/index.json"
+  },
+  {
+   "slug": "west-godavari",
+   "name": {
+    "en": "West Godavari",
+    "te": "పశ్చిమ గోదావరి"
+   },
+   "latest_edition_date": "2026-12-27",
+   "latest": "west-godavari/2026/2026-12/2026-12-27.json",
+   "index": "west-godavari/index.json"
   }
  ]
 }
