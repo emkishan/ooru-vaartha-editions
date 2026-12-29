@@ -1,0 +1,1397 @@
+{
+ "schema_version": 1,
+ "locality": "visakhapatnam",
+ "edition_date": "2026-12-29",
+ "published_at": "2026-12-29T06:00:00+05:30",
+ "briefs": [
+  {
+   "id": "2026-12-29-001",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "Madhurawada",
+    "GVMC"
+   ],
+   "headline": {
+    "te": "మధురవాడలో నేడు తాగునీటి సరఫరా నిలిపివేత; ట్యాంకర్ల ఏర్పాటు",
+    "en": "Drinking-water supply halted today in Madhurawada wards 6-10; tankers arranged"
+   },
+   "body": {
+    "te": "గోస్తనీ హెడ్ వాటర్ వర్క్స్ నుంచి మధురవాడకు నీరు సరఫరా చేసే 700 మి.మీ. ప్రధాన పైప్‌లైన్‌కు లీకేజీ రావడంతో మంగళవారం పాత వార్డులు 6, 7, 8, 9, 10 పరిధిలోని పలు కాలనీలకు తాగునీటి సరఫరా నిలిపివేశారు. పీఎం పాలెం, ఎంవీపీ కాలనీ, వైభవ్ నగర్, బక్కన్నపాలెం తదితర ప్రాంతాలు ప్రభావితమవుతాయి. ప్రజలకు ట్యాంకర్ల ద్వారా నీరు అందించే ఏర్పాట్లు చేశారు; అవసరమైనవారు 82976 52049, 96031 52887, 99084 77519 నంబర్లకు సంప్రదించవచ్చు.",
+    "en": "Drinking-water supply is halted today, Tuesday, in old wards 6, 7, 8, 9 and 10 of the Madhurawada zone while a leak in the 700 mm main pipeline from the Gosthani head water works is repaired. Areas affected include PM Palem, MVP Colony, Vaibhav Nagar and Bakkanapalem, among other colonies. Tanker supply has been arranged; residents can call 82976 52049, 96031 52887 or 99084 77519."
+   },
+   "image": {
+    "file": "images/2026-12-29-001.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "తాగునీటి కుళాయి. ప్రాతినిధ్య చిత్రం.",
+     "en": "A drinking-water tap. Representative photo."
+    },
+    "credit": "Vershita yadav, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-002",
+   "category": "events",
+   "section": "local",
+   "tags": [
+    "Visakha Utsav",
+    "Beach Road"
+   ],
+   "headline": {
+    "te": "విశాఖ ఉత్సవ్ ఏర్పాట్లు డిసెంబర్ 30 సాయంత్రానికల్లా పూర్తి చేయాలి",
+    "en": "Visakha Utsav arrangements to be ready by December 30 evening; help desks at airport, station"
+   },
+   "body": {
+    "te": "జనవరి 1 నుంచి 3 వరకు జరిగే విశాఖ ఉత్సవ్ ఏర్పాట్లన్నీ డిసెంబర్ 30 సాయంత్రానికల్లా పూర్తి చేయాలని జిల్లా కలెక్టర్ అధికారులను ఆదేశించారు. బీచ్ రోడ్‌లో కార్నివాల్, ఫుడ్ ఫెస్టివల్, హాట్ ఎయిర్ బెలూన్లు, పిల్లల కోసం ఆర్‌ఎఫ్‌ఐడీ ట్యాగులు, వైద్య శిబిరాలు, పార్కింగ్, మొబైల్ టాయిలెట్లు ఏర్పాటు చేస్తున్నారు. విమానాశ్రయం, రైల్వే స్టేషన్‌లో పర్యాటకుల కోసం హెల్ప్ డెస్కులు ఏర్పాటు చేయనున్నారు.",
+    "en": "All arrangements for Visakha Utsav, to be held from January 1 to 3, must be ready by the evening of December 30, the district collector has directed officials. The festival will include a Beach Road carnival, a food festival, hot-air balloons, RFID tags for children, medical camps, parking and mobile toilets. Help desks for visitors will be set up at the airport and the railway station."
+   },
+   "image": {
+    "file": "images/2026-12-29-002.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "బీచ్ సమీపంలో సాయంత్రం సమావేశ ప్రదేశం. ప్రాతినిధ్య చిత్రం.",
+     "en": "An evening gathering place by the beach. Representative photo."
+    },
+    "credit": "Udhay7, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-003",
+   "category": "events",
+   "section": "local",
+   "tags": [
+    "tourism",
+    "VMRDA",
+    "Kailasagiri"
+   ],
+   "headline": {
+    "te": "వారం రోజుల్లో 99,309 మంది పర్యాటకులు; ప్రదేశాలు ఉదయం 7.30 నుంచే తెరుస్తారు",
+    "en": "99,309 tourists visited city attractions last week; sites now open from 7.30 a.m."
+   },
+   "body": {
+    "te": "గత వారం నగరంలోని పర్యాటక ప్రదేశాలు, మ్యూజియంలను 99,309 మంది సందర్శించగా, సుమారు రూ.57.96 లక్షల ఆదాయం వచ్చిందని అధికారులు తెలిపారు. క్రిస్మస్, నూతన సంవత్సర రద్దీ దృష్ట్యా పర్యాటక ప్రదేశాలు, మ్యూజియంలు, పార్కులు ఉదయం 10 గంటలకు బదులు 7.30 గంటల నుంచే తెరవాలని నిర్ణయించారు. కైలాసగిరి వద్ద పార్కింగ్, రద్దీ నియంత్రణకు ప్రత్యేక ఏర్పాట్లు చేస్తున్నారు.",
+    "en": "As many as 99,309 tourists visited the city's attractions and museums last week, bringing in about Rs 57.96 lakh in revenue, officials said. With the Christmas and New Year rush, tourist places, museums and parks will now open from 7.30 a.m. instead of 10 a.m. Special parking and crowd-control arrangements are being made near Kailasagiri."
+   },
+   "image": {
+    "file": "images/2026-12-29-003.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "పైనుంచి రుషికొండ బీచ్. ప్రాతినిధ్య చిత్రం.",
+     "en": "Rushikonda beach from above. Representative photo."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-004",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "Rushikonda",
+    "High Court"
+   ],
+   "headline": {
+    "te": "కోర్టు కేసులు పెండింగ్‌లో ఉండగా రుషికొండ భవనాల సందర్శనకు అనుమతులా?",
+    "en": "Permissions for Rushikonda palace visits questioned while High Court cases are pending"
+   },
+   "body": {
+    "te": "రుషికొండ భవనాలపై హైకోర్టులో కేసులు పెండింగ్‌లో ఉండగా, రూ.100 టికెట్‌తో ప్రజల సందర్శనకు అనుమతులు ఎలా ఇచ్చారని మాజీ కార్పొరేటర్ ప్రశ్నించారు. ఆక్యుపెన్సీ సర్టిఫికెట్ లేకుండా సందర్శనలు అనుమతించడం, నిపుణుల కమిటీ సిఫార్సులు అమలు చేయకపోవడం సరికాదని ఆయన అన్నారు. హైకోర్టు తీర్పు వచ్చేవరకు భవనాలను ప్రైవేటు వ్యక్తులకు అప్పగించవద్దని డిమాండ్ చేశారు.",
+    "en": "A former corporator has questioned how public visits to the Rushikonda buildings were permitted with a Rs 100 ticket while cases are pending in the High Court. He said allowing visits without an occupancy certificate and without implementing an expert committee's recommendations on coastal-regulation violations was not proper. He demanded that the buildings not be handed over to private parties until the High Court verdict."
+   },
+   "image": {
+    "file": "images/2026-12-29-004.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "సముద్ర తీరం. ప్రాతినిధ్య చిత్రం.",
+     "en": "A coastline. Representative photo."
+    },
+    "credit": "Drashokk, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-005",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "GNM",
+    "KGH",
+    "VIMS"
+   ],
+   "headline": {
+    "te": "జీఎన్‌ఎం పరీక్షలు ప్రారంభం; కాపీయింగ్ ఆరోపణలపై విచారణ డిమాండ్",
+    "en": "GNM nursing exams begin at KGH and VIMS amid copying allegations"
+   },
+   "body": {
+    "te": "జనరల్ నర్సింగ్ అండ్ మిడ్‌వైఫరీ (జీఎన్‌ఎం) విద్యార్థుల పరీక్షలు మంగళవారం ప్రారంభమయ్యాయి. కేజీహెచ్ నర్సింగ్ స్కూల్ కేంద్రంలో 19 కళాశాలలకు చెందిన సుమారు 900 మంది, విమ్స్ కేంద్రంలో 15 కళాశాలలకు చెందిన 700 మంది పరీక్ష రాస్తున్నారు. ప్రైవేటు నర్సింగ్ కళాశాలలు డబ్బులు తీసుకుని కాపీయింగ్‌కు సహకరిస్తున్నాయన్న ఆరోపణలు వస్తున్నాయి; అధికారులు వీటిపై దృష్టి సారించాలని కోరుతున్నారు.",
+    "en": "General Nursing and Midwifery (GNM) examinations began on Tuesday, with about 900 students from 19 colleges at the KGH School of Nursing centre and 700 students from 15 colleges at the VIMS centre. There are allegations that some private nursing colleges collect money and facilitate copying in the exams. Officials have been urged to look into the allegations."
+   },
+   "image": {
+    "file": "images/2026-12-29-005.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "వైద్య శిక్షణ. ప్రాతినిధ్య చిత్రం.",
+     "en": "Medical training. Representative photo."
+    },
+    "credit": "Roseli1990, CC0"
+   }
+  },
+  {
+   "id": "2026-12-29-006",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "GVMC",
+    "tender"
+   ],
+   "headline": {
+    "te": "జీవీఎంసీ టైర్ల టెండర్‌లో నిబంధనలు ఉల్లంఘించారని ఆరోపణలు",
+    "en": "GVMC tyre tender: cheaper brands allegedly supplied against tender conditions"
+   },
+   "body": {
+    "te": "పారిశుద్ధ్య వాహనాల కోసం సుమారు రూ.2 కోట్ల విలువైన టైర్లు, ట్యూబులు, ఫ్లాపుల టెండర్‌లో కేవలం మూడు ప్రముఖ కంపెనీల టైర్లే సరఫరా చేయాలని నిబంధన ఉన్నప్పటికీ, కాంట్రాక్టర్ కొన్ని జోన్లకు చౌక బ్రాండ్ల టైర్లు సరఫరా చేశాడని ఆరోపణలు వస్తున్నాయి. నాణ్యత తనిఖీని పక్కదారి పట్టించారని సిబ్బంది ఉన్నతాధికారులకు ఫిర్యాదు చేశారు. ఈ ఆరోపణలపై విచారణ చేయాలని కోరుతున్నారు.",
+    "en": "In a GVMC tender worth about Rs 2 crore for tyres, tubes and flaps for sanitation vehicles, the contractor allegedly supplied cheaper-brand tyres to some zones even though the tender specified only three major companies' tyres. Staff have complained to senior officials that quality checks were bypassed. An inquiry into the allegations has been sought."
+   },
+   "image": {
+    "file": "images/2026-12-29-006.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "రోడ్డు పక్కన నిలిపిన వాహనాలు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Vehicles parked along a road. Representative photo."
+    },
+    "credit": "Ashish Choudhary, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2026-12-29-007",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "waste",
+    "GVMC"
+   ],
+   "headline": {
+    "te": "కోడి వ్యర్థాలను చేపల చెరువులకు మళ్లిస్తున్న ముఠా; పెల్లెట్ ప్లాంట్ ప్రతిపాదన నిలిచిపోయింది",
+    "en": "Chicken-shop waste allegedly diverted to fish ponds; GVMC pellet plant shelved"
+   },
+   "body": {
+    "te": "కోడి దుకాణాల వ్యర్థాలను చేపల చెరువులకు మళ్లిస్తూ ఒక ముఠా సుమారు రూ.6 కోట్ల వరకు సంపాదిస్తోందని ఆరోపణలు వస్తున్నాయి. వ్యర్థాల ప్రాసెసింగ్ కోసం జీవీఎంసీ ప్రతిపాదించిన పెల్లెట్ ప్లాంట్ టెండర్లు పిలిచినప్పటికీ ముందుకు సాగలేదు. వ్యర్థాల నిర్వహణపై పర్యవేక్షణ పెంచాలని కోరుతున్నారు.",
+    "en": "A gang allegedly diverting chicken-shop waste to fish ponds is earning up to about Rs 6 crore, it is alleged. A GVMC pellet-plant proposal for processing the waste has remained shelved despite tenders being called. Better monitoring of waste handling has been sought."
+   },
+   "image": {
+    "file": "images/2026-12-29-007.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "చెత్త డబ్బాలు, నగర వీధి. ప్రాతినిధ్య చిత్రం.",
+     "en": "Waste bins and a city street. Representative photo."
+    },
+    "credit": "MaplesyrupSushi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-008",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "cyber fraud"
+   ],
+   "headline": {
+    "te": "నకిలీ పెట్టుబడి యాప్‌లతో రూ.92.51 లక్షల సైబర్ మోసం; అప్రమత్తంగా ఉండాలి",
+    "en": "Rs 92.51 lakh lost to fake investment apps; police warn against online fraud"
+   },
+   "body": {
+    "te": "నకిలీ పెట్టుబడి, ట్రేడింగ్ యాప్‌ల ద్వారా నవంబర్, డిసెంబర్‌లో నగరవాసులు రూ.92.51 లక్షలు కోల్పోయారని పోలీసులు తెలిపారు. డిజిటల్ అరెస్ట్, షేర్ మార్కెట్ పెట్టుబడుల పేరుతో మోసగాళ్లు లక్షల రూపాయలు దోచుకున్న ఘటనలు కూడా నమోదయ్యాయి. తెలియని యాప్‌లు, లింకుల ద్వారా పెట్టుబడులు పెట్టవద్దని, మోసం జరిగితే వెంటనే ఫిర్యాదు చేయాలని పోలీసులు సూచిస్తున్నారు.",
+    "en": "City residents lost Rs 92.51 lakh through fake investment and trading apps in November and December, police said. Cases of fraudsters swindling lakhs of rupees in the name of digital arrest and stock-market investments have also been reported. Police advise against investing through unknown apps and links, and ask victims to complain immediately."
+   },
+   "image": {
+    "file": "images/2026-12-29-008.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "ఆన్‌లైన్ మోసంపై హెచ్చరికతో స్మార్ట్‌ఫోన్. ప్రాతినిధ్య చిత్రం.",
+     "en": "A smartphone warning about online fraud. Representative photo."
+    },
+    "credit": "Dennis Cortés, CC0"
+   }
+  },
+  {
+   "id": "2026-12-29-009",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "PGRS",
+    "Collectorate",
+    "GVMC"
+   ],
+   "headline": {
+    "te": "పీజీఆర్‌ఎస్‌లో 348 వినతులు; గడువులోగా పరిష్కరించాలని కలెక్టర్ ఆదేశం",
+    "en": "348 petitions at Monday PGRS; collector orders resolution within deadline"
+   },
+   "body": {
+    "te": "సోమవారం కలెక్టరేట్‌లో జరిగిన ప్రజా ఫిర్యాదుల పరిష్కార వేదిక (పీజీఆర్‌ఎస్)లో 348 వినతులు అందాయి; వీటిలో రెవెన్యూ 65, జీవీఎంసీ 67, పోలీసు 16, ఇతర శాఖలవి 200 ఉన్నాయి. ప్రతి వినతిని గడువులోగా పరిష్కరించి స్పష్టమైన ఎండార్స్‌మెంట్ ఇవ్వాలని కలెక్టర్ ఆదేశించారు. జీవీఎంసీకి వచ్చిన 67 వినతుల్లో 37 టౌన్ ప్లానింగ్‌కు సంబంధించినవే; నగర పోలీసు వేదికలో 90 ఫిర్యాదులు అందాయి.",
+    "en": "As many as 348 petitions were received at Monday's Public Grievance Redressal System programme at the Collectorate: 65 on revenue, 67 on GVMC, 16 on police and 200 on other departments. The collector directed officials to resolve every petition within the deadline with clear endorsements. Of the 67 GVMC petitions, 37 were on town planning alone, and 90 complaints were received at the city police grievance forum."
+   },
+   "image": {
+    "file": "images/2026-12-29-009.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "రిజిస్ట్రేషన్ కార్యాలయం. ప్రాతినిధ్య చిత్రం.",
+     "en": "A registration office. Representative photo."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-010",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "job fair",
+    "Anandapuram"
+   ],
+   "headline": {
+    "te": "ఆనందపురం గాయత్రీ డిగ్రీ కళాశాలలో డిసెంబర్ 30న జాబ్ మేళా",
+    "en": "Job fair at Gayatri Degree College, Anandapuram, on December 30"
+   },
+   "body": {
+    "te": "ఆనందపురంలోని గాయత్రీ డిగ్రీ కళాశాలలో డిసెంబర్ 30 ఉదయం 9 గంటలకు జాబ్ మేళా జరుగుతుంది. డిగ్రీ లేదా డిప్లొమా పూర్తి చేసి, 21 నుంచి 27 ఏళ్ల వయసు ఉన్న యువత ధ్రువపత్రాలతో హాజరుకావచ్చు. వివరాల కోసం 98663 55904, 63020 04504 నంబర్లకు సంప్రదించవచ్చు.",
+    "en": "A job fair will be held at Gayatri Degree College, Anandapuram, on December 30 from 9 a.m. Youth aged 21 to 27 who have completed a degree or diploma can attend with their certificates. For details, call 98663 55904 or 63020 04504."
+   },
+   "image": {
+    "file": "images/2026-12-29-010.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "జాబ్ ఫెయిర్‌లో యువత. ప్రాతినిధ్య చిత్రం.",
+     "en": "Young people at a job fair. Representative photo."
+    },
+    "credit": "Bianca ciw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-011",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "railways",
+    "trains"
+   ],
+   "headline": {
+    "te": "జనవరి 1 నుంచి నాలుగు రైళ్ల నంబర్లు మార్పు",
+    "en": "Four train numbers change from January 1; note the new numbers"
+   },
+   "body": {
+    "te": "జనవరి 1, 2027 నుంచి నాలుగు సూపర్‌ఫాస్ట్ రైళ్లు నాన్-సూపర్‌ఫాస్ట్‌గా మారిన నంబర్లతో నడుస్తాయి. విశాఖపట్నం–అమృత్‌సర్ హిరాఖండ్ ఎక్స్‌ప్రెస్ 20807 బదులు 18513గా, అమృత్‌సర్–విశాఖపట్నం 20808 బదులు 18514గా మారుతుంది. విశాఖపట్నం–గుంటూరు ఉదయ్ ఎక్స్‌ప్రెస్ 22875 బదులు 18531గా, తిరుగు ప్రయాణం 22876 బదులు 18532గా నడుస్తుంది. ప్రయాణికులు కొత్త నంబర్లు గమనించాలి.",
+    "en": "From January 1, 2027, four superfast trains will run as non-superfast services with changed numbers. The Visakhapatnam-Amritsar Hirakud Express changes from 20807 to 18513, and the Amritsar-Visakhapatnam service from 20808 to 18514. The Visakhapatnam-Guntur Uday Express changes from 22875 to 18531, and the return service from 22876 to 18532. Passengers should note the new numbers."
+   },
+   "image": {
+    "file": "images/2026-12-29-011.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "విశాఖపట్నం రైల్వే స్టేషన్. ప్రాతినిధ్య చిత్రం.",
+     "en": "Visakhapatnam railway station. Representative photo."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-012",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "bus shelters",
+    "Bhogapuram airport"
+   ],
+   "headline": {
+    "te": "భోగాపురం విమానాశ్రయ ప్రయాణికుల కోసం స్మార్ట్ బస్ షెల్టర్లు",
+    "en": "Smart bus shelters planned for Bhogapuram airport passengers, about Rs 31 lakh each"
+   },
+   "body": {
+    "te": "భోగాపురం విమానాశ్రయ ప్రయాణికుల కోసం జీవీఎంసీ స్మార్ట్ బస్ షెల్టర్లు నిర్మిస్తోంది. మొదటి దశలో ఆరు షెల్టర్లు, ఒక్కోదానికి సుమారు రూ.31 లక్షల అంచనాతో, కుర్చీలు, ఏసీ, సెల్‌ఫోన్ ఛార్జింగ్, తాగునీటి సౌకర్యాలతో ఏర్పాటు చేస్తున్నారు. టెండర్ నిబంధనలపై సందేహాలు వ్యక్తమవుతున్నాయి.",
+    "en": "GVMC is building smart bus shelters for Bhogapuram airport passengers, starting with six shelters estimated at about Rs 31 lakh each, with seating, air-conditioning, mobile charging points and drinking water. Doubts have been raised over the tender conditions."
+   },
+   "image": {
+    "file": "images/2026-12-29-012.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "రోడ్డుపై బస్సు. ప్రాతినిధ్య చిత్రం.",
+     "en": "A bus on the road. Representative photo."
+    },
+    "credit": "Trishik Bose, Pexels"
+   }
+  },
+  {
+   "id": "2026-12-29-013",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "lakes",
+    "encroachment"
+   ],
+   "headline": {
+    "te": "ఆక్రమణల్లో చెరువులు: నాగరంపాలెం, వెంకట పాత్రాజు చెరువులు కుంచించుకుపోతున్నాయి",
+    "en": "Lakes shrinking under encroachment at Nagarampalem and Padmanabham"
+   },
+   "body": {
+    "te": "మధురవాడ 8వ వార్డులోని నాగరంపాలెం చెరువును శిథిలాలతో నింపి దుకాణాల కోసం చదును చేస్తున్నారని, 2018లో కేటాయించిన రూ.2.5 కోట్ల పనులు నిలిచిపోయాయని తెలిసింది. పద్మనాభం మండలం మద్దిలపాలెంలోని వెంకట పాత్రాజు చెరువు 25 ఎకరాల నుంచి సుమారు 10 ఎకరాలకు కుంచించుకుపోయింది; సుమారు 1,200 ఎకరాల ఆయకట్టు ప్రభావితమవుతోంది. చెరువులను కాపాడాలని రైతులు అధికారులను కోరుతున్నారు.",
+    "en": "The Nagarampalem lake in GVMC's 8th ward, Madhurawada, is being filled with debris and levelled for shops, while works for which Rs 2.5 crore was allocated in 2018 have stalled. The Venkata Patraja lake at Maddilapalem in Padmanabham mandal has shrunk from 25 acres to about 10 acres, affecting an ayacut of about 1,200 acres. Farmers have asked officials to protect the lakes."
+   },
+   "image": {
+    "file": "images/2026-12-29-013.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "చెరువులో ఏరేషన్ వ్యవస్థలు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Aeration systems in a pond. Representative photo."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-014",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "ration",
+    "PDS"
+   ],
+   "headline": {
+    "te": "రేషన్ దుకాణాల్లో క్యూఆర్ స్కానింగ్ వాయిదా వేయాలని డీలర్ల డిమాండ్",
+    "en": "Ration dealers seek postponement of QR scanning in depots"
+   },
+   "body": {
+    "te": "రేషన్ దుకాణాల్లో క్యూఆర్ కోడ్ స్కానింగ్ విధానాన్ని బియ్యం పంపిణీ పూర్తయ్యే వరకు వాయిదా వేయాలని, విధానాన్ని సరళీకరించాలని రేషన్ డీలర్ల సంఘం అధికారులను కోరింది. స్కానింగ్ వల్ల లబ్ధిదారులకు, డీలర్లకు ఆచరణాత్మక ఇబ్బందులు ఎదురవుతున్నాయని, కమిషన్ సమస్యలను నెల రోజుల్లో పరిష్కరించాలని డీలర్లు డిమాండ్ చేశారు.",
+    "en": "The ration dealers' association has asked officials to postpone QR-code scanning in ration depots until rice distribution to cardholders is completed, and to simplify the system. Dealers say scanning causes practical difficulties for beneficiaries and dealers, and have demanded that their commission problems be resolved within a month."
+   },
+   "image": {
+    "file": "images/2026-12-29-014.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "రేషన్ దుకాణం. ప్రాతినిధ్య చిత్రం.",
+     "en": "A ration shop. Representative photo."
+    },
+    "credit": "Rajasekhar1961, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-015",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "Panchagramala",
+    "Simhachalam"
+   ],
+   "headline": {
+    "te": "పంచగ్రామాల 719 మందికి భూ హక్కు పత్రాలు వెంటనే ఇవ్వాలని డిమాండ్",
+    "en": "Distribute land certificates to 719 Panchagramala families immediately, demand raised"
+   },
+   "body": {
+    "te": "సింహాచలం పంచగ్రామాల్లో భూ హక్కు పత్రాల కోసం ఎదురుచూస్తున్న 719 మందికి వెంటనే పత్రాలు పంపిణీ చేయాలని డిమాండ్ వచ్చింది. 2000లో జారీ చేసిన ఉత్తర్వుల ప్రకారం సుమారు 2,485 మందికి పత్రాలు మంజూరైనా, పూర్తి మొత్తం చెల్లించిన 719 మంది ఇంకా ఎదురుచూస్తున్నారు. శాసనమండలి హామీల కమిటీ సింహాచలంలో పంచగ్రామాల సమస్యపై సమీక్షించింది.",
+    "en": "There is a demand to immediately distribute land-right certificates to 719 people still waiting in the Simhachalam Panchagramala villages. Although certificates were granted to about 2,485 people under a government order issued in 2000, 719 who paid the full amount are still waiting. A Legislative Council assurances committee reviewed the Panchagramala issue at Simhachalam."
+   },
+   "image": {
+    "file": "images/2026-12-29-015.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "గృహ సముదాయాలు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Housing blocks. Representative photo."
+    },
+    "credit": "IM3847, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-016",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "Narsipatnam",
+    "municipality"
+   ],
+   "headline": {
+    "te": "నర్సీపట్నం మున్సిపల్ కౌన్సిల్ తొలి సమావేశం; రూ.267.70 కోట్ల అభివృద్ధి పనులు",
+    "en": "First Narsipatnam municipal council meeting; Rs 267.70 crore development works"
+   },
+   "body": {
+    "te": "నర్సీపట్నం మున్సిపాలిటీ తొలి సాధారణ కౌన్సిల్ సమావేశం సోమవారం ప్రశాంతంగా జరిగింది; 33 శాతం మహిళా రిజర్వేషన్ బిల్లును ఏకగ్రీవంగా ఆమోదించారు. పట్టణంలో రూ.267.70 కోట్ల విలువైన అభివృద్ధి పనులు జరుగుతున్నాయని, తాగునీటి కోసం రూ.186 కోట్లు కేటాయించారని చైర్‌పర్సన్ తెలిపారు. వందలాది సీసీ రోడ్లు, డ్రైన్ల పనులు కూడా చేపట్టారు.",
+    "en": "The first general council meeting of Narsipatnam municipality was held peacefully on Monday, and a 33 percent women reservation bill was approved unanimously. Development works worth Rs 267.70 crore are under way in the town, including Rs 186 crore for drinking water, the chairperson said. Hundreds of cement-concrete roads and drains are also being taken up."
+   },
+   "image": {
+    "file": "images/2026-12-29-016.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "నిర్మాణంలో ఉన్న భవనం. ప్రాతినిధ్య చిత్రం.",
+     "en": "A building under construction. Representative photo."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-29-017",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "Anakapalli",
+    "traffic"
+   ],
+   "headline": {
+    "te": "అనకాపల్లిలో భారీ వాహనాలపై చర్యలు; 15 వాహనాలకు రూ.80,000 జరిమానా",
+    "en": "Heavy-vehicle crackdown in Anakapalli: 15 vehicles fined Rs 80,000"
+   },
+   "body": {
+    "te": "అనకాపల్లి పట్టణంలోకి భారీ వాహనాల ప్రవేశంపై 24 గంటల నిషేధాన్ని అమలు చేస్తూ ట్రాఫిక్ పోలీసులు ప్రత్యేక తనిఖీలు చేశారు. నిబంధనలు ఉల్లంఘించిన 15 భారీ వాహనాలకు మొత్తం రూ.80,000 జరిమానా విధించారు; అధిక లోడుతో ఉన్న రెండు వాహనాలకు ఒక్కోదానికి రూ.20,000 చొప్పున జరిమానా వేశారు. కాశీంకోట వద్ద జాతీయ రహదారిపై అక్రమ పార్కింగ్ చేసిన సుమారు 35 వాహనాలకు రూ.50,000 జరిమానా విధించారు.",
+    "en": "Traffic police conducted special checks enforcing the 24-hour ban on heavy vehicles entering Anakapalli town. Fifteen heavy vehicles that violated the rules were fined a total of Rs 80,000, including Rs 20,000 each on two overloaded vehicles. Near Kasimkota, about 35 vehicles illegally parked on the national highway were fined Rs 50,000 in total."
+   },
+   "image": {
+    "file": "images/2026-12-29-017.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "రహదారిపై ట్రక్కు. ప్రాతినిధ్య చిత్రం.",
+     "en": "A truck on a highway. Representative photo."
+    },
+    "credit": "Wasiul Bahar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-018",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "Kurupam Market"
+   ],
+   "headline": {
+    "te": "కురపాం మార్కెట్ వ్యాపారుల ధర్నా; జీవనోపాధి కాపాడాలని డిమాండ్",
+    "en": "Kurupam Market traders protest, seek protection of livelihood"
+   },
+   "body": {
+    "te": "కురపాం మార్కెట్ చిన్న వ్యాపారులు సోమవారం కలెక్టరేట్ వద్ద ధర్నా చేసి, అభివృద్ధి పేరుతో తమ జీవనోపాధిని దెబ్బతీసే చర్యలు ఆపాలని కోరారు. దేవాదాయ అధికారులు కొన్ని దుకాణాల పైకప్పు రేకులు తొలగించి ఖాళీ చేయాలని ఒత్తిడి చేస్తున్నారని వ్యాపారులు ఆరోపించారు. దశాబ్దాలుగా ఇక్కడే వ్యాపారం చేస్తున్నామని వారు తెలిపారు.",
+    "en": "Small traders of Kurupam Market protested at the Collectorate on Monday, asking that action harming their livelihood in the name of development be stopped. Traders alleged that endowment officials removed roof sheets of some shops and are pressuring them to vacate. They said they have been doing business there for decades."
+   },
+   "image": {
+    "file": "images/2026-12-29-018.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "స్టాళ్లతో మార్కెట్. ప్రాతినిధ్య చిత్రం.",
+     "en": "A market with stalls. Representative photo."
+    },
+    "credit": "Acred99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-29-019",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "Anakapalli",
+    "dumping yard"
+   ],
+   "headline": {
+    "te": "అనకాపల్లి డంపింగ్ యార్డును మార్చాలని డిమాండ్; పాఠశాల విద్యార్థులకు ఇబ్బంది",
+    "en": "Shift Anakapalli dumping yard, organisations demand; students affected by stench"
+   },
+   "body": {
+    "te": "జీవీఎంసీ కార్యాలయం పక్కనే ఉన్న అనకాపల్లి డంపింగ్ యార్డును మార్చాలని ప్రజా సంఘాలు కమిషనర్‌ను కోరాయి. 13 ఏళ్లుగా ఇక్కడే చెత్త వేస్తుండటంతో దుర్వాసన, దోమల బెడదతో సుమారు 200 మంది ఉన్నత పాఠశాల విద్యార్థులు, 180 మందికి పైగా కళాశాల విద్యార్థులు ఇబ్బంది పడుతున్నారని తెలిపారు.",
+    "en": "Public organisations have asked the GVMC Commissioner to shift Anakapalli's dumping yard located beside the GVMC office. Waste has been dumped there for 13 years, and the stench and mosquito menace are troubling about 200 high-school students and over 180 college students nearby, they said."
+   }
+  },
+  {
+   "id": "2026-12-29-020",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "Gurrampalem",
+    "Pendurthi"
+   ],
+   "headline": {
+    "te": "గుర్రంపాలెం కొండ తవ్వకాలు ఆపాలని కలెక్టరేట్ వద్ద నిరసన",
+    "en": "Gurrampalem residents protest at Collectorate to stop hill excavations"
+   },
+   "body": {
+    "te": "పెందుర్తి మండలం గుర్రంపాలెం గ్రామస్తులు సుంగల మెట్ట కొండ తవ్వకాలను ఆపి కొండను కాపాడాలని సోమవారం కలెక్టరేట్ వద్ద నిరసన తెలిపి వినతిపత్రం సమర్పించారు. తవ్వకాల వల్ల పర్యావరణం, చెరువులు, వ్యవసాయం దెబ్బతింటాయని, భూమిని ప్రైవేటు వ్యక్తులకు కేటాయించడంపై స్పష్టత ఇవ్వాలని వారు డిమాండ్ చేశారు.",
+    "en": "Residents of Gurrampalem in Pendurthi mandal protested at the Collectorate on Monday demanding that excavations on Sungala Metta hill be stopped and the hill protected, and submitted a petition. They said the excavations would harm the environment, ponds and farming, and sought clarity on allotment of the land to private parties."
+   },
+   "image": {
+    "file": "images/2026-12-29-020.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "అటవీ కొండలు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Forested hills. Representative photo."
+    },
+    "credit": "Raneakshay00, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-021",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "GVMC",
+    "town planning"
+   ],
+   "headline": {
+    "te": "అక్రమ నిర్మాణాలపై చర్యలు: షోకాజ్ నోటీసులు, కూల్చివేతలు",
+    "en": "Action on unauthorised constructions: show-cause notices and demolitions"
+   },
+   "body": {
+    "te": "నగరంలో అక్రమ నిర్మాణాల విషయంలో ఇద్దరు ప్లానింగ్ సెక్రటరీలకు, ఒక టౌన్ ప్లానింగ్ అధికారికి జీవీఎంసీ షోకాజ్ నోటీసులు జారీ చేసింది. కమిషనర్ ఆదేశాలతో టౌన్ ప్లానింగ్ బృందాలు పలు జోన్లలో అక్రమ నిర్మాణాలు, అదనపు అంతస్తుల కూల్చివేత ప్రారంభించాయి. తూర్పు జోన్‌లో అనుమతి లేని నిర్మాణాలు వేగంగా జరుగుతున్నాయన్న ఆరోపణలు కూడా వస్తున్నాయి.",
+    "en": "GVMC has issued show-cause notices to two planning secretaries and a town planning officer over unauthorised constructions in the city. On the Commissioner's orders, town-planning teams have begun demolishing illegal constructions and extra floors across zones. There are also allegations that unauthorised constructions are proceeding briskly in the East zone."
+   },
+   "image": {
+    "file": "images/2026-12-29-021.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "నిర్మాణ పనులు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Construction works. Representative photo."
+    },
+    "credit": "DesiBoy101, CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-022",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "KGH"
+   ],
+   "headline": {
+    "te": "కేజీహెచ్‌లో సీటీ స్కాన్ కోసం ఎండలో గంటపైగా స్ట్రెచర్‌పైనే రోగి",
+    "en": "KGH patient left on stretcher in the sun for over an hour for CT scan transfer"
+   },
+   "body": {
+    "te": "కేజీహెచ్‌లో 68 ఏళ్ల న్యూరాలజీ రోగిని సీటీ స్కాన్‌కు తరలించేందుకు గంటకు పైగా ఎండలో స్ట్రెచర్‌పైనే ఉంచారని బంధువులు ఆరోపించారు. సేవల్లో నిర్లక్ష్యం జరుగుతోందని వారు వాపోయారు. ఆసుపత్రిలో రోగుల తరలింపు ఏర్పాట్లు మెరుగుపరచాలని కోరుతున్నారు.",
+    "en": "Relatives alleged that a 68-year-old neurology patient at KGH was left waiting on a stretcher in the sun for over an hour to be shifted for a CT scan. They complained of negligence in services. Better arrangements for shifting patients within the hospital have been sought."
+   },
+   "image": {
+    "file": "images/2026-12-29-022.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "ఆసుపత్రి భవనం. ప్రాతినిధ్య చిత్రం.",
+     "en": "A hospital building. Representative photo."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-29-023",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "job fraud"
+   ],
+   "headline": {
+    "te": "నావల్ డాక్‌యార్డ్ ఉద్యోగం పేరుతో రూ.9 లక్షలు, బంగారం మోసం",
+    "en": "Woman allegedly cheated of Rs 9 lakh and gold promising Naval Dockyard job"
+   },
+   "body": {
+    "te": "చిన్న వాల్తేరుకు చెందిన మహిళను నావల్ డాక్‌యార్డ్‌లో శాశ్వత ఉద్యోగం ఇప్పిస్తామని నమ్మించి రూ.9 లక్షల నగదు, 18 తులాల బంగారం తీసుకుని మోసం చేశారని ఆరోపణలు వస్తున్నాయి. బాధితులు పోలీసు కమిషనర్‌ను ఆశ్రయించారు; నగరంలో మరిన్ని బాధితులు ఉన్నారని తెలిసింది. ఉద్యోగాల కోసం అధికారిక మార్గాలనే ఆశ్రయించాలని అధికారులు సూచిస్తున్నారు.",
+    "en": "A woman from Chinna Waltair was allegedly cheated of Rs 9 lakh in cash and 18 tulas of gold by a person promising a permanent job at the Naval Dockyard. The victims approached the Commissioner of Police, and more victims in the city have reportedly come forward. Officials advise job-seekers to use only official channels."
+   },
+   "image": {
+    "file": "images/2026-12-29-023.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "చేతిలో ఉన్న రూపాయి నోట్లు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Indian rupee banknotes held in a hand. Representative photo."
+    },
+    "credit": "Sourabh Jatav, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2026-12-29-024",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "CM Relief Fund"
+   ],
+   "headline": {
+    "te": "18 మంది పేద కుటుంబాలకు రూ.11,71,775 సీఎం సహాయ నిధి చెక్కులు",
+    "en": "CM Relief Fund cheques of Rs 11,71,775 given to 18 poor families"
+   },
+   "body": {
+    "te": "ప్రైవేటు ఆసుపత్రుల్లో చికిత్స పొందిన 18 మంది పేద కుటుంబాలకు మొత్తం రూ.11,71,775 విలువైన ముఖ్యమంత్రి సహాయ నిధి చెక్కులను సోమవారం అందజేశారు. వైద్య ఖర్చుల భారం తగ్గించేందుకు ఈ సహాయం ఉపయోగపడుతుందని తెలిపారు.",
+    "en": "Chief Minister Relief Fund cheques totalling Rs 11,71,775 were handed over on Monday to 18 poor families who had taken treatment in private hospitals. The assistance will help reduce their medical-expense burden, it was stated."
+   },
+   "image": {
+    "file": "images/2026-12-29-024.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "సంక్షేమ సరఫరాల కోసం ఎదురుచూస్తున్న ప్రజలు. ప్రాతినిధ్య చిత్రం.",
+     "en": "People waiting for welfare supplies. Representative photo."
+    },
+    "credit": "Oxfam East Africa, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-29-025",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "Yelamanchili",
+    "property tax"
+   ],
+   "headline": {
+    "te": "ఎలమంచిలిలో వడ్డీ లేకుండా ఆస్తి పన్ను చెల్లించడానికి డిసెంబర్ 31 వరకే గడువు",
+    "en": "Pay property tax without interest by December 31 in Yelamanchili"
+   },
+   "body": {
+    "te": "ఎలమంచిలి మున్సిపాలిటీ పరిధిలో ఆస్తి పన్ను, ఖాళీ స్థలం పన్ను బకాయిలను వడ్డీ లేకుండా డిసెంబర్ 31, 2026 లోగా చెల్లించాలని మున్సిపల్ కమిషనర్ ప్రజలను కోరారు. ఇంకా మూడు రోజులు మాత్రమే మిగిలి ఉన్నాయని, ఆ తర్వాత వడ్డీ వర్తిస్తుందని తెలిపారు.",
+    "en": "The Yelamanchili municipal commissioner has appealed to the public to pay property tax and vacant-land tax dues without interest by December 31, 2026. Only three days remain, after which interest will apply, the commissioner said."
+   },
+   "image": {
+    "file": "images/2026-12-29-025.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "క్యూలో ఉన్న ప్రజలు. ప్రాతినిధ్య చిత్రం.",
+     "en": "People in a queue. Representative photo."
+    },
+    "credit": "Election Commission of India, GODL-India"
+   }
+  },
+  {
+   "id": "2026-12-29-026",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "India Post",
+    "Dak Adalat"
+   ],
+   "headline": {
+    "te": "జనవరి 6న విశాఖలో ప్రాంతీయ డాక్ అదాలత్; ఫిర్యాదులు జనవరి 4 లోగా పంపాలి",
+    "en": "Regional Dak Adalat in Visakhapatnam on January 6; complaints by January 4"
+   },
+   "body": {
+    "te": "తపాలా సేవలపై వ్యక్తిగత ఫిర్యాదుల పరిష్కారం కోసం జనవరి 6, 2027 ఉదయం 10.30 గంటలకు ఎంవీపీ బస్ కాంప్లెక్స్ సమీపంలోని పోస్ట్‌మాస్టర్ జనరల్ కార్యాలయంలో ప్రాంతీయ డాక్ అదాలత్ జరుగుతుంది. ఫిర్యాదులను జనవరి 4 లోగా లిఖితపూర్వకంగా పంపాలని అధికారులు తెలిపారు.",
+    "en": "A regional Dak Adalat for individual postal service complaints will be held on January 6, 2027 at 10.30 a.m. at the Postmaster General's office near the MVP bus complex. Written complaints should be sent by January 4, officials said."
+   },
+   "image": {
+    "file": "images/2026-12-29-026.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "నగర స్టాప్ వద్ద ఎదురుచూస్తున్న ప్రజలు. ప్రాతినిధ్య చిత్రం.",
+     "en": "People waiting at a city stop. Representative photo."
+    },
+    "credit": "ReDHumus.Org Abonamos el cambio, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-29-027",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "legal aid"
+   ],
+   "headline": {
+    "te": "పేదలకు ఉచిత న్యాయ సహాయం; హెల్ప్‌లైన్ 15100",
+    "en": "Free legal aid must reach the poor; helpline 15100 publicised"
+   },
+   "body": {
+    "te": "ఖైదీలు, పిల్లలు, పేద, వెనుకబడిన వర్గాలకు ఉచిత న్యాయ సహాయం అందించడంలో నిర్లక్ష్యం ఉండకూడదని జిల్లా న్యాయ సేవాధికార సంస్థ కార్యదర్శి అన్నారు. కేంద్ర కారాగారం, శిశు సంరక్షణ గృహాలను తనిఖీ చేసి ఖైదీల ఫిర్యాదులు, ఆహారం, వైద్యం, పారిశుద్ధ్యం పరిశీలించారు. ఉచిత న్యాయ సహాయం కోసం 15100 హెల్ప్‌లైన్‌ను సంప్రదించవచ్చు.",
+    "en": "There must be no negligence in providing free legal aid to prisoners, children, the poor and marginalised sections, the District Legal Services Authority secretary said. The central prison and child protection homes were inspected, covering prisoners' complaints, food, medical services and sanitation. The free legal aid helpline is 15100."
+   }
+  },
+  {
+   "id": "2026-12-29-028",
+   "category": "events",
+   "section": "local",
+   "tags": [
+    "Kambalakonda",
+    "tourism"
+   ],
+   "headline": {
+    "te": "రూ.1.40 కోట్లతో కంబాలకొండ ఎకో పార్క్ ఆధునీకరణ; సందర్శకుల రద్దీ",
+    "en": "Kambalakonda eco park modernised for about Rs 1.40 crore, drawing visitors"
+   },
+   "body": {
+    "te": "కంబాలకొండ ఎకో టూరిజం పార్క్‌ను సుమారు రూ.1.40 కోట్లతో ఆధునీకరించగా, బోటింగ్, కాటేజీలు, సందర్శక సౌకర్యాలతో పర్యాటకులు ఆకర్షితులవుతున్నారు. యోగా కేంద్రం, మరమ్మతు పనులు కొనసాగుతున్నాయి.",
+    "en": "The Kambalakonda eco-tourism park has been modernised at a cost of about Rs 1.40 crore, with boating, cottages and visitor facilities drawing crowds. A yoga centre and repair works are in progress."
+   }
+  },
+  {
+   "id": "2026-12-29-029",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "Sadaram",
+    "disability"
+   ],
+   "headline": {
+    "te": "పెండింగ్ సదరం ధ్రువపత్రాల పునఃపరిశీలనకు ఏర్పాట్లు; 4,000 మందికి పైగా ఎదురుచూపు",
+    "en": "Re-examination of pending Sadaram certificates planned; over 4,000 awaiting"
+   },
+   "body": {
+    "te": "దివ్యాంగుల పెండింగ్ సదరం ధ్రువపత్రాలను పునఃపరిశీలించేందుకు అధికారులు ఏర్పాట్లు చేస్తున్నారు. జిల్లాలో 4,000 మందికి పైగా దివ్యాంగులు ధ్రువపత్రాల కోసం ఎదురుచూస్తున్నారు. అనకాపల్లి, పెందుర్తి, అగనంపూడి, భీమిలి ప్రాంతాల ఆసుపత్రుల్లో వైద్య శిబిరాలు నిర్వహించనున్నారు.",
+    "en": "Officials are preparing to re-examine pending Sadaram certificates for persons with disabilities. Over 4,000 persons with disabilities in the district are awaiting certificates. Medical camps will be held at hospitals in the Anakapalli, Pendurthi, Aganampudi and Bheemili areas."
+   },
+   "image": {
+    "file": "images/2026-12-29-029.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "తల్లి, నవజాత శిశువుతో ఆరోగ్య కార్యకర్త. ప్రాతినిధ్య చిత్రం.",
+     "en": "A health worker with a mother and newborn. Representative photo."
+    },
+    "credit": "Pippa Ranger/Department for International Development, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2026-12-29-030",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "pollution",
+    "ports"
+   ],
+   "headline": {
+    "te": "జనవరి తొలి వారంలో ఓడరేవుల కాలుష్యంపై కేంద్ర బృందం తనిఖీలు",
+    "en": "Central pollution board team to inspect Visakhapatnam and Gangavaram ports in January"
+   },
+   "body": {
+    "te": "విశాఖపట్నం, గంగవరం ఓడరేవుల్లో కాలుష్య తీవ్రత, నిబంధనల పాటింపుపై కేంద్ర కాలుష్య నియంత్రణ మండలి ఉన్నతాధికారులు జనవరి తొలి వారంలో తనిఖీలు చేయనున్నారు. చర్యలు తీసుకున్నప్పటికీ రెండు ఓడరేవుల నుంచి దుమ్ము కాలుష్యం ఆందోళన కలిగిస్తోంది.",
+    "en": "Senior officials of the Central Pollution Control Board will inspect the Visakhapatnam and Gangavaram ports in the first week of January to check pollution levels and compliance with norms. Dust pollution from both ports remains a concern despite measures taken."
+   },
+   "image": {
+    "file": "images/2026-12-29-030.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "ఒక పారిశ్రామిక కర్మాగారం. ప్రాతినిధ్య చిత్రం.",
+     "en": "An industrial plant. Representative photo."
+    },
+    "credit": "Aloke Kumar Chatterjee, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-031",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "ACB",
+    "bribery"
+   ],
+   "headline": {
+    "te": "ప్రభుత్వ కార్యాలయాల్లో లంచం అడిగితే 1064కు సమాచారం ఇవ్వండి",
+    "en": "Inform 1064 toll-free if bribe is demanded in government offices"
+   },
+   "body": {
+    "te": "ప్రభుత్వ కార్యాలయాల్లో అధికారులు లంచం అడిగితే 1064 టోల్-ఫ్రీ నంబర్‌కు సమాచారం ఇవ్వాలని అవినీతి నిరోధక శాఖ అధికారి తెలిపారు. 98499 03074 వాట్సాప్ నంబర్‌కు కూడా సమాచారం పంపవచ్చు. ప్రజలు భయం లేకుండా ఫిర్యాదు చేయాలని ఆయన కోరారు.",
+    "en": "If officials demand a bribe in government offices, inform the 1064 toll-free number, an Anti-Corruption Bureau official said. Information can also be sent on WhatsApp to 98499 03074. People should complain fearlessly, he said."
+   },
+   "image": {
+    "file": "images/2026-12-29-031.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "పోలీసులు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Police. Representative photo."
+    },
+    "credit": "Syced, CC0"
+   }
+  },
+  {
+   "id": "2026-12-29-032",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "paddy",
+    "Koyyuru"
+   ],
+   "headline": {
+    "te": "కొయ్యూరులో ధాన్యం కొనుగోలు ప్రారంభం; మధ్యవర్తులకు అమ్మవద్దని సూచన",
+    "en": "Paddy procurement begins in Koyyuru; farmers told not to sell to middlemen"
+   },
+   "body": {
+    "te": "అల్లూరి జిల్లా కొయ్యూరు మండలంలో రైతు సేవా కేంద్రాల ద్వారా మద్దతు ధరకు ధాన్యం కొనుగోలు ప్రారంభమైంది. సాధారణ రకం క్వింటాలుకు రూ.2,441, గ్రేడ్-ఏ రకానికి రూ.2,461 మద్దతు ధరగా ప్రకటించారు. మధ్యవర్తులను నమ్మి ధాన్యం అమ్మవద్దని, ప్రభుత్వ కొనుగోలు కేంద్రాల్లోనే అమ్మాలని రైతులకు సూచించారు.",
+    "en": "Paddy procurement at the support price has begun through Rythu Seva Kendras in Koyyuru mandal of Alluri district. The support price is Rs 2,441 per quintal for the common variety and Rs 2,461 for Grade-A. Farmers have been advised not to trust middlemen and to sell only at government procurement centres."
+   },
+   "image": {
+    "file": "images/2026-12-29-032.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "పొలంలో రైతులు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Farmers in a field. Representative photo."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-033",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "Agrigold",
+    "Gajuwaka"
+   ],
+   "headline": {
+    "te": "గాజువాకలో అగ్రిగోల్డ్ బాధితుల ఆన్‌లైన్ నమోదు ప్రారంభం",
+    "en": "Agrigold victims' online registration begins in Gajuwaka"
+   },
+   "body": {
+    "te": "గాజువాక పోలీస్ స్టేషన్ పరిధిలోని 97వ వార్డు అగ్రిగోల్డ్ బాధితుల ఆన్‌లైన్ నమోదు ప్రక్రియ సోమవారం ప్రారంభమైంది. బాధితులు ఒరిజినల్ బాండ్లు, రసీదులు, ఆధార్ కార్డులతో స్టేషన్‌లో వివరాలు నమోదు చేసుకుంటున్నారు; ప్రక్రియ రాబోయే రోజుల్లోనూ కొనసాగుతుంది.",
+    "en": "Online registration for Agrigold victims of the 97th ward in Gajuwaka police station limits began on Monday. Victims are registering their details at the station with original bonds, receipts and Aadhaar cards, and the process will continue in the coming days."
+   }
+  },
+  {
+   "id": "2026-12-29-034",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "workers",
+    "Kasimkota"
+   ],
+   "headline": {
+    "te": "కాశీంకోటలో కార్మికుల ఒంటికాలి నిరసన; 18 రోజులుగా ఆందోళన",
+    "en": "Workers' one-leg protest in Kasimkota; agitation enters 18th day"
+   },
+   "body": {
+    "te": "కాశీంకోట మండలం కొత్తవిల్లిలోని ఒక బయో కెమికల్స్ కంపెనీ కార్మికులు, కంపెనీని తిరిగి తెరవాలని డిమాండ్ చేస్తూ 18 రోజులుగా నిరసన చేస్తున్నారు; సోమవారం ఒంటికాలిపై నిలబడి నిరసన తెలిపారు. అధికారుల నిర్లక్ష్యం వల్ల సుమారు 400 ఉద్యోగాలు ప్రమాదంలో పడతాయని కార్మికులు అంటున్నారు.",
+    "en": "Workers of a bio-chemicals company at Kottavilli in Kasimkota mandal, protesting for 18 days demanding that the company be reopened, staged a one-leg protest on Monday. The workers say official inaction could put about 400 jobs at risk."
+   }
+  },
+  {
+   "id": "2026-12-29-035",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "APSRTC",
+    "pensioners"
+   ],
+   "headline": {
+    "te": "రిటైర్డ్ ఆర్టీసీ ఉద్యోగులకు డీఏ బకాయిలు చెల్లించాలని డిమాండ్",
+    "en": "Pay DA arrears to retired RTC employees, association demands"
+   },
+   "body": {
+    "te": "రిటైర్డ్ ఆర్టీసీ ఉద్యోగులకు డీఏ బకాయిలు, సెలవుల నగదీకరణ, సరెండర్ లీవ్ మొత్తాలు చెల్లించాలని డిమాండ్ చేస్తూ సోమవారం కలెక్టరేట్ వద్ద నిరసన జరిగింది. సంక్షేమ చర్యలు కూడా అమలు చేయాలని రిటైర్డ్ ఉద్యోగుల సంఘం కోరింది.",
+    "en": "Retired APSRTC employees protested at the Collectorate on Monday demanding payment of DA arrears, leave encashment and surrender-leave amounts due to retired staff. The retired employees' association also sought implementation of welfare measures."
+   },
+   "image": {
+    "file": "images/2026-12-29-035.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "వృద్ధ మహిళ. ప్రాతినిధ్య చిత్రం.",
+     "en": "An elderly woman. Representative photo."
+    },
+    "credit": "Jahnvi Verma, Pexels"
+   }
+  },
+  {
+   "id": "2026-12-29-036",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "farmers",
+    "Munagapaka"
+   ],
+   "headline": {
+    "te": "వ్యవసాయ మోటార్ల విద్యుత్ కనెక్షన్లు తొలగింపుపై రైతుల నిరసన",
+    "en": "Farmers protest removal of agricultural motor power connections in Munagapaka"
+   },
+   "body": {
+    "te": "మునగపాకలో వ్యవసాయ మోటార్ల విద్యుత్ కనెక్షన్లు తొలగించడాన్ని వ్యతిరేకిస్తూ రైతులు విద్యుత్ సబ్‌స్టేషన్ వద్ద నిరసన తెలిపారు. బిల్లులు చెల్లిస్తున్నప్పటికీ నోటీసు లేకుండా కనెక్షన్లు కత్తిరించారని, వెంటనే పునరుద్ధరించాలని వారు డిమాండ్ చేశారు.",
+    "en": "Farmers protested at the electricity substation in Munagapaka against the removal of power connections to agricultural motors. They said connections were cut without notice despite bills being paid, and demanded immediate restoration."
+   },
+   "image": {
+    "file": "images/2026-12-29-036.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "విద్యుత్ టవర్, విద్యుత్ లైన్లు. ప్రాతినిధ్య చిత్రం.",
+     "en": "An electricity pylon and power lines. Representative photo."
+    },
+    "credit": "Datta Parekar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-037",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "minority welfare"
+   ],
+   "headline": {
+    "te": "జనవరి 5, 6 తేదీల్లో మైనార్టీ సంక్షేమ కమిటీ జిల్లా పర్యటన",
+    "en": "Minority welfare committee to tour district on January 5 and 6"
+   },
+   "body": {
+    "te": "రాష్ట్ర మైనార్టీ సంక్షేమ కమిటీ జనవరి 5, 6 తేదీల్లో జిల్లాలో పర్యటిస్తుంది. జనవరి 5 ఉదయం 10 గంటలకు ఆంధ్ర విశ్వవిద్యాలయంలో రిజర్వేషన్లపై సమావేశం, మధ్యాహ్నం 2 గంటలకు కలెక్టరేట్‌లో వినతుల స్వీకరణ, సాయంత్రం సంక్షేమ హాస్టళ్లు, కళాశాలల సందర్శన ఉంటుంది. జనవరి 6న రెవెన్యూ సమీక్ష, కలెక్టర్‌తో సమావేశం జరుగుతుంది.",
+    "en": "The state minority welfare committee will tour the district on January 5 and 6. On January 5 there will be a meeting on reservations at Andhra University at 10 a.m., receipt of representations at the Collectorate at 2 p.m., and visits to welfare hostels and colleges in the evening. A revenue review and a meeting with the collector are scheduled on January 6."
+   },
+   "image": {
+    "file": "images/2026-12-29-037.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "పాఠశాల ప్రాంగణం. ప్రాతినిధ్య చిత్రం.",
+     "en": "A school campus. Representative photo."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-038",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "K. Kotapadu"
+   ],
+   "headline": {
+    "te": "కె.కోటపాడు మండలంలో నేడు ఉదయం 9 నుంచి మధ్యాహ్నం 2 వరకు విద్యుత్ నిలిపివేత",
+    "en": "Power cut today in K. Kotapadu mandal villages from 9 a.m. to 2 p.m."
+   },
+   "body": {
+    "te": "లైన్ మరమ్మతుల కారణంగా కె.కోటపాడు మండలంలోని పలు గ్రామాల్లో మంగళవారం ఉదయం 9 గంటల నుంచి మధ్యాహ్నం 2 గంటల వరకు విద్యుత్ సరఫరా నిలిపివేస్తారని విద్యుత్ శాఖ అధికారులు తెలిపారు. ప్రజలు ముందస్తు ఏర్పాట్లు చేసుకోవాలని సూచించారు.",
+    "en": "Power supply will be disrupted on Tuesday from 9 a.m. to 2 p.m. in several villages of K. Kotapadu mandal due to line repairs, electricity officials said. Residents have been advised to make arrangements in advance."
+   }
+  },
+  {
+   "id": "2026-12-29-039",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "Anakapalli",
+    "market"
+   ],
+   "headline": {
+    "te": "అనకాపల్లి వారపు సంత మైదానాన్ని కాపాడాలని డిమాండ్",
+    "en": "Protect the weekly-market ground in Anakapalli, organisations demand"
+   },
+   "body": {
+    "te": "అనకాపల్లి పట్టణంలో సుమారు రెండు ఎకరాల వారపు సంత భూమి అక్రమ కేటాయింపును రద్దు చేసి, మైదానాన్ని కాపాడాలని అఖిలపక్ష, ప్రజా సంఘాలు జీవీఎంసీ అనకాపల్లి జోనల్ కార్యాలయంలో వినతిపత్రం సమర్పించాయి.",
+    "en": "All-party and people's organisations petitioned the GVMC Anakapalli zonal office to cancel the illegal assignment of about two acres of weekly-market land in Anakapalli town and protect the ground."
+   },
+   "image": {
+    "file": "images/2026-12-29-039.jpg",
+    "kind": "photo",
+    "caption": {
+     "te": "మార్కెట్‌లో సేంద్రియ ఉత్పత్తులు. ప్రాతినిధ్య చిత్రం.",
+     "en": "Organic produce at a market. Representative photo."
+    },
+    "credit": "Compassfoodie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-040",
+   "category": "events",
+   "section": "local",
+   "tags": [
+    "coffee",
+    "Araku"
+   ],
+   "headline": {
+    "te": "కాఫీ పరిశోధనా కేంద్రం స్వర్ణోత్సవం డిసెంబర్ 30, 31 తేదీల్లో",
+    "en": "Coffee Research Station golden jubilee on December 30 and 31"
+   },
+   "body": {
+    "te": "గుడెం కొత్తవీధి మండలం ఆర్.వి. నగర్‌లోని ప్రాంతీయ కాఫీ పరిశోధనా కేంద్రం 50 ఏళ్లు పూర్తి చేసుకున్న సందర్భంగా డిసెంబర్ 30, 31 తేదీల్లో స్వర్ణోత్సవ వేడుకలు జరుగుతాయి. 1976లో ఏర్పాటైన ఈ కేంద్రం అరకు కాఫీ సాగు, పరిశోధన, రైతు శిక్షణలో కీలక పాత్ర పోషించింది; సుమారు 200 మంది కాఫీ రైతులను ఆహ్వానించారు.",
+    "en": "The Regional Coffee Research Station at R.V. Nagar in Gudem Kothaveedhi mandal, completing 50 years, will hold golden jubilee celebrations on December 30 and 31. Established in 1976, the centre has played a key role in Araku coffee cultivation, research and farmer training; about 200 coffee farmers have been invited."
+   }
+  },
+  {
+   "id": "2026-12-29-041",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "farmers",
+    "crop-loss",
+    "input-subsidy"
+   ],
+   "headline": {
+    "en": "Input subsidy and crop insurance for 15.29 lakh crop-loss farmers",
+    "te": "15.29 లక్షల పంట నష్ట రైతులకు ఇన్‌పుట్ సబ్సిడీ, పంట బీమా"
+   },
+   "body": {
+    "en": "Every farmer who lost crops to severe drought and two cyclones in the kharif season will get input subsidy and crop-insurance compensation, the Chief Minister directed the agriculture and finance departments. The relief covers 15,29,219 farmers in 25 districts over 11,82,499 hectares, including 14.11 lakh agriculture farmers and 1.19 lakh horticulture farmers. Officials were told to prepare beneficiary lists.",
+    "te": "ఖరీఫ్‌లో తీవ్ర కరవు, రెండు తుఫాన్ల వల్ల పంట నష్టపోయిన ప్రతి రైతుకూ ఇన్‌పుట్ సబ్సిడీ, పంట బీమా పరిహారం ఇవ్వాలని ముఖ్యమంత్రి వ్యవసాయ, ఆర్థిక శాఖలను ఆదేశించారు. 25 జిల్లాల్లో 11,82,499 హెక్టార్లలో 15,29,219 మంది రైతులకు ఇది వర్తిస్తుంది; వారిలో 14.11 లక్షల మంది వ్యవసాయ, 1.19 లక్షల మంది ఉద్యాన రైతులు ఉన్నారు. లబ్ధిదారుల జాబితాలు సిద్ధం చేయాలని అధికారులను ఆదేశించారు."
+   },
+   "image": {
+    "file": "images/2026-12-29-041.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Farmers in a field. Representative photo.",
+     "te": "పొలంలో రైతులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-042",
+   "category": "jobs",
+   "section": "state",
+   "tags": [
+    "police-jobs",
+    "applications"
+   ],
+   "headline": {
+    "en": "Police job applicants can correct forms until January 2 evening",
+    "te": "పోలీసు ఉద్యోగ దరఖాస్తుల సవరణకు జనవరి 2 సాయంత్రం వరకు అవకాశం"
+   },
+   "body": {
+    "en": "Sub-inspector and constable aspirants get another chance to correct their online application details and change post preferences. The edit window runs from the evening of December 30 to the evening of January 2 on the police recruitment board website. Applications had closed on December 16, so candidates should verify every detail carefully before the window shuts.",
+    "te": "సబ్‌ఇన్‌స్పెక్టర్, కానిస్టేబుల్ అభ్యర్థులు ఆన్‌లైన్ దరఖాస్తు వివరాలను సవరించుకోవడానికి, పోస్టు ప్రాధాన్యతలు మార్చుకోవడానికి మరో అవకాశం లభించింది. డిసెంబర్ 30 సాయంత్రం నుంచి జనవరి 2 సాయంత్రం వరకు పోలీసు నియామక బోర్డు వెబ్‌సైట్‌లో సవరణ చేసుకోవచ్చు. దరఖాస్తులు డిసెంబర్ 16న ముగిశాయి కాబట్టి, గడువు ముగిసేలోపు ప్రతి వివరాన్ని జాగ్రత్తగా సరిచూసుకోవాలి."
+   },
+   "image": {
+    "file": "images/2026-12-29-042.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Young people at a job fair. Representative photo.",
+     "te": "ఉద్యోగ మేళాలో యువత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Bianca ciw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-043",
+   "category": "jobs",
+   "section": "state",
+   "tags": [
+    "msme",
+    "permissions",
+    "ordinance"
+   ],
+   "headline": {
+    "en": "Low-risk MSMEs to get all permissions in three days under new ordinance",
+    "te": "కొత్త ఆర్డినెన్స్‌తో తక్కువ ప్రమాద ఎంఎస్ఎంఈలకు మూడు రోజుల్లోనే అన్ని అనుమతులు"
+   },
+   "body": {
+    "en": "An ordinance on the right to business for MSMEs, issued with the Governor's approval, sorts industries into three risk categories. Low-risk units will receive all permissions within three working days on self-certification, and a licence is deemed granted if it is not issued in time. The measure is meant to let small industries start without long approval waits.",
+    "te": "గవర్నర్ ఆమోదంతో జారీ చేసిన ఎంఎస్ఎంఈ వ్యాపార హక్కు ఆర్డినెన్స్ పరిశ్రమలను మూడు ప్రమాద వర్గాలుగా విభజిస్తుంది. తక్కువ ప్రమాద యూనిట్లకు స్వీయ ధృవీకరణతో మూడు పని దినాల్లోనే అన్ని అనుమతులు లభిస్తాయి; సమయానికి లైసెన్స్ జారీ కాకపోతే అది మంజూరైనట్లుగా భావిస్తారు. చిన్న పరిశ్రమలు సుదీర్ఘ అనుమతి నిరీక్షణ లేకుండా ప్రారంభించేందుకు ఈ చర్య ఉద్దేశించబడింది."
+   },
+   "image": {
+    "file": "images/2026-12-29-043.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A market with stalls. Representative photo.",
+     "te": "దుకాణాలతో మార్కెట్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Acred99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-29-044",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "ai",
+    "training",
+    "students"
+   ],
+   "headline": {
+    "en": "AI Living Labs launched; free AI training from Class 6 to college",
+    "te": "ఏఐ లివింగ్ ల్యాబ్స్ ప్రారంభం; 6వ తరగతి నుంచి కళాశాల వరకు ఉచిత ఏఐ శిక్షణ"
+   },
+   "body": {
+    "en": "AI Living Labs were launched on December 28 with a goal of one AI-skilled person in every family in the state. Free AI training will run from Class 6 through college, and also in ITIs and polytechnics, with AI tools for students, startups and researchers. Government services, too, should reach every family, the Chief Minister said at the launch.",
+    "te": "రాష్ట్రంలోని ప్రతి కుటుంబంలో ఒక ఏఐ నైపుణ్యం ఉన్న వ్యక్తి ఉండాలనే లక్ష్యంతో డిసెంబర్ 28న ఏఐ లివింగ్ ల్యాబ్స్ ప్రారంభించారు. 6వ తరగతి నుంచి కళాశాల వరకు, ఐటీఐలు, పాలిటెక్నిక్‌లలోనూ ఉచిత ఏఐ శిక్షణ ఉంటుంది; విద్యార్థులు, స్టార్టప్‌లు, పరిశోధకులకు ఏఐ సాధనాలు అందిస్తారు. ప్రభుత్వ సేవలు కూడా ప్రతి కుటుంబానికి చేరాలని ప్రారంభోత్సవంలో ముఖ్యమంత్రి చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-29-044.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students learning to code at a school. Representative photo.",
+     "te": "పాఠశాలలో కోడింగ్ నేర్చుకుంటున్న విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Nayakyashraj, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-045",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "fodder",
+    "livestock"
+   ],
+   "headline": {
+    "en": "Six-month fodder plan ordered as shortage hits 811 farmer centres",
+    "te": "811 రైతు సేవా కేంద్రాల్లో కొరతతో ఆరు నెలల పశుగ్రాస ప్రణాళికకు ఆదేశం"
+   },
+   "body": {
+    "en": "A six-month fodder security plan has been ordered, with silage stocks to be built up and fodder supplied immediately from other districts. Shortage was flagged at 811 Rythu Seva Kendras and is severe in Anantapur, Kurnool, Kadapa and Palnadu districts. Officials were told to act proactively so livestock owners do not face a fodder crunch.",
+    "te": "సైలేజ్ నిల్వలు పెంచుతూ, ఇతర జిల్లాల నుంచి వెంటనే పశుగ్రాసం సరఫరా చేసే ఆరు నెలల పశుగ్రాస భద్రతా ప్రణాళికకు ఆదేశించారు. 811 రైతు సేవా కేంద్రాల్లో కొరత గుర్తించగా, అనంతపురం, కర్నూలు, కడప, పల్నాడు జిల్లాల్లో ఇది తీవ్రంగా ఉంది. పశుపోషకులు పశుగ్రాస ఇబ్బంది ఎదుర్కోకుండా ముందస్తుగా చర్యలు తీసుకోవాలని అధికారులను ఆదేశించారు."
+   }
+  },
+  {
+   "id": "2026-12-29-046",
+   "category": "power",
+   "section": "state",
+   "tags": [
+    "power",
+    "charges",
+    "transmission"
+   ],
+   "headline": {
+    "en": "Power charges will not be raised; underground lines planned along coast",
+    "te": "విద్యుత్ చార్జీలు పెంచబోము; తీరం వెంబడి భూగర్భ లైన్ల ప్రణాళిక"
+   },
+   "body": {
+    "en": "Electricity charges will not be increased, the power minister said, pointing to Rs 6,000 crore of transmission-system strengthening and a Rs 550 crore, 400 kV substation inaugurated at Gudivada. The government also plans underground power lines along the coast. Separately, it has given a Rs 19,100 crore guarantee to distribution companies for loans to strengthen supply infrastructure.",
+    "te": "విద్యుత్ చార్జీలు పెంచబోమని విద్యుత్ మంత్రి చెప్పారు; రూ.6,000 కోట్ల ప్రసార వ్యవస్థ బలోపేతం, గుడివాడలో ప్రారంభించిన రూ.550 కోట్ల 400 కేవీ సబ్‌స్టేషన్‌ను ఆయన ప్రస్తావించారు. తీరం వెంబడి భూగర్భ విద్యుత్ లైన్లు వేయాలని కూడా ప్రభుత్వం ప్రణాళిక చేస్తోంది. సరఫరా మౌలిక సదుపాయాల బలోపేతం కోసం రుణాల నిమిత్తం పంపిణీ సంస్థలకు రూ.19,100 కోట్ల ప్రభుత్వ గ్యారంటీ కూడా ఇచ్చింది."
+   },
+   "image": {
+    "file": "images/2026-12-29-046.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "An electricity pylon and power lines. Representative photo.",
+     "te": "విద్యుత్ స్తంభం, విద్యుత్ లైన్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Datta Parekar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-047",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "guest-lecturers",
+    "salaries"
+   ],
+   "headline": {
+    "en": "1,257 guest lecturers seek pending salaries and renewal",
+    "te": "1,257 మంది గెస్ట్ లెక్చరర్ల పెండింగ్ వేతనాలు, పునరుద్ధరణ కోరిక"
+   },
+   "body": {
+    "en": "Guest lecturers in government degree colleges protested demanding immediate release of pending salaries for 1,257 lecturers and completion of the 2026-27 renewal process. They also sought regularisation and timely payment of salaries. The protest was held at the higher-education office.",
+    "te": "ప్రభుత్వ డిగ్రీ కళాశాలల గెస్ట్ లెక్చరర్లు 1,257 మందికి పెండింగ్ వేతనాలు వెంటనే విడుదల చేయాలని, 2026-27 పునరుద్ధరణ ప్రక్రియ పూర్తి చేయాలని ఆందోళన చేశారు. క్రమబద్ధీకరణ, సకాలంలో వేతన చెల్లింపు కూడా వారు కోరారు. ఉన్నత విద్యా కార్యాలయం వద్ద ఈ నిరసన జరిగింది."
+   },
+   "image": {
+    "file": "images/2026-12-29-047.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Teachers and examinations. Representative photo.",
+     "te": "ఉపాధ్యాయులు, పరీక్షలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-29-048",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "higher-education",
+    "pm-usha",
+    "fees"
+   ],
+   "headline": {
+    "en": "Rs 114.18 crore released for higher education; colleges to submit fee data by January 18",
+    "te": "ఉన్నత విద్యకు రూ.114.18 కోట్లు విడుదల; జనవరి 18లోగా ఫీజు వివరాలు సమర్పించాల్సిన కళాశాలలు"
+   },
+   "body": {
+    "en": "The Centre has released Rs 114.18 crore under the PM-USHA programme for higher education in the state, the Union minister informed Parliament. Meanwhile, private unaided higher-education institutions must submit their data online between December 30 and January 18 so fees can be fixed for 2026-27 to 2028-29. Managements should file within the window, the fee regulatory committee notified.",
+    "te": "రాష్ట్రంలో ఉన్నత విద్య కోసం పీఎం-ఉషా కార్యక్రమం కింద కేంద్రం రూ.114.18 కోట్లు విడుదల చేసిందని కేంద్ర మంత్రి పార్లమెంటుకు తెలిపారు. ఇదిలా ఉండగా, 2026-27 నుంచి 2028-29 వరకు ఫీజులు నిర్ణయించేందుకు ప్రైవేటు అన్‌ఎయిడెడ్ ఉన్నత విద్యా సంస్థలు డిసెంబర్ 30 నుంచి జనవరి 18 మధ్య ఆన్‌లైన్‌లో వివరాలు సమర్పించాలి. గడువులోగా సమర్పించాలని ఫీజు నియంత్రణ కమిటీ నోటిఫై చేసింది."
+   },
+   "image": {
+    "file": "images/2026-12-29-048.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A stack of school books on a table. Representative photo.",
+     "te": "బల్లపై పాఠ్య పుస్తకాల కుప్ప. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "mycurrency.com, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-049",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "cyber-attack",
+    "banks"
+   ],
+   "headline": {
+    "en": "Cyber attacks hit 11 banks; Axis Bank the latest, 3,897 account holders' details exposed",
+    "te": "11 బ్యాంకులపై సైబర్ దాడులు; తాజాగా యాక్సిస్ బ్యాంకు, 3,897 ఖాతాదారుల వివరాలు బయటకు"
+   },
+   "body": {
+    "en": "Cyber attacks since December have targeted 11 banks, most recently Axis Bank after earlier attacks including on State Bank, reports say. Personal details of 3,897 account holders were reportedly exposed and internet services were briefly halted. About Rs 92 crore was reported stolen through fraudulent transactions between December 14 and 27, prompting alerts to customers and banks.",
+    "te": "డిసెంబర్ నుంచి 11 బ్యాంకులపై సైబర్ దాడులు జరిగాయని, స్టేట్ బ్యాంకుతో సహా ముందస్తు దాడుల తర్వాత తాజాగా యాక్సిస్ బ్యాంకు లక్ష్యమైందని నివేదికలు చెబుతున్నాయి. 3,897 మంది ఖాతాదారుల వ్యక్తిగత వివరాలు బయటకు వచ్చాయని, ఇంటర్నెట్ సేవలు కొద్దిసేపు నిలిచాయని తెలిసింది. డిసెంబర్ 14 నుంచి 27 మధ్య మోసపూరిత లావాదేవీల ద్వారా సుమారు రూ.92 కోట్లు దొంగిలించారని, ఖాతాదారులు, బ్యాంకులకు హెచ్చరికలు జారీ అయ్యాయని నివేదించారు."
+   },
+   "image": {
+    "file": "images/2026-12-29-049.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A smartphone warning about online fraud. Representative photo.",
+     "te": "ఆన్‌లైన్ మోసంపై హెచ్చరిక చూపే స్మార్ట్‌ఫోన్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Dennis Cortés, CC0"
+   }
+  },
+  {
+   "id": "2026-12-29-050",
+   "category": "transport",
+   "section": "national",
+   "tags": [
+    "driving-licence",
+    "penalty-points",
+    "bill"
+   ],
+   "headline": {
+    "en": "Driving licences to get penalty points under Motor Vehicles amendment bill",
+    "te": "మోటారు వాహనాల సవరణ బిల్లుతో డ్రైవింగ్ లైసెన్సులకు పెనాల్టీ పాయింట్లు"
+   },
+   "body": {
+    "en": "A Motor Vehicles (Amendment) Bill introduced in the Lok Sabha on December 28 proposes penalty points on driving licences for traffic violations, with suspension beyond a limit. Registration certificate validity would count from the purchase date, and a vehicle could be used in another state for one year without re-registration. The bill is yet to be passed.",
+    "te": "డిసెంబర్ 28న లోక్‌సభలో ప్రవేశపెట్టిన మోటారు వాహనాల (సవరణ) బిల్లు ట్రాఫిక్ ఉల్లంఘనలకు డ్రైవింగ్ లైసెన్సులపై పెనాల్టీ పాయింట్లు, పరిమితి దాటితే సస్పెన్షన్ ప్రతిపాదిస్తుంది. రిజిస్ట్రేషన్ సర్టిఫికెట్ గడువు కొనుగోలు తేదీ నుంచి లెక్కిస్తారు; మరో రాష్ట్రంలో ఏడాది పాటు తిరిగి రిజిస్ట్రేషన్ లేకుండా వాహనం వాడవచ్చు. బిల్లు ఇంకా ఆమోదం పొందలేదు."
+   },
+   "image": {
+    "file": "images/2026-12-29-050.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Helmet use on roads. Representative photo.",
+     "te": "రోడ్లపై హెల్మెట్ వినియోగం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Wasiul Bahar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-051",
+   "category": "health",
+   "section": "national",
+   "tags": [
+    "covid",
+    "variant"
+   ],
+   "headline": {
+    "en": "New Covid sub-variant PJ.2.1 spreading abroad; no case reported in India yet",
+    "te": "విదేశాల్లో వ్యాపిస్తున్న కొత్త కోవిడ్ ఉప-వేరియంట్ పీజే.2.1; భారత్‌లో ఇంకా కేసు లేదు"
+   },
+   "body": {
+    "en": "A new Covid sub-variant, PJ.2.1, first identified in Canada in May, is spreading in Brazil, America and Europe, reports say. No case has been reported in India yet, officials said, and health authorities are monitoring cases and severity. Experts advise vigilance rather than alarm.",
+    "te": "మే నెలలో కెనడాలో మొదట గుర్తించిన కొత్త కోవిడ్ ఉప-వేరియంట్ పీజే.2.1 బ్రెజిల్, అమెరికా, ఐరోపాలో వ్యాపిస్తోందని నివేదికలు చెబుతున్నాయి. భారత్‌లో ఇంకా ఏ కేసూ నమోదు కాలేదని అధికారులు చెప్పారు; ఆరోగ్య అధికారులు కేసులు, తీవ్రతను పర్యవేక్షిస్తున్నారు. ఆందోళన కంటే అప్రమత్తత అవసరమని నిపుణులు సూచిస్తున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-29-051.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A hospital building. Representative photo.",
+     "te": "ఆసుపత్రి భవనం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-29-052",
+   "category": "transport",
+   "section": "national",
+   "tags": [
+    "railways",
+    "bill",
+    "parliament"
+   ],
+   "headline": {
+    "en": "Rajya Sabha approves Railways Amendment Bill; opposition sought committee review",
+    "te": "రైల్వే సవరణ బిల్లుకు రాజ్యసభ ఆమోదం; కమిటీ పరిశీలన కోరిన ప్రతిపక్షం"
+   },
+   "body": {
+    "en": "The Rajya Sabha has approved the Railways (Amendment) Bill, 2026, which enables private participation in railway projects, stations and services. Opposition parties warned it opens the door to privatisation and demanded the bill be sent to a parliamentary committee. The government side presented it as strengthening rail passenger safety and services.",
+    "te": "రైల్వే ప్రాజెక్టులు, స్టేషన్లు, సేవల్లో ప్రైవేటు భాగస్వామ్యానికి వీలు కల్పించే రైల్వే (సవరణ) బిల్లు, 2026ను రాజ్యసభ ఆమోదించింది. ఇది ప్రైవేటీకరణకు దారితీస్తుందని ప్రతిపక్ష పార్టీలు హెచ్చరించి, బిల్లును పార్లమెంటరీ కమిటీకి పంపాలని కోరాయి. ప్రయాణికుల భద్రత, సేవల బలోపేతానికేనని ప్రభుత్వ పక్షం వివరించింది."
+   },
+   "image": {
+    "file": "images/2026-12-29-052.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A railway station. Representative photo.",
+     "te": "రైల్వే స్టేషన్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-053",
+   "category": "other",
+   "section": "national",
+   "tags": [
+    "gst",
+    "parliament",
+    "tax"
+   ],
+   "headline": {
+    "en": "Parliament approves three GST amendment bills",
+    "te": "మూడు జీఎస్టీ సవరణ బిల్లులకు పార్లమెంటు ఆమోదం"
+   },
+   "body": {
+    "en": "Parliament has approved three GST amendment bills, with the finance minister explaining the provisions in the House. Changes are reported to take effect in January and April. Detailed provisions were not clearly stated in the reports, so taxpayers should watch for the official notifications before acting on rate or filing changes.",
+    "te": "మూడు జీఎస్టీ సవరణ బిల్లులను పార్లమెంటు ఆమోదించింది; ఆర్థిక మంత్రి సభలో నిబంధనలను వివరించారు. మార్పులు జనవరి, ఏప్రిల్‌లో అమల్లోకి వస్తాయని నివేదించారు. వివరణాత్మక నిబంధనలు నివేదికల్లో స్పష్టంగా లేవు కాబట్టి, రేటు లేదా ఫైలింగ్ మార్పులపై చర్య తీసుకునే ముందు అధికారిక నోటిఫికేషన్ల కోసం పన్ను చెల్లింపుదారులు ఎదురుచూడాలి."
+   },
+   "image": {
+    "file": "images/2026-12-29-053.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Indian rupee banknotes held in a hand. Representative photo.",
+     "te": "చేతిలో భారత రూపాయి నోట్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sourabh Jatav, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2026-12-29-054",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "apple",
+    "security",
+    "update"
+   ],
+   "headline": {
+    "en": "Apple users urged to update software immediately on security alert",
+    "te": "భద్రతా హెచ్చరికతో సాఫ్ట్‌వేర్ వెంటనే అప్‌డేట్ చేయాలని ఆపిల్ వినియోగదారులకు సూచన"
+   },
+   "body": {
+    "en": "A government security alert has asked Apple users to update their software immediately. Unpatched iPhones and other Apple devices could let hackers steal data, the alert warned. Users should install the latest update rather than postponing it.",
+    "te": "ఆపిల్ వినియోగదారులు తమ సాఫ్ట్‌వేర్‌ను వెంటనే అప్‌డేట్ చేయాలని ప్రభుత్వ భద్రతా హెచ్చరిక కోరింది. ప్యాచ్ చేయని ఐఫోన్లు, ఇతర ఆపిల్ పరికరాల నుంచి హ్యాకర్లు డేటా దొంగిలించవచ్చని హెచ్చరిక పేర్కొంది. వినియోగదారులు తాజా అప్‌డేట్‌ను వాయిదా వేయకుండా ఇన్‌స్టాల్ చేయాలి."
+   },
+   "image": {
+    "file": "images/2026-12-29-054.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Texting on a messaging app. Representative photo.",
+     "te": "మెసేజింగ్ యాప్‌లో టెక్స్ట్ చేయడం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Helar Lukats, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-29-055",
+   "category": "other",
+   "section": "national",
+   "tags": [
+    "gaganyaan",
+    "isro",
+    "space"
+   ],
+   "headline": {
+    "en": "Gaganyaan G-1 module tests succeed; first uncrewed flight postponed for safety checks",
+    "te": "గగన్‌యాన్ జీ-1 మాడ్యూల్ పరీక్షలు విజయవంతం; భద్రతా తనిఖీల కోసం తొలి మానవరహిత ప్రయోగం వాయిదా"
+   },
+   "body": {
+    "en": "Environmental tests of the Gaganyaan G-1 orbiter module succeeded in Bengaluru, with the 450 kg-class module withstanding conditions 1.48 times harsher than expected, the space agency said. At the same time, the first uncrewed G-1 flight has been postponed to complete system integration and safety checks, with a 2027 timeline discussed and a new date awaited.",
+    "te": "బెంగళూరులో గగన్‌యాన్ జీ-1 ఆర్బిటర్ మాడ్యూల్ పర్యావరణ పరీక్షలు విజయవంతమయ్యాయని, 450 కిలోల తరగతి మాడ్యూల్ ఊహించిన దానికంటే 1.48 రెట్లు కఠిన పరిస్థితులను తట్టుకుందని అంతరిక్ష సంస్థ చెప్పింది. అదే సమయంలో, వ్యవస్థ సమీకరణ, భద్రతా తనిఖీలు పూర్తి చేసేందుకు తొలి మానవరహిత జీ-1 ప్రయోగం వాయిదా పడింది; 2027 కాలపరిమితి చర్చలో ఉండగా కొత్త తేదీ కోసం ఎదురుచూస్తున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-29-055.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A technology facility. Representative photo.",
+     "te": "సాంకేతిక కేంద్రం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Robert Scoble, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2026-12-29-056",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "digital-fraud",
+    "lending-apps"
+   ],
+   "headline": {
+    "en": "674 fraudulent digital apps blocked; lending-app fraud flagged",
+    "te": "674 మోసపూరిత డిజిటల్ యాప్‌లు బ్లాక్; లెండింగ్ యాప్ మోసంపై హెచ్చరిక"
+   },
+   "body": {
+    "en": "As many as 674 fraudulent digital apps have been blocked in India, a report said. The finance minister flagged rising digital frauds through lending apps, and the central bank is exploring solutions to problems posed by fraudulent apps. Borrowers should verify an app's lender credentials before sharing personal or banking details.",
+    "te": "భారత్‌లో 674 మోసపూరిత డిజిటల్ యాప్‌లు బ్లాక్ చేశారని ఒక నివేదిక చెప్పింది. లెండింగ్ యాప్‌ల ద్వారా పెరుగుతున్న డిజిటల్ మోసాలను ఆర్థిక మంత్రి ప్రస్తావించగా, మోసపూరిత యాప్‌ల సమస్యలకు కేంద్ర బ్యాంకు పరిష్కారాలు అన్వేషిస్తోంది. వ్యక్తిగత లేదా బ్యాంకింగ్ వివరాలు పంచుకునే ముందు రుణదాత అర్హతలను రుణగ్రహీతలు సరిచూసుకోవాలి."
+   },
+   "image": {
+    "file": "images/2026-12-29-056.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A mobile payment at a card terminal. Representative photo.",
+     "te": "కార్డ్ టెర్మినల్ వద్ద మొబైల్ చెల్లింపు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "HLundgaard, CC BY-SA 3.0"
+   }
+  }
+ ]
+}
