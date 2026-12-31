@@ -25,6 +25,12 @@
    "path": "anantapur/2026/2026-12/2026-12-30.json",
    "brief_count": 62,
    "corrected": false
+  },
+  {
+   "date": "2026-12-31",
+   "path": "anantapur/2026/2026-12/2026-12-31.json",
+   "brief_count": 75,
+   "corrected": false
   }
  ],
  "held_dates": []

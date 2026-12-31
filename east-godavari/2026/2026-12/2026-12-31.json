@@ -1,0 +1,1616 @@
+{
+ "schema_version": 1,
+ "locality": "east-godavari",
+ "edition_date": "2026-12-31",
+ "published_at": "2026-12-31T06:00:00+05:30",
+ "briefs": [
+  {
+   "id": "2026-12-31-001",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "new year",
+    "police",
+    "rajamahendravaram"
+   ],
+   "headline": {
+    "en": "New Year night: celebrations only till 1 a.m., drunk-drive checks across the district",
+    "te": "నూతన సంవత్సర రాత్రి: వేడుకలు రాత్రి 1 గంట వరకే, జిల్లా అంతటా డ్రంక్ డ్రైవ్ తనిఖీలు"
+   },
+   "body": {
+    "en": "New Year celebrations on December 31 night are permitted only till 1 a.m., East Godavari SP D. Narasimha Kishore said, with extensive police pickets and special drunk-drive checks. Liquor consumption in public places, cake-cutting and racing or overspeeding on roads are barred, and vehicles without silencers or driven rashly will be seized. Strict cases will follow misbehaviour towards women and children and any use of ganja or drugs in the name of celebrations, police warned.",
+    "te": "డిసెంబరు 31 రాత్రి నూతన సంవత్సర వేడుకలు రాత్రి 1 గంట వరకే అనుమతిస్తామని తూర్పు గోదావరి ఎస్పీ డి. నరసింహ కిశోర్ తెలిపారు; విస్తృత పోలీసు పికెట్లు, ప్రత్యేక డ్రంక్ డ్రైవ్ తనిఖీలు ఉంటాయి. బహిరంగ ప్రదేశాల్లో మద్యం సేవించడం, రోడ్లపై కేక్ కటింగ్, రేసులు, అతివేగం నిషేధం; సైలెన్సర్లు లేని, అజాగ్రత్తగా నడిపే వాహనాలను స్వాధీనం చేస్తారు. మహిళలు, పిల్లల పట్ల అసభ్య ప్రవర్తన, వేడుకల పేరుతో గంజాయి, మాదకద్రవ్యాల వాడకంపై కఠిన కేసులు పెడతామని పోలీసులు హెచ్చరించారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-001.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A drunk-drive check. Representative photo.",
+     "te": "డ్రంక్ డ్రైవ్ తనిఖీ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Wasiul Bahar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-002",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "ration",
+    "toor dal",
+    "steam rice"
+   ],
+   "headline": {
+    "en": "Free steam rice and Rs 100 toor dal distribution begins; stock short in some mandals",
+    "te": "ఉచిత ఆవిరి బియ్యం, రూ.100 కంది పప్పు పంపిణీ ప్రారంభం; కొన్ని మండలాల్లో నిల్వలు తక్కువ"
+   },
+   "body": {
+    "en": "Distribution of free quality steam rice with 1 kg of toor dal at Rs 100 through ration shops has begun across the district, with launches reported in Jaggampeta, Karapa, Peravali and agency areas through the GCC, and home delivery for those above 65. Dealers who cheat beneficiaries will face PD Act cases, MLA Jyothula Nehru warned at Jaggampeta. But in Ayanavilli the dal had not reached ration shops: of 120 tonnes needed for January only 60 tonnes were allotted and 30 tonnes received, officials said, leaving people worried.",
+    "te": "రేషన్ దుకాణాల ద్వారా ఉచిత నాణ్యమైన ఆవిరి బియ్యం, రూ.100కు కిలో కంది పప్పు పంపిణీ జిల్లా అంతటా ప్రారంభమైంది; జగ్గంపేట, కరప, పేరవలి, ఏజెన్సీ ప్రాంతాల్లో జీసీసీ ద్వారా ప్రారంభోత్సవాలు జరిగాయి, 65 ఏళ్లు పైబడిన వారికి ఇంటి వద్దే అందజేస్తారు. లబ్ధిదారులను మోసం చేసే డీలర్లపై పీడీ యాక్ట్ కేసులు పెడతామని జగ్గంపేటలో ఎమ్మెల్యే జ్యోతుల నెహ్రూ హెచ్చరించారు. అయితే అయినవిల్లిలో పప్పు రేషన్ దుకాణాలకు చేరలేదు: జనవరికి కావాల్సిన 120 టన్నుల్లో 60 టన్నులే కేటాయించి 30 టన్నులే వచ్చాయని అధికారులు చెప్పడంతో ప్రజలు ఆందోళన చెందుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-002.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A ration shop. Representative photo.",
+     "te": "రేషన్ దుకాణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Rajasekhar1961, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-003",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "rajamahendravaram",
+    "convention centre"
+   ],
+   "headline": {
+    "en": "Rs 50 crore modern convention centre proposed in Rajamahendravaram; collector inspects site",
+    "te": "రాజమహేంద్రవరంలో రూ.50 కోట్ల ఆధునిక కన్వెన్షన్ సెంటర్ ప్రతిపాదన; స్థలాన్ని పరిశీలించిన కలెక్టర్"
+   },
+   "body": {
+    "en": "A modern convention centre estimated at Rs 50 crore is proposed in Rajamahendravaram, suitable for trade meets, tourism, cultural programmes, national conferences and public events. Collector Keerthi Chekuri inspected the proposed site on Wednesday and directed officials on design to international standards, with quality construction, safety and parking.",
+    "te": "వ్యాపార సమావేశాలు, పర్యాటకం, సాంస్కృతిక కార్యక్రమాలు, జాతీయ సదస్సులు, బహిరంగ కార్యక్రమాలకు అనువైన రూ.50 కోట్ల అంచనాతో ఆధునిక కన్వెన్షన్ సెంటర్ రాజమహేంద్రవరంలో ప్రతిపాదించారు. బుధవారం ప్రతిపాదిత స్థలాన్ని కలెక్టర్ కీర్తి చెకూరి పరిశీలించి, అంతర్జాతీయ ప్రమాణాలతో రూపకల్పన, నాణ్యమైన నిర్మాణం, భద్రత, పార్కింగ్‌పై అధికారులకు సూచనలు చేశారు."
+   }
+  },
+  {
+   "id": "2026-12-31-004",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "job mela",
+    "rajamahendravaram",
+    "youth"
+   ],
+   "headline": {
+    "en": "Mega job mela on January 2 at Bommuru: 1,000 vacancies in 12 companies",
+    "te": "జనవరి 2న బొమ్మూరులో మెగా జాబ్ మేళా: 12 కంపెనీల్లో 1,000 ఖాళీలు"
+   },
+   "body": {
+    "en": "A mega job mela for unemployed youth will be held on January 2 from 9 a.m. at the collectorate premises in Bommuru, Rajamahendravaram, with 1,000 vacancies in 12 major companies, about 300 of them in the Rajamahendravaram-Kakinada surroundings. Candidates aged 19 to 35 who have completed Class 10, Intermediate, ITI, diploma, degree, B.Tech or MBA may attend with biodata, Aadhaar and certificates; contact numbers 87126 55686, 87901 18349 and 87901 17279 were given.",
+    "te": "నిరుద్యోగ యువత కోసం జనవరి 2న ఉదయం 9 గంటల నుంచి రాజమహేంద్రవరం బొమ్మూరు కలెక్టరేట్ ప్రాంగణంలో మెగా జాబ్ మేళా జరుగుతుంది; 12 ప్రధాన కంపెనీల్లో 1,000 ఖాళీలు ఉన్నాయి, వాటిలో సుమారు 300 రాజమహేంద్రవరం-కాకినాడ పరిసరాల్లోనే. 19 నుంచి 35 ఏళ్ల వయసు, పదో తరగతి, ఇంటర్, ఐటీఐ, డిప్లొమా, డిగ్రీ, బీటెక్, ఎంబీఏ పూర్తి చేసిన వారు బయోడేటా, ఆధార్, ధ్రువపత్రాలతో హాజరుకావచ్చు; 87126 55686, 87901 18349, 87901 17279 నంబర్లను సంప్రదించవచ్చు."
+   },
+   "image": {
+    "file": "images/2026-12-31-004.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Candidates at an examination. Representative photo.",
+     "te": "పరీక్షకు హాజరైన అభ్యర్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Alison wood, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-31-005",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "pensions",
+    "east godavari"
+   ],
+   "headline": {
+    "en": "NTR Bharosa pensions today: Rs 116.61 crore for 2,64,059 beneficiaries in East Godavari",
+    "te": "నేడు ఎన్టీఆర్ భరోసా పింఛన్లు: తూర్పు గోదావరిలో 2,64,059 మందికి రూ.116.61 కోట్లు"
+   },
+   "body": {
+    "en": "Social security pensions under NTR Bharosa will be distributed a day early in East Godavari district for the New Year, with Rs 116.61 crore released for 2,64,059 beneficiaries, officials said. In a central pilot in Kovvur rural mandal, the Centre's share of Rs 5,37,800 for 1,634 people was credited directly to bank accounts. Newly sanctioned widow pensions in Bikkavolu mandal, 23 in all, will also be distributed on Thursday.",
+    "te": "నూతన సంవత్సరం సందర్భంగా తూర్పు గోదావరి జిల్లాలో ఎన్టీఆర్ భరోసా సామాజిక భద్రతా పింఛన్లు ఒక రోజు ముందే పంపిణీ చేస్తారు; 2,64,059 మంది లబ్ధిదారుల కోసం రూ.116.61 కోట్లు విడుదల చేశామని అధికారులు తెలిపారు. కొవ్వూరు గ్రామీణ మండలంలో కేంద్ర ప్రయోగాత్మక విధానంలో 1,634 మందికి కేంద్ర వాటా రూ.5,37,800 నేరుగా బ్యాంకు ఖాతాల్లో జమ చేశారు. బిక్కవోలు మండలంలో కొత్తగా మంజూరైన 23 వితంతు పింఛన్లు కూడా గురువారం పంపిణీ చేస్తారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-005.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "An elderly pensioner. Representative photo.",
+     "te": "వృద్ధ పింఛనుదారు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jahnvi Verma, Pexels"
+   }
+  },
+  {
+   "id": "2026-12-31-006",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "hostels",
+    "mosquito",
+    "welfare"
+   ],
+   "headline": {
+    "en": "Rs 58.51 lakh for mosquito nets in welfare hostels; Rs 266.75 lakh repairs under way",
+    "te": "సంక్షేమ హాస్టళ్లలో దోమతెరలకు రూ.58.51 లక్షలు; రూ.266.75 లక్షల మరమ్మతులు కొనసాగుతున్నాయి"
+   },
+   "body": {
+    "en": "Collector Keerthi Chekuri reviewed welfare hostel facilities on Wednesday and directed that basic facilities be prioritised in BC and social welfare hostels. Repairs worth Rs 266.75 lakh are under way in BC hostels, Rs 58.51 lakh is being spent on mosquito nets and prevention in other hostels, and Rs 2.49 lakh on toilet facilities in girls' hostels, with quality works, nutrition and geo-tagging ordered. A Rs 20 lakh training programme for nursing students for job opportunities in Israel was also reviewed.",
+    "te": "బుధవారం సంక్షేమ హాస్టళ్ల సౌకర్యాలను కలెక్టర్ కీర్తి చెకూరి సమీక్షించి, బీసీ, సాంఘిక సంక్షేమ హాస్టళ్లలో మౌలిక సదుపాయాలకు ప్రాధాన్యం ఇవ్వాలని ఆదేశించారు. బీసీ హాస్టళ్లలో రూ.266.75 లక్షల మరమ్మతులు జరుగుతున్నాయి, ఇతర హాస్టళ్లలో దోమతెరలు, దోమల నివారణకు రూ.58.51 లక్షలు, బాలికల హాస్టళ్లలో మరుగుదొడ్లకు రూ.2.49 లక్షలు ఖర్చు చేస్తున్నారు; నాణ్యమైన పనులు, పోషణ, జియోట్యాగింగ్ ఆదేశించారు. ఇజ్రాయెల్‌లో ఉద్యోగ అవకాశాల కోసం నర్సింగ్ విద్యార్థులకు రూ.20 లక్షల శిక్షణ కార్యక్రమాన్ని కూడా సమీక్షించారు."
+   }
+  },
+  {
+   "id": "2026-12-31-007",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "kakinada",
+    "air quality",
+    "pollution"
+   ],
+   "headline": {
+    "en": "Continuous air-quality monitoring station set up in Kakinada, figures on electronic board",
+    "te": "కాకినాడలో నిరంతర గాలి నాణ్యత పర్యవేక్షణ కేంద్రం ఏర్పాటు, ఎలక్ట్రానిక్ బోర్డుపై గణాంకాలు"
+   },
+   "body": {
+    "en": "A continuous ambient air quality monitoring station set up under the district pollution control board in Kakinada will monitor air round the clock and display figures on an electronic board. It records PM2.5, PM10, nitrogen oxides, sulphur dioxide, carbon monoxide and ozone automatically, and will help assess vehicle smoke and dust impact and plan control measures for public health, the collector said.",
+    "te": "కాకినాడలో జిల్లా కాలుష్య నియంత్రణ మండలి ఆధ్వర్యంలో ఏర్పాటు చేసిన నిరంతర గాలి నాణ్యత పర్యవేక్షణ కేంద్రం 24 గంటలూ గాలిని పర్యవేక్షించి ఎలక్ట్రానిక్ బోర్డుపై గణాంకాలు ప్రదర్శిస్తుంది. ఇది పీఎం2.5, పీఎం10, నైట్రోజన్ ఆక్సైడ్లు, సల్ఫర్ డయాక్సైడ్, కార్బన్ మోనాక్సైడ్, ఓజోన్‌ను స్వయంచాలకంగా నమోదు చేస్తుంది; వాహన పొగ, దుమ్ము ప్రభావాన్ని అంచనా వేసి ప్రజారోగ్యం కోసం నియంత్రణ చర్యలు ప్రణాళిక చేయడానికి ఉపయోగపడుతుందని కలెక్టర్ తెలిపారు."
+   }
+  },
+  {
+   "id": "2026-12-31-008",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "tambayyapeta",
+    "drinking water",
+    "bharatmala"
+   ],
+   "headline": {
+    "en": "Tambayyapeta villagers protest after Bharatmala works cut drinking-water pipeline",
+    "te": "భారతమాల పనుల్లో తాగునీటి పైపులైన్ తెగడంతో తంబయ్యపేట గ్రామస్థుల నిరసన"
+   },
+   "body": {
+    "en": "The main drinking-water pipeline to Tambayyapeta village in U. Kothapalli mandal was cut during Kakinada-Annavaram Bharatmala highway widening works, stopping supply completely. Water was supplied daily by tankers, but permanent repairs were not taken up for days, so villagers staged a sit-in on the highway demanding immediate repair. Road construction officials promised to resolve it, and villagers withdrew after repair work began.",
+    "te": "యూ. కొత్తపల్లి మండలం తంబయ్యపేట గ్రామానికి ప్రధాన తాగునీటి పైపులైన్ కాకినాడ-అన్నవరం భారతమాల రహదారి విస్తరణ పనుల్లో తెగిపోయి సరఫరా పూర్తిగా నిలిచిపోయింది. ట్యాంకర్లతో రోజూ నీరు అందించినా శాశ్వత మరమ్మతులు రోజుల తరబడి చేయకపోవడంతో గ్రామస్థులు రహదారిపై బైఠాయించి తక్షణ మరమ్మతు డిమాండ్ చేశారు. రోడ్డు నిర్మాణ అధికారులు పరిష్కరిస్తామని హామీ ఇవ్వగా, మరమ్మతు పనులు ప్రారంభమైన తర్వాత గ్రామస్థులు నిరసన విరమించారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-008.jpg",
+    "kind": "illustration",
+    "caption": {
+     "en": "A water pipeline. Representative illustration.",
+     "te": "నీటి పైపులైన్. ప్రాతినిధ్య చిత్రం. చిత్రీకరణ."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2026-12-31-009",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "kovvur",
+    "sanitation workers"
+   ],
+   "headline": {
+    "en": "Kovvur sanitation workers boycott duties, stage dharna at municipal office",
+    "te": "కొవ్వూరు పారిశుద్ధ్య కార్మికుల విధుల బహిష్కరణ, మున్సిపల్ కార్యాలయం వద్ద ధర్నా"
+   },
+   "body": {
+    "en": "Kovvur municipal sanitation workers boycotted duties and staged a dharna before the municipal office on Wednesday, alleging the commissioner spoke insultingly about their caste when they sought disciplinary action over negligence in duties. The chairperson and a ward councillor spoke to the commissioner, and workers withdrew the protest after being assured the matter would be discussed and they would not be removed from duties.",
+    "te": "కొవ్వూరు మున్సిపల్ పారిశుద్ధ్య కార్మికులు బుధవారం విధులు బహిష్కరించి మున్సిపల్ కార్యాలయం ముందు ధర్నా చేశారు; విధుల్లో నిర్లక్ష్యంపై క్రమశిక్షణ చర్య కోరినప్పుడు కమిషనర్ తమ కులం గురించి అవమానకరంగా మాట్లాడారని ఆరోపించారు. చైర్‌పర్సన్, వార్డు కౌన్సిలర్ కమిషనర్‌తో మాట్లాడగా, విషయం చర్చిస్తామని, విధుల నుంచి తొలగించబోమని హామీ లభించిన తర్వాత కార్మికులు నిరసన విరమించారు."
+   }
+  },
+  {
+   "id": "2026-12-31-010",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "kakinada",
+    "tidco",
+    "dummulapeta"
+   ],
+   "headline": {
+    "en": "Special measures ordered for Dummulapeta TIDCO housing: sewage, water, street lights",
+    "te": "దుమ్ములపేట టిడ్కో గృహాలకు ప్రత్యేక చర్యలు: మురుగు, నీరు, వీధి దీపాలు"
+   },
+   "body": {
+    "en": "Kakinada mayor Akula Bhavani Praveen inspected the Dummulapeta TIDCO housing complex with the commissioner on Wednesday and ordered a temporary culvert and garbage removal where sewage stagnates between blocks. Officials were told to intensify sanitation, remove plastic waste, prepare a special action plan for summer drinking-water supply, fill a manhole pit near the railway overbridge, add mosquito-spraying machines and repair non-working solar street lights.",
+    "te": "కాకినాడ మేయర్ ఆకుల భవానీ ప్రవీణ్ బుధవారం కమిషనర్‌తో దుమ్ములపేట టిడ్కో గృహ సముదాయాన్ని పరిశీలించి, బ్లాకుల మధ్య మురుగు నిలిచిన చోట తాత్కాలిక కల్వర్టు, చెత్త తొలగింపు ఆదేశించారు. పారిశుద్ధ్యం ముమ్మరం చేయాలని, ప్లాస్టిక్ వ్యర్థాలు తొలగించాలని, వేసవి తాగునీటి సరఫరాకు ప్రత్యేక కార్యాచరణ ప్రణాళిక సిద్ధం చేయాలని, రైల్వే ఓవర్‌బ్రిడ్జి సమీపంలోని మ్యాన్‌హోల్ గుంతను పూడ్చాలని, దోమల మందు పిచికారీ యంత్రాలు పెంచాలని, పనిచేయని సౌర వీధి దీపాలు మరమ్మతు చేయాలని అధికారులకు చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-010.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Plastic waste in a drain. Representative photo.",
+     "te": "కాలువలో ప్లాస్టిక్ వ్యర్థాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "MaplesyrupSushi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-011",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "rajamahendravaram",
+    "merged villages"
+   ],
+   "headline": {
+    "en": "Merged villages near Rajamahendravaram still await roads, drains, lights and Godavari water",
+    "te": "రాజమహేంద్రవరం సమీప విలీన గ్రామాలకు ఇంకా రోడ్లు, కాలువలు, దీపాలు, గోదావరి నీరు అందలేదు"
+   },
+   "body": {
+    "en": "Eleven villages near Rajamahendravaram were merged into the corporation, but residents of Kontamuru, Bommaru, Hukumpeta, Pidingoyyi and Katheru say basic facilities are still missing. They seek road and drain expansion, street lights and Godavari drinking-water supply at home; in Bommaru's Netaji Nagar people still fetch water from a distant tap after 15 years, Hukumpeta drains overflow in rain with mosquito menace, and the Katheru road needs widening against heavy lorry traffic and dust.",
+    "te": "రాజమహేంద్రవరం సమీపంలోని పదకొండు గ్రామాలు కార్పొరేషన్‌లో విలీనమైనా కొంతమూరు, బొమ్మూరు, హుకుంపేట, పిడింగొయ్యి, కాతేరు నివాసితులకు మౌలిక సదుపాయాలు ఇంకా లేవని చెబుతున్నారు. రోడ్లు, కాలువల విస్తరణ, వీధి దీపాలు, ఇంటి వద్దే గోదావరి తాగునీరు కావాలని కోరుతున్నారు; బొమ్మూరు నేతాజీ నగర్‌లో 15 ఏళ్లయినా దూరపు కుళాయి నుంచి నీరు తెచ్చుకుంటున్నారు, హుకుంపేటలో వర్షానికి కాలువలు పొంగి దోమల బెడద ఉంది, కాతేరు రోడ్డు భారీ లారీ రాకపోకలు, దుమ్ము వల్ల విస్తరణ అవసరం."
+   },
+   "image": {
+    "file": "images/2026-12-31-011.jpg",
+    "kind": "illustration",
+    "caption": {
+     "en": "Sewage on a road. Representative illustration.",
+     "te": "రోడ్డుపై మురుగు నీరు. ప్రాతినిధ్య చిత్రం. చిత్రీకరణ."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2026-12-31-012",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "rajamahendravaram",
+    "pushkaralu",
+    "road widening"
+   ],
+   "headline": {
+    "en": "Complete Rajamahendravaram development and Pushkaralu works by January-end: commissioner",
+    "te": "జనవరి చివరి నాటికి రాజమహేంద్రవరం అభివృద్ధి, పుష్కరాల పనులు పూర్తి చేయండి: కమిషనర్"
+   },
+   "body": {
+    "en": "Rajamahendravaram municipal commissioner Rahul Meena reviewed engineering works on Wednesday and ordered pending development works completed by January-end, with action against delaying contractors. Road-widening for the coming Pushkarams, including market road and roads from Bommaru junction and the East railway station, must be speeded up in coordination with R&B and electricity departments, shifting drains and poles along the roads, he said.",
+    "te": "రాజమహేంద్రవరం మున్సిపల్ కమిషనర్ రాహుల్ మీనా బుధవారం ఇంజినీరింగ్ పనులను సమీక్షించి, పెండింగ్ అభివృద్ధి పనులు జనవరి చివరి నాటికి పూర్తి చేయాలని, ఆలస్యం చేసే కాంట్రాక్టర్లపై చర్య తీసుకోవాలని ఆదేశించారు. మార్కెట్ రోడ్డు, బొమ్మూరు జంక్షన్, తూర్పు రైల్వే స్టేషన్ నుంచి రోడ్లతో సహా రాబోయే పుష్కరాల కోసం రోడ్డు విస్తరణను ఆర్ అండ్ బీ, విద్యుత్ శాఖల సమన్వయంతో వేగవంతం చేసి, రోడ్ల వెంట కాలువలు, స్తంభాలు మార్చాలని చెప్పారు."
+   }
+  },
+  {
+   "id": "2026-12-31-013",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "pushkarams",
+    "ghats",
+    "godavari"
+   ],
+   "headline": {
+    "en": "Pushkarams crowd control needs ghat expansion, but plans not yet grounded",
+    "te": "పుష్కరాల రద్దీ నియంత్రణకు ఘాట్ల విస్తరణ అవసరం, కానీ ప్రణాళికలు ఇంకా మొదలుకాలేదు"
+   },
+   "body": {
+    "en": "For the 2027 Godavari Pushkarams from June 26 to July 7, when 8 to 10 crore devotees are expected against about 4 crore last time, ghat expansion is essential but plans are still not grounded. Estimates propose extending and widening ghats and building 10 new ghats so up to 7 lakh pilgrims an hour can bathe, against present capacity of about 2 lakh a day, while encroachment removal, road widening and traffic plans still lack clarity and coordination.",
+    "te": "జూన్ 26 నుంచి జూలై 7 వరకు జరిగే 2027 గోదావరి పుష్కరాలకు గతసారి సుమారు 4 కోట్ల మందితో పోలిస్తే 8 నుంచి 10 కోట్ల మంది భక్తులు వస్తారని అంచనా; ఘాట్ల విస్తరణ అత్యవసరమైనా ప్రణాళికలు ఇంకా మొదలుకాలేదు. ప్రస్తుతం రోజుకు సుమారు 2 లక్షల మంది స్నానం చేసే సామర్థ్యంతో పోలిస్తే గంటకు 7 లక్షల మంది స్నానం చేయగలిగేలా ఘాట్లు పొడిగించి, విస్తరించి, 10 కొత్త ఘాట్లు నిర్మించాలని అంచనాలు ప్రతిపాదిస్తున్నాయి; ఆక్రమణల తొలగింపు, రోడ్డు విస్తరణ, ట్రాఫిక్ ప్రణాళికల్లో స్పష్టత, సమన్వయం ఇంకా లేదు."
+   },
+   "image": {
+    "file": "images/2026-12-31-013.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Pushkara ghat works. Representative photo.",
+     "te": "పుష్కర ఘాట్ పనులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-31-014",
+   "category": "events",
+   "section": "local",
+   "tags": [
+    "konaseema",
+    "sankranti",
+    "dwcra"
+   ],
+   "headline": {
+    "en": "Konaseema Sankranti: DWCRA exhibitions in four areas from January 9 to 18",
+    "te": "కోనసీమ సంక్రాంతి: జనవరి 9 నుంచి 18 వరకు నాలుగు ప్రాంతాల్లో డ్వాక్రా ప్రదర్శనలు"
+   },
+   "body": {
+    "en": "Konaseema district will hold DWCRA women's product exhibitions for Sankranti under 'Konaseema Sankranti celebrations - Konaseema Our Pride', Collector Dr R. Mahesh Kumar said. Venues are Amalapuram Zilla Parishad high school ground from January 9 to 18, Atreyapuram Lolla locks January 11 to 13, Razole Sivakodu Musalamma temple January 13 to 18 and S. Yanam in Uppalaguptam mandal January 14 to 16, daily from 10 a.m. to 10 p.m.",
+    "te": "కోనసీమ జిల్లాలో సంక్రాంతి సందర్భంగా 'కోనసీమ సంక్రాంతి సంబరాలు - కోనసీమ మన గర్వం' పేరుతో డ్వాక్రా మహిళల ఉత్పత్తుల ప్రదర్శనలు నిర్వహిస్తామని కలెక్టర్ డాక్టర్ ఆర్. మహేష్ కుమార్ తెలిపారు. అమలాపురం జిల్లా పరిషత్ ఉన్నత పాఠశాల మైదానంలో జనవరి 9 నుంచి 18 వరకు, ఆత్రేయపురం లోల్ల లాకుల వద్ద జనవరి 11 నుంచి 13 వరకు, రాజోలు శివకోడు ముసలమ్మ ఆలయం వద్ద జనవరి 13 నుంచి 18 వరకు, ఉప్పలగుప్తం మండలం ఎస్. యానాంలో జనవరి 14 నుంచి 16 వరకు, రోజూ ఉదయం 10 నుంచి రాత్రి 10 వరకు ప్రదర్శనలు ఉంటాయి."
+   }
+  },
+  {
+   "id": "2026-12-31-015",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "power cut",
+    "korukonda",
+    "nidadavole"
+   ],
+   "headline": {
+    "en": "Power interruption today: Korukonda feeder areas and Tadimalla 9 a.m. to noon",
+    "te": "నేడు విద్యుత్ అంతరాయం: కొరుకొండ ఫీడర్ ప్రాంతాలు, తాడిమళ్లలో ఉదయం 9 నుంచి మధ్యాహ్నం వరకు"
+   },
+   "body": {
+    "en": "Due to RDSS works, power supply will be stopped on Thursday in the Srirangapatnam feeder area of Korukonda mandal: agriculture supply from 4 to 10 a.m. and 1 to 4 p.m., and domestic supply from 10 a.m. to 1 p.m. In Nidadavole mandal, supply in the Tadimalla substation area will be interrupted from 9 a.m. to 12 noon for 11 kV line works. Consumers were asked to cooperate.",
+    "te": "ఆర్‌డీఎస్ఎస్ పనుల కారణంగా గురువారం కొరుకొండ మండలం శ్రీరంగపట్నం ఫీడర్ ప్రాంతంలో విద్యుత్ నిలిపివేస్తారు: వ్యవసాయ సరఫరా ఉదయం 4 నుంచి 10 వరకు, మధ్యాహ్నం 1 నుంచి 4 వరకు, గృహ సరఫరా ఉదయం 10 నుంచి మధ్యాహ్నం 1 వరకు. నిడదవోలు మండలంలో 11 కేవీ లైన్ పనుల కోసం తాడిమళ్ల సబ్‌స్టేషన్ ప్రాంతంలో ఉదయం 9 నుంచి మధ్యాహ్నం 12 వరకు సరఫరా అంతరాయం ఉంటుంది. వినియోగదారులు సహకరించాలని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-015.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Electricity workers. Representative photo.",
+     "te": "విద్యుత్ సిబ్బంది. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Datta Parekar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-016",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "kakinada",
+    "irrigation",
+    "rabi"
+   ],
+   "headline": {
+    "en": "Irrigation water must reach tail-end lands; rabi transplanting only 21 percent in Kakinada",
+    "te": "సాగునీరు చివరి భూములకు చేరాలి; కాకినాడలో రబీ నాట్లు 21 శాతమే"
+   },
+   "body": {
+    "en": "Kakinada collector M. N. Harendra Prasad directed agriculture, irrigation and horticulture officials on Wednesday to ensure rabi water reaches tail-end lands without trouble to farmers. Water was released from December 1 in the Godavari Eastern Delta and December 5-6 in the Yeleru ayacut, with over 800 cusecs daily since December 10, but transplanting is only about 21 percent complete, with January 10-15 set to complete it in all mandals. Farmers blame poor irrigation supply and damaged channels.",
+    "te": "రబీ నీరు రైతులకు ఇబ్బంది లేకుండా చివరి భూములకు చేరేలా చూడాలని కాకినాడ కలెక్టర్ ఎం.ఎన్. హరేంద్ర ప్రసాద్ బుధవారం వ్యవసాయ, సాగునీటి, ఉద్యాన అధికారులను ఆదేశించారు. గోదావరి తూర్పు డెల్టాలో డిసెంబరు 1 నుంచి, ఏలేరు ఆయకట్టులో డిసెంబరు 5-6 నుంచి నీరు విడుదల చేశారు, డిసెంబరు 10 నుంచి రోజూ 800 క్యూసెక్కులకు పైగా సరఫరా చేస్తున్నా నాట్లు సుమారు 21 శాతమే పూర్తయ్యాయి; అన్ని మండలాల్లో జనవరి 10-15 నాటికి పూర్తి చేయాలని నిర్ణయించారు. సాగునీటి సరఫరా తక్కువగా ఉండటం, కాలువలు దెబ్బతినడమే కారణమని రైతులు చెబుతున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-016.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "An irrigation canal. Representative photo.",
+     "te": "సాగునీటి కాలువ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Vershita yadav, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-017",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "dowleswaram",
+    "godavari delta"
+   ],
+   "headline": {
+    "en": "10,000 cusecs released from Dowleswaram barrage to Godavari delta canals",
+    "te": "ధవళేశ్వరం బ్యారేజీ నుంచి గోదావరి డెల్టా కాలువలకు 10,000 క్యూసెక్కులు విడుదల"
+   },
+   "body": {
+    "en": "As much as 10,000 cusecs of water was released on Wednesday from the Dowleswaram Cotton Barrage to Godavari delta canals, with 3,200 cusecs to the eastern delta, 1,800 to the central delta and 5,000 to the western delta. The water level at the barrage is 10.30 feet.",
+    "te": "ధవళేశ్వరం కాటన్ బ్యారేజీ నుంచి బుధవారం గోదావరి డెల్టా కాలువలకు 10,000 క్యూసెక్కుల నీరు విడుదల చేశారు; తూర్పు డెల్టాకు 3,200, మధ్య డెల్టాకు 1,800, పశ్చిమ డెల్టాకు 5,000 క్యూసెక్కులు. బ్యారేజీ వద్ద నీటి మట్టం 10.30 అడుగులు ఉంది."
+   },
+   "image": {
+    "file": "images/2026-12-31-017.jpg",
+    "kind": "illustration",
+    "caption": {
+     "en": "River water. Representative illustration.",
+     "te": "నదీ నీరు. ప్రాతినిధ్య చిత్రం. చిత్రీకరణ."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2026-12-31-018",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "indukuru",
+    "junior college",
+    "tribal"
+   ],
+   "headline": {
+    "en": "Government junior college building inaugurated at Indukuru for tribal students",
+    "te": "గిరిజన విద్యార్థుల కోసం ఇందుకూరులో ప్రభుత్వ జూనియర్ కళాశాల భవనం ప్రారంభం"
+   },
+   "body": {
+    "en": "A new government junior college building at Indukuru in Devipatnam mandal, built with Rs 175.40 lakh under rehabilitation funds, was inaugurated on Wednesday. The college has six classrooms and an office with capacity for 200 students; 110 are presently studying in BiPC, MPC, HEC and CEC groups, giving tribal and rehabilitation-colony students intermediate education locally.",
+    "te": "దేవీపట్నం మండలం ఇందుకూరులో పునరావాస నిధులతో రూ.175.40 లక్షలతో నిర్మించిన కొత్త ప్రభుత్వ జూనియర్ కళాశాల భవనాన్ని బుధవారం ప్రారంభించారు. కళాశాలలో ఆరు తరగతి గదులు, కార్యాలయం ఉండి 200 మంది విద్యార్థుల సామర్థ్యం ఉంది; ప్రస్తుతం బైపీసీ, ఎంపీసీ, హెచ్ఈసీ, సీఈసీ గ్రూపుల్లో 110 మంది చదువుతున్నారు, దీంతో గిరిజన, పునరావాస కాలనీ విద్యార్థులకు స్థానికంగానే ఇంటర్మీడియట్ విద్య అందుతుంది."
+   },
+   "image": {
+    "file": "images/2026-12-31-018.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students in a classroom. Representative photo.",
+     "te": "తరగతి గదిలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Nayakyashraj, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-019",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "class 10",
+    "study material"
+   ],
+   "headline": {
+    "en": "Free study material for Class 10 students in Anaparthi, Razole and Ambajipeta",
+    "te": "అనపర్తి, రాజోలు, అంబాజీపేటలో పదో తరగతి విద్యార్థులకు ఉచిత స్టడీ మెటీరియల్"
+   },
+   "body": {
+    "en": "Free study material was given to Class 10 students of government schools in Anaparthi and Gopalapuram mandals by a charitable trust, which said it has given material to about 2,000 Class 10 students so far. SSC material was also distributed to 92 students of Razole mandal ZP girls high school with retired teachers' help, and to 120 students of Ambajipeta ZP high school.",
+    "te": "అనపర్తి, గోపాలపురం మండలాల ప్రభుత్వ పాఠశాలల పదో తరగతి విద్యార్థులకు ఒక ధార్మిక ట్రస్ట్ ఉచిత స్టడీ మెటీరియల్ అందించింది; ఇప్పటివరకు సుమారు 2,000 మంది పదో తరగతి విద్యార్థులకు మెటీరియల్ ఇచ్చామని ట్రస్ట్ తెలిపింది. పదవీ విరమణ చేసిన ఉపాధ్యాయుల సహాయంతో రాజోలు మండల జిల్లా పరిషత్ బాలికల ఉన్నత పాఠశాలలో 92 మందికి, అంబాజీపేట జిల్లా పరిషత్ ఉన్నత పాఠశాలలో 120 మంది విద్యార్థులకు కూడా ఎస్ఎస్సీ మెటీరియల్ పంపిణీ చేశారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-019.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "School textbooks. Representative photo.",
+     "te": "పాఠశాల పాఠ్యపుస్తకాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "mycurrency.com, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-020",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "students",
+    "counselling",
+    "mental health"
+   ],
+   "headline": {
+    "en": "18 counsellors told to identify student stress, phone and gaming problems",
+    "te": "విద్యార్థుల ఒత్తిడి, ఫోన్, గేమింగ్ సమస్యలను గుర్తించాలని 18 మంది కౌన్సెలర్లకు ఆదేశం"
+   },
+   "body": {
+    "en": "Collector Keerthi Chekuri told 18 mental-health and career-guidance counsellors on Wednesday to identify mobile-phone, online-game, social-media, discipline and mental-stress problems among students and bring positive change to prevent extreme steps. Counselling in government schools, colleges and hostels must be comprehensive, with personal counselling, special focus after Class 10 on higher education and jobs, parent-teacher meetings and a district report on student problems, she directed.",
+    "te": "విద్యార్థుల్లో మొబైల్ ఫోన్, ఆన్‌లైన్ గేమ్, సోషల్ మీడియా, క్రమశిక్షణ, మానసిక ఒత్తిడి సమస్యలను గుర్తించి, తీవ్ర చర్యలను నివారించేలా సానుకూల మార్పు తీసుకురావాలని 18 మంది మానసిక ఆరోగ్య, కెరీర్ గైడెన్స్ కౌన్సెలర్లకు కలెక్టర్ కీర్తి చెకూరి బుధవారం చెప్పారు. ప్రభుత్వ పాఠశాలలు, కళాశాలలు, హాస్టళ్లలో కౌన్సెలింగ్ సమగ్రంగా జరగాలని, వ్యక్తిగత కౌన్సెలింగ్, పదో తరగతి తర్వాత ఉన్నత విద్య, ఉద్యోగాలపై ప్రత్యేక దృష్టి, తల్లిదండ్రుల-ఉపాధ్యాయుల సమావేశాలు, విద్యార్థుల సమస్యలపై జిల్లా నివేదిక ఉండాలని ఆదేశించారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-020.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students in a classroom. Representative photo.",
+     "te": "తరగతి గదిలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Nayakyashraj, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-021",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "sarpanches",
+    "training",
+    "ravulapalem"
+   ],
+   "headline": {
+    "en": "New sarpanches told to focus on sanitation, drinking water and schemes at training",
+    "te": "శిక్షణలో కొత్త సర్పంచులకు పారిశుద్ధ్యం, తాగునీరు, పథకాలపై దృష్టి పెట్టాలని సూచన"
+   },
+   "body": {
+    "en": "Newly elected sarpanches of Kothapeta revenue division were told at a three-day training programme at Ravulapalem from December 28 to 30 to stay available to people and focus on gram panchayat administration, basic amenities, sanitation, drinking-water problems and welfare scheme implementation. A divisional foundation training for sarpanches of Ramachandrapuram division mandals also concluded on Wednesday, covering village development, welfare schemes and panchayat administration.",
+    "te": "కొత్తపేట రెవెన్యూ డివిజన్ నూతన సర్పంచులకు రావులపాలెంలో డిసెంబరు 28 నుంచి 30 వరకు జరిగిన మూడు రోజుల శిక్షణలో ప్రజలకు అందుబాటులో ఉండాలని, గ్రామ పంచాయతీ పరిపాలన, మౌలిక సదుపాయాలు, పారిశుద్ధ్యం, తాగునీటి సమస్యలు, సంక్షేమ పథకాల అమలుపై దృష్టి పెట్టాలని చెప్పారు. రామచంద్రాపురం డివిజన్ మండలాల సర్పంచుల డివిజనల్ ఫౌండేషన్ శిక్షణ కూడా బుధవారం ముగిసింది; గ్రామాభివృద్ధి, సంక్షేమ పథకాలు, పంచాయతీ పరిపాలనపై శిక్షణ ఇచ్చారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-021.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A training session. Representative photo.",
+     "te": "శిక్షణ కార్యక్రమం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-022",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "mgnregs",
+    "atreyapuram",
+    "employment guarantee"
+   ],
+   "headline": {
+    "en": "Provide work in every gram panchayat to meet employment-guarantee targets: Atreyapuram MPDO",
+    "te": "ఉపాధి హామీ లక్ష్యాల కోసం ప్రతి గ్రామ పంచాయతీలో పని కల్పించండి: ఆత్రేయపురం ఎంపీడీఓ"
+   },
+   "body": {
+    "en": "Atreyapuram MPDO reviewed employment-guarantee scheme implementation with field assistants on Wednesday and directed special attention to increasing labour attendance and labour-report numbers to set targets. Work must be provided to labourers in every gram panchayat to achieve daily targets, with daily monitoring of works, he said.",
+    "te": "ఆత్రేయపురం ఎంపీడీఓ బుధవారం ఫీల్డ్ అసిస్టెంట్లతో ఉపాధి హామీ పథకం అమలును సమీక్షించి, నిర్ణీత లక్ష్యాల మేరకు కూలీల హాజరు, లేబర్ రిపోర్టు సంఖ్యలు పెంచడంపై ప్రత్యేక దృష్టి పెట్టాలని ఆదేశించారు. రోజువారీ లక్ష్యాలు సాధించడానికి ప్రతి గ్రామ పంచాయతీలో కూలీలకు పని కల్పించి, పనులను రోజూ పర్యవేక్షించాలని చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-022.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Employment-guarantee workers. Representative photo.",
+     "te": "ఉపాధి హామీ కూలీలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-023",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "balusutippa",
+    "auction",
+    "police"
+   ],
+   "headline": {
+    "en": "Police stop both groups' panchayat auctions in Balusutippa; decision by January 1",
+    "te": "బలుసుతిప్పలో రెండు వర్గాల పంచాయతీ వేలాలను నిలిపిన పోలీసులు; జనవరి 1 నాటికి నిర్ణయం"
+   },
+   "body": {
+    "en": "Police forces reached Balusutippa in Katrenikona mandal on Wednesday after two groups separately prepared auctions of gram panchayat income sources, and stopped both sides from holding auctions amid tension. Police set up picketing in the coastal fisher village and said no auction should be held until officials examine the issue; a decision on auctions will be taken by January 1, reports said.",
+    "te": "కాట్రేనికోన మండలం బలుసుతిప్పలో రెండు వర్గాలు గ్రామ పంచాయతీ ఆదాయ వనరుల వేలాలకు వేర్వేరుగా సిద్ధమవడంతో బుధవారం పోలీసు బలగాలు చేరుకుని, ఉద్రిక్తత మధ్య రెండు వర్గాల వేలాలను నిలిపివేశారు. తీరప్రాంత మత్స్యకార గ్రామంలో పోలీసులు పికెటింగ్ ఏర్పాటు చేసి, అధికారులు విషయం పరిశీలించే వరకు వేలం నిర్వహించవద్దని చెప్పారు; జనవరి 1 నాటికి వేలాలపై నిర్ణయం తీసుకుంటారని సమాచారం."
+   }
+  },
+  {
+   "id": "2026-12-31-024",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "pithapuram",
+    "municipal council",
+    "drainage"
+   ],
+   "headline": {
+    "en": "Pithapuram council first meeting amid police security; Rs 200 crore underground drainage",
+    "te": "పోలీసు భద్రత మధ్య పిఠాపురం కౌన్సిల్ తొలి సమావేశం; రూ.200 కోట్ల భూగర్భ మురుగు పథకం"
+   },
+   "body": {
+    "en": "Pithapuram municipality's first ordinary council meeting was held on Wednesday amid heavy police security, after councillors' family members were stopped from entering the hall, leading to heated argument. Agenda items on municipal market shop leases, street lights, drains and roads were approved, and Rs 200 crore has been sanctioned for underground drainage in the town with a survey started, the chairperson said; drinking-water pipeline road repairs will be done after Sankranti.",
+    "te": "పిఠాపురం మున్సిపాలిటీ తొలి సాధారణ కౌన్సిల్ సమావేశం బుధవారం భారీ పోలీసు భద్రత మధ్య జరిగింది; కౌన్సిలర్ల కుటుంబ సభ్యులను హాలులోకి రానివ్వకపోవడంతో వాగ్వాదం జరిగింది. మున్సిపల్ మార్కెట్ దుకాణాల లీజు, వీధి దీపాలు, కాలువలు, రోడ్లపై ఎజెండా అంశాలు ఆమోదించారు; పట్టణంలో భూగర్భ మురుగు కోసం రూ.200 కోట్లు మంజూరై సర్వే ప్రారంభమైందని చైర్‌పర్సన్ చెప్పారు, తాగునీటి పైపులైన్ రోడ్డు మరమ్మతులు సంక్రాంతి తర్వాత చేస్తారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-024.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A municipal meeting. Representative photo.",
+     "te": "మున్సిపల్ సమావేశం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-025",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "liquor shops",
+    "new year",
+    "belt shops"
+   ],
+   "headline": {
+    "en": "Close liquor shops on December 31 and January 1, women's and student groups demand",
+    "te": "డిసెంబరు 31, జనవరి 1న మద్యం దుకాణాలు మూసివేయాలని మహిళా, విద్యార్థి సంఘాల డిమాండ్"
+   },
+   "body": {
+    "en": "The All India Democratic Women's Association submitted a representation in Chinturu on Wednesday demanding cancellation of the government order allowing liquor sales till midnight for New Year and immediate closure of belt shops from December 31 night to January 1. A student group at Ramachandrapuram also demanded liquor shops be closed statewide on December 31 and January 1, warning New Year liquor sales push youth to addiction and accidents, and sought special surveillance on illegal liquor and drugs.",
+    "te": "నూతన సంవత్సరం కోసం అర్ధరాత్రి వరకు మద్యం విక్రయాలను అనుమతించే ప్రభుత్వ ఉత్తర్వును రద్దు చేసి, డిసెంబరు 31 రాత్రి నుంచి జనవరి 1 వరకు బెల్ట్ దుకాణాలు వెంటనే మూసివేయాలని అఖిల భారత ప్రజాతంత్ర మహిళా సంఘం బుధవారం చింతూరులో వినతి సమర్పించింది. రామచంద్రాపురంలో విద్యార్థి సంఘం కూడా డిసెంబరు 31, జనవరి 1న రాష్ట్రవ్యాప్తంగా మద్యం దుకాణాలు మూసివేయాలని డిమాండ్ చేసింది; నూతన సంవత్సర మద్యం విక్రయాలు యువతను వ్యసనం, ప్రమాదాల వైపు నెడతాయని హెచ్చరించి, అక్రమ మద్యం, మాదకద్రవ్యాలపై ప్రత్యేక నిఘా కోరింది."
+   }
+  },
+  {
+   "id": "2026-12-31-026",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "nidadavolu",
+    "anti-drug",
+    "students"
+   ],
+   "headline": {
+    "en": "Anti-drug rally in Nidadavolu: drive away intoxicants, minister tells students",
+    "te": "నిడదవోలులో మాదకద్రవ్య వ్యతిరేక ర్యాలీ: మత్తు పదార్థాలను తరిమికొట్టండి, విద్యార్థులకు మంత్రి పిలుపు"
+   },
+   "body": {
+    "en": "Tourism minister Kandula Durgesh joined students in an anti-drug awareness rally from Ganapathi Centre to Ganesh Chowk in Nidadavolu on Wednesday, organised by the town public welfare association, SFI and DYFI. He called for driving away intoxicants that ruin youth's future and building a healthy society, saying eradication is everyone's social responsibility and awareness must begin from the student stage.",
+    "te": "పర్యాటక మంత్రి కందుల దుర్గేష్ బుధవారం నిడదవోలులో గణపతి సెంటర్ నుంచి గణేష్ చౌక్ వరకు పట్టణ ప్రజా సంక్షేమ సంఘం, ఎస్ఎఫ్ఐ, డీవైఎఫ్ఐ నిర్వహించిన మాదకద్రవ్య వ్యతిరేక అవగాహన ర్యాలీలో విద్యార్థులతో కలిసి పాల్గొన్నారు. యువత భవిష్యత్తును నాశనం చేసే మత్తు పదార్థాలను తరిమికొట్టి ఆరోగ్యకర సమాజం నిర్మించాలని, నిర్మూలన అందరి సామాజిక బాధ్యత అని, విద్యార్థి దశ నుంచే అవగాహన మొదలుకావాలని ఆయన పిలుపునిచ్చారు."
+   }
+  },
+  {
+   "id": "2026-12-31-027",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "tomato",
+    "farmers",
+    "mandapeta"
+   ],
+   "headline": {
+    "en": "Tomato prices crash; farmers demand government purchase at Rs 30 a kilo",
+    "te": "టమాటా ధరలు పడిపోయాయి; కిలో రూ.30కు ప్రభుత్వం కొనాలని రైతుల డిమాండ్"
+   },
+   "body": {
+    "en": "Tomato farmers in the Mandapeta area said prices have crashed in markets despite good yield, with some not even harvesting, and demanded the government purchase tomatoes at Rs 30 per kg through the market yard to protect them from losses. A farmers' leader said the price fell to Rs 3 per kg in one market and farmers cannot recover even harvesting costs, demanding procurement through the price stabilisation fund and cold storages in every district.",
+    "te": "మండపేట ప్రాంత టమాటా రైతులు మంచి దిగుబడి వచ్చినా మార్కెట్లలో ధరలు పడిపోయాయని, కొందరు కోత కూడా చేయడం లేదని, నష్టాల నుంచి రక్షించడానికి మార్కెట్ యార్డు ద్వారా కిలో రూ.30కు ప్రభుత్వం టమాటాలు కొనాలని డిమాండ్ చేశారు. ఒక మార్కెట్‌లో ధర కిలో రూ.3కు పడిపోయి కోత ఖర్చులు కూడా రావడం లేదని రైతు నాయకుడు చెప్పి, ధర స్థిరీకరణ నిధి ద్వారా కొనుగోలు, ప్రతి జిల్లాలో శీతల గిడ్డంగులు డిమాండ్ చేశారు."
+   }
+  },
+  {
+   "id": "2026-12-31-028",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "gangolu",
+    "paddy",
+    "crop cutting"
+   ],
+   "headline": {
+    "en": "Gangolu crop-cutting: 21 bags an acre against normal 60; compensation scope for low-yield villages",
+    "te": "గంగోలు పంట కోత ప్రయోగం: సాధారణ 60 బస్తాలకు బదులు ఎకరాకు 21 బస్తాలు; తక్కువ దిగుబడి గ్రామాలకు పరిహార అవకాశం"
+   },
+   "body": {
+    "en": "A crop-cutting experiment at Gangolu village in Gopalapuram mandal on Wednesday recorded paddy yield of only 21 bags per acre against a normal 60 bags, after floods and excess rain. Officials said 60 crop-cutting experiments in the mandal are complete with average yield of 21 bags, and farmers in low-yield villages may get crop-loss compensation as per norms.",
+    "te": "గోపాలపురం మండలం గంగోలు గ్రామంలో బుధవారం జరిగిన పంట కోత ప్రయోగంలో వరదలు, అధిక వర్షాల తర్వాత సాధారణ 60 బస్తాలకు బదులు ఎకరాకు 21 బస్తాల దిగుబడే నమోదైంది. మండలంలో 60 పంట కోత ప్రయోగాలు పూర్తయి సగటు దిగుబడి 21 బస్తాలు ఉందని, తక్కువ దిగుబడి గ్రామాల రైతులకు నిబంధనల ప్రకారం పంట నష్ట పరిహారం లభించవచ్చని అధికారులు చెప్పారు."
+   }
+  },
+  {
+   "id": "2026-12-31-029",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "fertiliser",
+    "farmers",
+    "ambajipeta"
+   ],
+   "headline": {
+    "en": "Cancel online fertiliser system, supply through societies: Ambajipeta farmers",
+    "te": "ఆన్‌లైన్ ఎరువుల విధానం రద్దు చేసి సంఘాల ద్వారా సరఫరా చేయండి: అంబాజీపేట రైతులు"
+   },
+   "body": {
+    "en": "Farmers at Ambajipeta on Wednesday opposed the online fertiliser booking system, saying it is of little use and causes hardship, and demanded fertilisers be supplied through cooperative societies with immediate supply as the crop season is under way. Fertiliser shortage has been severe for two years and cyclone crop-loss compensation is still not given two months on, a farmers' association president said; officials said crop-loss details are being recorded.",
+    "te": "అంబాజీపేటలో బుధవారం రైతులు ఆన్‌లైన్ ఎరువుల బుకింగ్ విధానాన్ని వ్యతిరేకించారు; అది పెద్దగా ఉపయోగం లేక ఇబ్బందులు కలిగిస్తుందని, పంట కాలం జరుగుతున్నందున సహకార సంఘాల ద్వారా వెంటనే ఎరువులు సరఫరా చేయాలని డిమాండ్ చేశారు. రెండేళ్లుగా ఎరువుల కొరత తీవ్రంగా ఉందని, తుపాను పంట నష్ట పరిహారం రెండు నెలలైనా ఇవ్వలేదని రైతు సంఘం అధ్యక్షుడు చెప్పారు; పంట నష్ట వివరాలు నమోదు చేస్తున్నామని అధికారులు తెలిపారు."
+   }
+  },
+  {
+   "id": "2026-12-31-030",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "organic farming",
+    "mamidikuduru",
+    "farmers"
+   ],
+   "headline": {
+    "en": "Reduce chemical fertilisers, shift to natural farming: Mamidikuduru farmers told",
+    "te": "రసాయన ఎరువులు తగ్గించి సహజ వ్యవసాయానికి మారండి: మామిడికుదురు రైతులకు సూచన"
+   },
+   "body": {
+    "en": "District agriculture officer M. V. Ramarao advised farmers at a Mamidikuduru mandal meeting on Wednesday to significantly reduce chemical fertilisers and pesticide use, take up natural farming at least on part of their land, and use bacterial decomposers and waste decomposer to convert crop waste into organic carbon. Seed treatment, soil health and obtaining fertilisers only through the app were also explained.",
+    "te": "మామిడికుదురు మండల సమావేశంలో బుధవారం జిల్లా వ్యవసాయ అధికారి ఎం.వి. రామారావు రైతులు రసాయన ఎరువులు, పురుగుమందుల వాడకం గణనీయంగా తగ్గించాలని, కనీసం కొంత భూమిలో సహజ వ్యవసాయం చేయాలని, పంట వ్యర్థాలను సేంద్రియ కర్బనంగా మార్చడానికి బ్యాక్టీరియా డీకంపోజర్లు, వేస్ట్ డీకంపోజర్ వాడాలని సూచించారు. విత్తన శుద్ధి, నేల ఆరోగ్యం, యాప్ ద్వారానే ఎరువులు పొందడం గురించి కూడా వివరించారు."
+   }
+  },
+  {
+   "id": "2026-12-31-031",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "polavaram",
+    "banking",
+    "tribal youth"
+   ],
+   "headline": {
+    "en": "200 micro industries in two years for tribal youth; banking to remote villages: Polavaram collector",
+    "te": "గిరిజన యువత కోసం రెండేళ్లలో 200 సూక్ష్మ పరిశ్రమలు; మారుమూల గ్రామాలకు బ్యాంకింగ్: పోలవరం కలెక్టర్"
+   },
+   "body": {
+    "en": "Polavaram collector K. Dinesh Kumar told a district bankers' review at Rampachodavaram on Wednesday to expand banking services to remote tribal villages, provide village-level cash deposit and withdrawal, and act against extra charges beyond rules. He sought skill training for tribal youth and 200 micro industries in two years employing over 800 people, women's group loans towards a Rs 300 crore target, and noted agriculture loans of Rs 296.38 crore disbursed by September against the 2026-27 target.",
+    "te": "రంపచోడవరంలో బుధవారం జరిగిన జిల్లా బ్యాంకర్ల సమీక్షలో పోలవరం కలెక్టర్ కె. దినేష్ కుమార్ మారుమూల గిరిజన గ్రామాలకు బ్యాంకింగ్ సేవలు విస్తరించాలని, గ్రామ స్థాయిలో నగదు జమ, ఉపసంహరణ కల్పించాలని, నిబంధనలకు మించిన అదనపు ఛార్జీలపై చర్య తీసుకోవాలని చెప్పారు. గిరిజన యువతకు నైపుణ్య శిక్షణ, రెండేళ్లలో 800 మందికి పైగా ఉపాధి కల్పించే 200 సూక్ష్మ పరిశ్రమలు, రూ.300 కోట్ల లక్ష్యంతో మహిళా సంఘాలకు రుణాలు కోరారు; 2026-27 లక్ష్యానికి సెప్టెంబరు నాటికి రూ.296.38 కోట్ల వ్యవసాయ రుణాలు పంపిణీ చేశామని తెలిపారు."
+   }
+  },
+  {
+   "id": "2026-12-31-032",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "polavaram",
+    "crime report"
+   ],
+   "headline": {
+    "en": "Polavaram crime down 6 percent in 2026, but road accidents and burglaries up",
+    "te": "పోలవరంలో 2026లో నేరాలు 6 శాతం తగ్గాయి, కానీ రోడ్డు ప్రమాదాలు, ఇంటి దొంగతనాలు పెరిగాయి"
+   },
+   "body": {
+    "en": "Polavaram SP K. Chakravarthi said cognizable cases fell from 333 in 2025 to 312 in 2026, with murders down from 9 to 6 and crimes against women from 47 to 37, though road accidents rose from 77 to 108, house burglaries from 3 to 13 and frauds from 9 to 19. As many as 57 ganja cases led to 182 arrests and seizure of about 2,251 kg of dry ganja, Rs 28.15 lakh was frozen in cyber-fraud accounts, and 158 lost mobile phones were recovered, he said.",
+    "te": "పోలవరం ఎస్పీ కె. చక్రవర్తి గుర్తించదగిన కేసులు 2025లో 333 నుంచి 2026లో 312కు తగ్గాయని, హత్యలు 9 నుంచి 6కు, మహిళలపై నేరాలు 47 నుంచి 37కు తగ్గాయని, అయితే రోడ్డు ప్రమాదాలు 77 నుంచి 108కు, ఇంటి దొంగతనాలు 3 నుంచి 13కు, మోసాలు 9 నుంచి 19కు పెరిగాయని చెప్పారు. 57 గంజాయి కేసుల్లో 182 మందిని అరెస్టు చేసి సుమారు 2,251 కిలోల ఎండు గంజాయి స్వాధీనం చేసుకున్నామని, సైబర్ మోస ఖాతాల్లో రూ.28.15 లక్షలు స్తంభింపజేశామని, 158 పోయిన మొబైల్ ఫోన్లు తిరిగి ఇచ్చామని తెలిపారు."
+   }
+  },
+  {
+   "id": "2026-12-31-033",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "kakinada",
+    "sc st cases"
+   ],
+   "headline": {
+    "en": "23 SC/ST atrocity cases pending in Kakinada; no delay in chargesheets, collector orders",
+    "te": "కాకినాడలో 23 ఎస్సీ/ఎస్టీ అత్యాచార కేసులు పెండింగ్; ఛార్జిషీట్లలో ఆలస్యం వద్దని కలెక్టర్ ఆదేశం"
+   },
+   "body": {
+    "en": "Kakinada collector M. N. Harendra Prasad chaired the district vigilance and monitoring committee on Wednesday and ordered no negligence in resolving SC and ST atrocity and discrimination cases, with timely legal compensation, protection to victims and witnesses, legal aid and rehabilitation. Officials said 23 cases are pending in the district, 17 of them in the SC special court, and charge sheets should be filed within deadline.",
+    "te": "కాకినాడ కలెక్టర్ ఎం.ఎన్. హరేంద్ర ప్రసాద్ బుధవారం జిల్లా విజిలెన్స్, పర్యవేక్షణ కమిటీ సమావేశానికి అధ్యక్షత వహించి, ఎస్సీ, ఎస్టీ అత్యాచార, వివక్ష కేసుల పరిష్కారంలో నిర్లక్ష్యం వద్దని, సకాలంలో చట్టపరమైన పరిహారం, బాధితులు, సాక్షులకు రక్షణ, న్యాయ సహాయం, పునరావాసం కల్పించాలని ఆదేశించారు. జిల్లాలో 23 కేసులు పెండింగ్‌లో ఉన్నాయని, వాటిలో 17 ఎస్సీ ప్రత్యేక కోర్టులో ఉన్నాయని, గడువులోగా ఛార్జిషీట్లు దాఖలు చేయాలని అధికారులు చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-033.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A public meeting. Representative photo.",
+     "te": "బహిరంగ సమావేశం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Raneakshay00, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-034",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "cyber safety",
+    "students",
+    "operation trishul"
+   ],
+   "headline": {
+    "en": "Cyber safety awareness for students: beware unknown links, fraud calls and OTP sharing",
+    "te": "విద్యార్థులకు సైబర్ భద్రత అవగాహన: తెలియని లింకులు, మోస కాల్స్, ఓటీపీ పంచుకోవడంపై జాగ్రత్త"
+   },
+   "body": {
+    "en": "Cyber safety awareness was held for students at Dharavaram high school in Prathipadu mandal and at an engineering college in Amalapuram on Wednesday under Operation Trishul, covering cyber crimes, cyber harassment, women safety, road safety and drug abuse prevention. Students were warned about unknown links, messages and fraudulent calls from strangers, told never to share OTPs, and asked to approach police without fear when cyber harassed.",
+    "te": "ప్రత్తిపాడు మండలం ధరవరం ఉన్నత పాఠశాలలో, అమలాపురంలోని ఇంజినీరింగ్ కళాశాలలో బుధవారం ఆపరేషన్ త్రిశూల్ కింద విద్యార్థులకు సైబర్ భద్రత అవగాహన నిర్వహించారు; సైబర్ నేరాలు, సైబర్ వేధింపులు, మహిళా భద్రత, రోడ్డు భద్రత, మాదకద్రవ్య నివారణపై వివరించారు. తెలియని లింకులు, సందేశాలు, అపరిచితుల మోస కాల్స్ గురించి హెచ్చరించి, ఓటీపీలు ఎప్పుడూ పంచుకోవద్దని, సైబర్ వేధింపులకు గురైనప్పుడు భయం లేకుండా పోలీసులను ఆశ్రయించాలని చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-034.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Cyber fraud awareness. Representative photo.",
+     "te": "సైబర్ మోస అవగాహన. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Dennis Cortés, CC0"
+   }
+  },
+  {
+   "id": "2026-12-31-035",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "chinturu",
+    "settlement patta",
+    "non-tribal farmers"
+   ],
+   "headline": {
+    "en": "Protect settlement patta lands in Sabari Rayigudem, non-tribal farmers ask Chinturu officials",
+    "te": "శబరి రాయిగూడెంలో సెటిల్మెంట్ పట్టా భూములను రక్షించండి, చింతూరు అధికారులను కోరిన గిరిజనేతర రైతులు"
+   },
+   "body": {
+    "en": "Poor non-tribal farmers cultivating settlement patta lands in Sabari Rayigudem in V. R. Puram mandal complained to Chinturu officials on Wednesday that, though policy allowed them to cultivate until Polavaram backwater arrives and only Rs 1,15,000 was paid under the 2009 Act, a group allegedly ploughed their lands with tractors in September-October, sowed sesame and occupied about 100 to 150 acres. They demanded protection for their lands.",
+    "te": "వి.ఆర్. పురం మండలం శబరి రాయిగూడెంలో సెటిల్మెంట్ పట్టా భూములు సాగు చేస్తున్న పేద గిరిజనేతర రైతులు బుధవారం చింతూరు అధికారులకు ఫిర్యాదు చేశారు; పోలవరం బ్యాక్‌వాటర్ వచ్చే వరకు సాగు చేసుకోవచ్చని విధానం ఉన్నా, 2009 చట్టం కింద రూ.1,15,000 మాత్రమే చెల్లించినా, ఒక వర్గం సెప్టెంబరు-అక్టోబరులో ట్రాక్టర్లతో తమ భూములు దున్ని నువ్వులు వేసి సుమారు 100 నుంచి 150 ఎకరాలు ఆక్రమించిందని ఆరోపించారు. తమ భూములకు రక్షణ కల్పించాలని డిమాండ్ చేశారు."
+   }
+  },
+  {
+   "id": "2026-12-31-036",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "agency area",
+    "electricity connections",
+    "tribal"
+   ],
+   "headline": {
+    "en": "Remove illegal power meters to non-tribals in agency area, Adivasi leaders demand",
+    "te": "ఏజెన్సీ ప్రాంతంలో గిరిజనేతరులకు అక్రమ విద్యుత్ మీటర్లు తొలగించండి, ఆదివాసీ నాయకుల డిమాండ్"
+   },
+   "body": {
+    "en": "Adivasi leaders at a meeting in Gangavaram on Wednesday alleged officials are sanctioning electricity meters, poles and special transformers to non-tribals in the agency area against land-transfer prohibition laws, encouraging encroachers. They demanded immediate removal of illegally issued meters, stopping new connections, poles and transformers, and departmental and legal action against electricity and revenue officials, warning of a field-level movement if officials do not respond.",
+    "te": "గంగవరంలో బుధవారం జరిగిన సమావేశంలో ఆదివాసీ నాయకులు భూ బదిలీ నిషేధ చట్టాలకు విరుద్ధంగా ఏజెన్సీ ప్రాంతంలో గిరిజనేతరులకు విద్యుత్ మీటర్లు, స్తంభాలు, ప్రత్యేక ట్రాన్స్‌ఫార్మర్లు మంజూరు చేసి ఆక్రమణదారులను ప్రోత్సహిస్తున్నారని అధికారులపై ఆరోపించారు. అక్రమంగా ఇచ్చిన మీటర్లు వెంటనే తొలగించాలని, కొత్త కనెక్షన్లు, స్తంభాలు, ట్రాన్స్‌ఫార్మర్లు నిలిపివేయాలని, విద్యుత్, రెవెన్యూ అధికారులపై శాఖాపరమైన, చట్టపరమైన చర్య తీసుకోవాలని డిమాండ్ చేసి, అధికారులు స్పందించకపోతే క్షేత్రస్థాయి ఉద్యమం చేస్తామని హెచ్చరించారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-036.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Electricity workers. Representative photo.",
+     "te": "విద్యుత్ సిబ్బంది. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Datta Parekar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-037",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "vaddigudem",
+    "rehabilitation",
+    "polavaram"
+   ],
+   "headline": {
+    "en": "Build rehabilitation colony where we want, Vaddigudem displaced families ask",
+    "te": "మేము కోరిన చోటే పునరావాస కాలనీ నిర్మించండి, వడ్డిగూడెం నిర్వాసితుల కోరిక"
+   },
+   "body": {
+    "en": "Displaced families of Vaddigudem village in V. R. Puram mandal submitted a memorandum on Wednesday asking the government to change the rehabilitation colony allotted at Kothapalli in Gokavaram mandal and build it where they want. Going to Kothapalli is not favourable as relatives would be 180 km away, they said; about 6,000 families in the mandal would be displaced, and 523 families of their village were allotted to Kothapalli.",
+    "te": "వి.ఆర్. పురం మండలం వడ్డిగూడెం గ్రామ నిర్వాసిత కుటుంబాలు బుధవారం వినతి సమర్పించి, గోకవరం మండలం కొత్తపల్లిలో కేటాయించిన పునరావాస కాలనీని మార్చి తాము కోరిన చోటే నిర్మించాలని ప్రభుత్వాన్ని కోరారు. కొత్తపల్లికి వెళ్లడం అనుకూలం కాదని, బంధువులు 180 కిలోమీటర్ల దూరంలో ఉంటారని చెప్పారు; మండలంలో సుమారు 6,000 కుటుంబాలు నిర్వాసితులవుతాయని, తమ గ్రామంలోని 523 కుటుంబాలను కొత్తపల్లికి కేటాయించారని తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-037.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Houses for poor families. Representative photo.",
+     "te": "పేద కుటుంబాలకు ఇళ్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "IM3847, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-038",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "kakinada city",
+    "voter list"
+   ],
+   "headline": {
+    "en": "Kakinada City final voter list: 1,97,598 voters, women outnumber men",
+    "te": "కాకినాడ సిటీ తుది ఓటరు జాబితా: 1,97,598 మంది ఓటర్లు, పురుషుల కంటే మహిళలే ఎక్కువ"
+   },
+   "body": {
+    "en": "The Kakinada City constituency final voter list published on December 22 has 1,97,598 voters, 93,878 men, 1,03,643 women and 77 others, across 261 polling centres, election officials told party representatives on Wednesday. As many as 49,400 names were identified in verification as deceased, migrated or registered elsewhere; 958 MLC voter applications were received, applications are accepted till January 12 and the final list will be published on February 2 after scrutiny.",
+    "te": "డిసెంబరు 22న ప్రచురించిన కాకినాడ సిటీ నియోజకవర్గ తుది ఓటరు జాబితాలో 261 పోలింగ్ కేంద్రాల్లో 93,878 మంది పురుషులు, 1,03,643 మంది మహిళలు, 77 మంది ఇతరులు మొత్తం 1,97,598 మంది ఓటర్లు ఉన్నారని ఎన్నికల అధికారులు బుధవారం పార్టీ ప్రతినిధులకు తెలిపారు. ధృవీకరణలో 49,400 పేర్లు మృతి, వలస, ఇతర చోట నమోదైనవిగా గుర్తించారు; 958 ఎమ్మెల్సీ ఓటరు దరఖాస్తులు వచ్చాయి, జనవరి 12 వరకు దరఖాస్తులు స్వీకరిస్తారు, పరిశీలన తర్వాత ఫిబ్రవరి 2న తుది జాబితా ప్రచురిస్తారు."
+   }
+  },
+  {
+   "id": "2026-12-31-039",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "talupulamma lova",
+    "escalators",
+    "tuni"
+   ],
+   "headline": {
+    "en": "Escalators at Talupulamma Lova in final stage, to open within about a month",
+    "te": "తలుపులమ్మ లోవలో ఎస్కలేటర్లు తుది దశలో, సుమారు నెలలో ప్రారంభం"
+   },
+   "body": {
+    "en": "Escalators costing about Rs 4 crore at Talupulamma Lova temple in Tuni rural are in the final stage and expected to open to devotees within about a month, described as the first such facility in a state temple. Officials say it will help elderly, women, children and divyang devotees climb the hill, with shed works under way to protect devotees from sun and rain.",
+    "te": "తుని గ్రామీణ ప్రాంతంలోని తలుపులమ్మ లోవ ఆలయంలో సుమారు రూ.4 కోట్ల ఎస్కలేటర్లు తుది దశలో ఉండి సుమారు నెలలో భక్తులకు ప్రారంభించే అవకాశం ఉంది; రాష్ట్రంలోని ఆలయంలో ఇదే తొలి సదుపాయమని చెబుతున్నారు. వృద్ధులు, మహిళలు, పిల్లలు, దివ్యాంగ భక్తులు కొండ ఎక్కడానికి ఇది సహాయపడుతుందని, ఎండ, వాన నుంచి భక్తుల రక్షణకు షెడ్ పనులు జరుగుతున్నాయని అధికారులు తెలిపారు."
+   }
+  },
+  {
+   "id": "2026-12-31-040",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "konaseema",
+    "drinking water workers",
+    "wages"
+   ],
+   "headline": {
+    "en": "Pay three months' pending wages to drinking-water scheme workers by January 5: ZP chairperson",
+    "te": "తాగునీటి పథక కార్మికులకు మూడు నెలల పెండింగ్ వేతనాలు జనవరి 5 నాటికి చెల్లించండి: జెడ్పీ చైర్‌పర్సన్"
+   },
+   "body": {
+    "en": "Konaseema ZP chairperson Gollapalli Amulya directed officials and contractors at Amalapuram to pay three months' pending wages to contract workers of 32 protected drinking-water supply schemes by January 5, warning that supply in many areas is disrupted and action will follow if wages and bills are not cleared. Rural Water Supply staff on the 32 projects protested that salaries have not been paid for six months and demanded release of pending salaries and job security.",
+    "te": "కోనసీమ జెడ్పీ చైర్‌పర్సన్ గొల్లపల్లి అమూల్య అమలాపురంలో అధికారులు, కాంట్రాక్టర్లను 32 రక్షిత తాగునీటి సరఫరా పథకాల కాంట్రాక్ట్ కార్మికులకు మూడు నెలల పెండింగ్ వేతనాలు జనవరి 5 నాటికి చెల్లించాలని ఆదేశించారు; అనేక ప్రాంతాల్లో సరఫరా దెబ్బతింటుందని, వేతనాలు, బిల్లులు చెల్లించకపోతే చర్య తీసుకుంటామని హెచ్చరించారు. 32 ప్రాజెక్టుల్లోని గ్రామీణ నీటి సరఫరా సిబ్బంది ఆరు నెలలుగా జీతాలు చెల్లించలేదని నిరసన తెలిపి, పెండింగ్ జీతాలు విడుదల చేయాలని, ఉద్యోగ భద్రత కల్పించాలని డిమాండ్ చేశారు."
+   }
+  },
+  {
+   "id": "2026-12-31-041",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "municipal workers",
+    "wages",
+    "rajamahendravaram"
+   ],
+   "headline": {
+    "en": "Raise municipal workers' wages and regularise contract staff, union demands",
+    "te": "మున్సిపల్ కార్మికుల వేతనాలు పెంచి కాంట్రాక్ట్ సిబ్బందిని క్రమబద్ధీకరించాలని సంఘం డిమాండ్"
+   },
+   "body": {
+    "en": "A trade union leader submitted a representation in Rajamahendravaram on Wednesday demanding higher wages for municipal workers who keep towns clean and protect public health. Thousands of contract and outsourcing workers lack job security despite years of service, he said, seeking equal pay for equal work, a substantial rise in outsourcing wages in 2027 and regularisation of all contract and outsourcing workers.",
+    "te": "పట్టణాలను శుభ్రంగా ఉంచి ప్రజారోగ్యాన్ని కాపాడే మున్సిపల్ కార్మికుల వేతనాలు పెంచాలని ఒక కార్మిక సంఘ నాయకుడు బుధవారం రాజమహేంద్రవరంలో వినతి సమర్పించారు. ఏళ్ల సేవ ఉన్నా వేలాది కాంట్రాక్ట్, ఔట్‌సోర్సింగ్ కార్మికులకు ఉద్యోగ భద్రత లేదని, సమాన పనికి సమాన వేతనం, 2027లో ఔట్‌సోర్సింగ్ వేతనాల్లో గణనీయ పెంపు, కాంట్రాక్ట్, ఔట్‌సోర్సింగ్ కార్మికులందరి క్రమబద్ధీకరణ కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-041.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Workers. Representative photo.",
+     "te": "కార్మికులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-042",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "nh-516e",
+    "toll",
+    "polavaram"
+   ],
+   "headline": {
+    "en": "Toll collection on NH-516E despite incomplete works and no basic facilities, travellers protest",
+    "te": "అసంపూర్తి పనులు, మౌలిక సదుపాయాలు లేకుండా ఎన్‌హెచ్-516ఈపై టోల్ వసూలు, ప్రయాణికుల నిరసన"
+   },
+   "body": {
+    "en": "Travellers and tribal residents protested toll collection on NH-516E in Polavaram district despite incomplete works, no basic facilities at the toll plaza, no 24-hour ambulance or paramedic, and incomplete service roads and safety works near Addateegala and other places. About 10 villages are affected, and locals demand completion of pending works, lighting, safety measures and facilities before toll collection.",
+    "te": "పోలవరం జిల్లాలో ఎన్‌హెచ్-516ఈపై పనులు అసంపూర్తిగా ఉండి, టోల్ ప్లాజా వద్ద మౌలిక సదుపాయాలు, 24 గంటల అంబులెన్స్, పారామెడిక్ లేకుండా, అడ్డతీగల సమీపంలో సర్వీస్ రోడ్లు, భద్రతా పనులు అసంపూర్తిగా ఉన్నా టోల్ వసూలు చేస్తున్నారని ప్రయాణికులు, గిరిజనులు నిరసన తెలిపారు. సుమారు 10 గ్రామాలు ప్రభావితమవుతున్నాయని, టోల్ వసూలుకు ముందు పెండింగ్ పనులు, దీపాలు, భద్రతా చర్యలు, సదుపాయాలు పూర్తి చేయాలని స్థానికులు డిమాండ్ చేస్తున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-042.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A bridge. Representative photo.",
+     "te": "వంతెన. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "DesiBoy101, CC BY 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-043",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "gollaprolu",
+    "illicit arrack",
+    "excise"
+   ],
+   "headline": {
+    "en": "Illicit arrack rampant in Gollaprolu villages; 1,200 litres of wash destroyed in raid",
+    "te": "గొల్లప్రోలు గ్రామాల్లో అక్రమ సారా విచ్చలవిడి; దాడిలో 1,200 లీటర్ల బెల్లం ఊట ధ్వంసం"
+   },
+   "body": {
+    "en": "Illicit arrack manufacture and sale is allegedly rampant in Gollaprolu mandal villages, made with dangerous chemicals and sold in packets cheaper than brandy or beer, harming public health and government revenue, locals alleged, demanding strict action. In a separate excise raid in the mandal on Tuesday, 1,200 litres of bellam wash hidden in bushes near a canal was destroyed and the accused fled, officials said; a search is on.",
+    "te": "గొల్లప్రోలు మండల గ్రామాల్లో ప్రమాదకర రసాయనాలతో తయారు చేసి బ్రాందీ, బీరు కంటే చౌకగా ప్యాకెట్లలో విక్రయించే అక్రమ సారా విచ్చలవిడిగా ఉందని, ప్రజారోగ్యం, ప్రభుత్వ ఆదాయం దెబ్బతింటున్నాయని స్థానికులు ఆరోపించి కఠిన చర్య డిమాండ్ చేశారు. మండలంలో మంగళవారం జరిగిన మరో ఎక్సైజ్ దాడిలో కాలువ సమీపంలోని పొదల్లో దాచిన 1,200 లీటర్ల బెల్లం ఊటను ధ్వంసం చేశామని, నిందితులు పారిపోయారని, గాలింపు కొనసాగుతుందని అధికారులు తెలిపారు."
+   }
+  },
+  {
+   "id": "2026-12-31-044",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "pithapuram",
+    "chain snatching",
+    "elderly safety"
+   ],
+   "headline": {
+    "en": "Man arrested for snatching gold chain from elderly woman living alone in Pithapuram",
+    "te": "పిఠాపురంలో ఒంటరిగా ఉంటున్న వృద్ధురాలి బంగారు గొలుసు లాక్కున్న వ్యక్తి అరెస్టు"
+   },
+   "body": {
+    "en": "Pithapuram police arrested a 26-year-old man on Wednesday for allegedly snatching a 12-gram gold chain worth Rs 96,000 from a 70-year-old woman living alone at her home on Tuesday morning. The chain and a scooter were seized and the accused was remanded for 14 days. Police appealed to elderly people living alone to be alert and inform police of suspicious movements.",
+    "te": "పిఠాపురంలో మంగళవారం ఉదయం ఇంట్లో ఒంటరిగా ఉంటున్న 70 ఏళ్ల వృద్ధురాలి నుంచి రూ.96,000 విలువైన 12 గ్రాముల బంగారు గొలుసు లాక్కున్నాడనే ఆరోపణపై 26 ఏళ్ల వ్యక్తిని పోలీసులు బుధవారం అరెస్టు చేశారు. గొలుసు, స్కూటర్ స్వాధీనం చేసుకుని నిందితుడిని 14 రోజుల రిమాండ్‌కు పంపారు. ఒంటరిగా ఉంటున్న వృద్ధులు అప్రమత్తంగా ఉండి అనుమానాస్పద కదలికలను పోలీసులకు తెలియజేయాలని పోలీసులు విజ్ఞప్తి చేశారు."
+   }
+  },
+  {
+   "id": "2026-12-31-045",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "postal pensioners",
+    "kakinada",
+    "adalat"
+   ],
+   "headline": {
+    "en": "Postal pension adalat at Kakinada postponed from January 1 to January 5",
+    "te": "కాకినాడలో తపాలా పింఛను అదాలత్ జనవరి 1 నుంచి జనవరి 5కు వాయిదా"
+   },
+   "body": {
+    "en": "The divisional staff pension adalat scheduled for January 1 at the Kakinada divisional postal superintendent office is postponed to January 5 at 10 a.m. due to administrative reasons. Pensioners should note the change, the senior superintendent of post offices said.",
+    "te": "కాకినాడ డివిజనల్ తపాలా సూపరింటెండెంట్ కార్యాలయంలో జనవరి 1న జరగాల్సిన డివిజనల్ సిబ్బంది పింఛను అదాలత్ పరిపాలనా కారణాల వల్ల జనవరి 5న ఉదయం 10 గంటలకు వాయిదా పడింది. పింఛనుదారులు ఈ మార్పును గమనించాలని సీనియర్ సూపరింటెండెంట్ ఆఫ్ పోస్టాఫీసులు తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-045.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "An elderly pensioner. Representative photo.",
+     "te": "వృద్ధ పింఛనుదారు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jahnvi Verma, Pexels"
+   }
+  },
+  {
+   "id": "2026-12-31-046",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "st commission",
+    "rampachodavaram"
+   ],
+   "headline": {
+    "en": "ST Commission chairman available to public on January 1 at Rampachodavaram",
+    "te": "జనవరి 1న రంపచోడవరంలో ప్రజలకు అందుబాటులో ఎస్టీ కమిషన్ చైర్మన్"
+   },
+   "body": {
+    "en": "Andhra Pradesh State Scheduled Tribes Commission chairman Solle Bojjireddy will be available to the public on January 1 at the commission's camp office in Rampachodavaram, Polavaram district centre, staff said. The public, officials and tribal association representatives were asked to note it.",
+    "te": "ఆంధ్రప్రదేశ్ రాష్ట్ర షెడ్యూల్డ్ తెగల కమిషన్ చైర్మన్ సొల్లె బొజ్జిరెడ్డి జనవరి 1న పోలవరం జిల్లా కేంద్రం రంపచోడవరంలోని కమిషన్ క్యాంపు కార్యాలయంలో ప్రజలకు అందుబాటులో ఉంటారని సిబ్బంది తెలిపారు. ప్రజలు, అధికారులు, గిరిజన సంఘాల ప్రతినిధులు దీన్ని గమనించాలని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-046.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A public meeting. Representative photo.",
+     "te": "బహిరంగ సమావేశం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Raneakshay00, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-047",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "kunavaram",
+    "liquor shop",
+    "belt shops"
+   ],
+   "headline": {
+    "en": "Unauthorised wine shop allegedly opened in Kunavaram to supply belt shops",
+    "te": "కునవరంలో బెల్ట్ దుకాణాలకు సరఫరా కోసం అనధికార వైన్ షాపు తెరిచారని ఆరోపణ"
+   },
+   "body": {
+    "en": "Though only one liquor shop has government permission in Kunavaram, another shop was allegedly opened beside it without permission to supply liquor to belt shops, selling above MRP from morning to night. Locals demand officials stop overpriced sales and close the unauthorised shop, alleging liquor syndicates opened belt shops in villages to capture compensation meant for Polavaram displaced people.",
+    "te": "కునవరంలో ఒకే మద్యం దుకాణానికి ప్రభుత్వ అనుమతి ఉన్నా, బెల్ట్ దుకాణాలకు మద్యం సరఫరా కోసం దాని పక్కనే అనుమతి లేకుండా మరో దుకాణం తెరిచి ఉదయం నుంచి రాత్రి వరకు ఎంఆర్‌పీ కంటే ఎక్కువకు విక్రయిస్తున్నారని ఆరోపణ. అధిక ధరల విక్రయాలు నిలిపి అనధికార దుకాణం మూసివేయాలని స్థానికులు డిమాండ్ చేస్తున్నారు; పోలవరం నిర్వాసితుల పరిహారాన్ని కొల్లగొట్టడానికి మద్యం సిండికేట్లు గ్రామాల్లో బెల్ట్ దుకాణాలు తెరిచాయని ఆరోపిస్తున్నారు."
+   }
+  },
+  {
+   "id": "2026-12-31-048",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "mandapeta",
+    "tidco colony",
+    "police outpost"
+   ],
+   "headline": {
+    "en": "Police outpost approved for Mandapeta TIDCO colony of over 20,000 people",
+    "te": "20,000 మందికి పైగా ఉన్న మండపేట టిడ్కో కాలనీకి పోలీసు ఔట్‌పోస్ట్ ఆమోదం"
+   },
+   "body": {
+    "en": "The council approved a proposal for a police outpost in the TIDCO colony in ward 24, Mandapeta, to protect peace and control ganja, other drugs and anti-social activities in the colony of over 20,000 people, where thefts and incidents are rising. A vacant building near the colony water tank was identified as suitable, and the MLA and municipal chairperson took the issue to the East Godavari SP and the council.",
+    "te": "మండపేట 24వ వార్డు టిడ్కో కాలనీలో శాంతి రక్షణ, గంజాయి, ఇతర మాదకద్రవ్యాలు, సంఘవిద్రోహ కార్యకలాపాల నియంత్రణ కోసం పోలీసు ఔట్‌పోస్ట్ ప్రతిపాదనను కౌన్సిల్ ఆమోదించింది; 20,000 మందికి పైగా ఉన్న కాలనీలో దొంగతనాలు, ఘటనలు పెరుగుతున్నాయి. కాలనీ నీటి ట్యాంకు సమీపంలోని ఖాళీ భవనాన్ని అనువైనదిగా గుర్తించారు, ఎమ్మెల్యే, మున్సిపల్ చైర్‌పర్సన్ విషయాన్ని తూర్పు గోదావరి ఎస్పీ, కౌన్సిల్ దృష్టికి తీసుకువెళ్లారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-048.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Police personnel. Representative photo.",
+     "te": "పోలీసు సిబ్బంది. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-049",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "mandapeta",
+    "tippers",
+    "road safety"
+   ],
+   "headline": {
+    "en": "Overspeeding sand and gravel tippers fill Mandapeta homes with dust, residents say",
+    "te": "అతివేగ ఇసుక, కంకర టిప్పర్లతో మండపేట ఇళ్లలో దుమ్ము, నివాసితుల ఫిర్యాదు"
+   },
+   "body": {
+    "en": "Sand, soil and gravel tippers moving day and night in Mandapeta town and rural areas are filling homes and shops with dust and causing daily traffic jams at J. Medapadu junction, residents said. Drivers carry loads without tarpaulin cover so material falls on following vehicles, and overspeed with excess loads damaging roads; police said strict action will be taken against drivers violating rules.",
+    "te": "మండపేట పట్టణ, గ్రామీణ ప్రాంతాల్లో రాత్రింబవళ్లు తిరిగే ఇసుక, మట్టి, కంకర టిప్పర్లు ఇళ్లు, దుకాణాల్లో దుమ్ము నింపి జె. మేడపాడు జంక్షన్‌లో రోజూ ట్రాఫిక్ జామ్‌లు కలిగిస్తున్నాయని నివాసితులు చెప్పారు. టార్పాలిన్ కప్పకుండా లోడ్లు తీసుకువెళ్లడంతో వెనుక వాహనాలపై సరుకు పడుతుందని, అధిక లోడ్లతో అతివేగంగా వెళ్లి రోడ్లు దెబ్బతీస్తున్నారని, నిబంధనలు ఉల్లంఘించే డ్రైవర్లపై కఠిన చర్య తీసుకుంటామని పోలీసులు తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-049.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A road with traffic. Representative photo.",
+     "te": "రాకపోకలతో రోడ్డు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-050",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "jal jeevan mission",
+    "nal jal mitra",
+    "drinking water"
+   ],
+   "headline": {
+    "en": "One Nal Jal Mitra per 500 families to protect village drinking-water supply",
+    "te": "గ్రామ తాగునీటి సరఫరా రక్షణకు 500 కుటుంబాలకు ఒక నల్ జల్ మిత్ర"
+   },
+   "body": {
+    "en": "Under the Jal Jeevan Mission, one Nal Jal Mitra will be appointed per 500 families in a panchayat, two if there are more, with priority to women, to ensure uninterrupted drinking-water supply, distribution, chlorination, pipeline repairs and valve duties in villages. MPDOs have key responsibilities including geo-tagging and supervision of water schemes, and rural water supply engineering assistants are geo-tagging overhead tanks, reservoirs and pipelines, officials said.",
+    "te": "జల్ జీవన్ మిషన్ కింద గ్రామాల్లో నిరంతర తాగునీటి సరఫరా, పంపిణీ, క్లోరినేషన్, పైపులైన్ మరమ్మతులు, వాల్వ్ విధుల కోసం పంచాయతీలో 500 కుటుంబాలకు ఒక నల్ జల్ మిత్రను, ఎక్కువ ఉంటే ఇద్దరిని, మహిళలకు ప్రాధాన్యంతో నియమిస్తారు. నీటి పథకాల జియోట్యాగింగ్, పర్యవేక్షణతో సహా ఎంపీడీఓలకు కీలక బాధ్యతలు ఉన్నాయని, గ్రామీణ నీటి సరఫరా ఇంజినీరింగ్ సహాయకులు ఓవర్‌హెడ్ ట్యాంకులు, రిజర్వాయర్లు, పైపులైన్లను జియోట్యాగ్ చేస్తున్నారని అధికారులు తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-050.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A drinking-water pipeline. Representative photo.",
+     "te": "తాగునీటి పైపులైన్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Vershita yadav, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-051",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "thondangi",
+    "sanitation workers",
+    "wages"
+   ],
+   "headline": {
+    "en": "Sanitation contract workers at Thondangi unpaid for two months, union complains",
+    "te": "తొండంగిలో పారిశుద్ధ్య కాంట్రాక్ట్ కార్మికులకు రెండు నెలలుగా వేతనాలు లేవని సంఘం ఫిర్యాదు"
+   },
+   "body": {
+    "en": "Sanitation contract workers at Annamvaram temple in Thondangi have not been paid wages for two months and face severe financial trouble, union leaders complained on Wednesday. The contractor is also not giving ID cards or implementing minimum wages, they said, demanding immediate payment of two months' wages, monthly payment within deadline, ID cards and minimum wages.",
+    "te": "తొండంగిలోని అన్నమవరం ఆలయంలో పారిశుద్ధ్య కాంట్రాక్ట్ కార్మికులకు రెండు నెలలుగా వేతనాలు చెల్లించలేదని, తీవ్ర ఆర్థిక ఇబ్బందులు ఎదుర్కొంటున్నారని సంఘ నాయకులు బుధవారం ఫిర్యాదు చేశారు. కాంట్రాక్టర్ గుర్తింపు కార్డులు ఇవ్వడం లేదని, కనీస వేతనాలు అమలు చేయడం లేదని, రెండు నెలల వేతనాలు వెంటనే చెల్లించాలని, గడువులోగా నెలవారీ చెల్లింపు, గుర్తింపు కార్డులు, కనీస వేతనాలు కల్పించాలని డిమాండ్ చేశారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-051.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Sanitation work. Representative photo.",
+     "te": "పారిశుద్ధ్య పని. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "MaplesyrupSushi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-052",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "pregnant women",
+    "nutrition kits",
+    "rajamahendravaram"
+   ],
+   "headline": {
+    "en": "Nutrition kits for pregnant women; prevent maternal and infant deaths, officials told",
+    "te": "గర్భిణులకు పోషకాహార కిట్లు; తల్లి, శిశు మరణాలు నివారించాలని అధికారులకు సూచన"
+   },
+   "body": {
+    "en": "Nutrition kits were distributed to pregnant women in Rajamahendravaram on Tuesday, and officials were told to be alert to prevent maternal and infant deaths, ensure pregnant women get nutritious food and regular checkups, and see that deliveries happen in hospitals. The government is providing nutrition kits, the committee chairperson said.",
+    "te": "రాజమహేంద్రవరంలో మంగళవారం గర్భిణులకు పోషకాహార కిట్లు పంపిణీ చేశారు; తల్లి, శిశు మరణాలు నివారించడానికి అధికారులు అప్రమత్తంగా ఉండాలని, గర్భిణులకు పోషకాహారం, క్రమం తప్పని పరీక్షలు అందేలా చూడాలని, ప్రసవాలు ఆసుపత్రుల్లోనే జరిగేలా చూడాలని చెప్పారు. ప్రభుత్వం పోషకాహార కిట్లు అందిస్తుందని కమిటీ చైర్‌పర్సన్ తెలిపారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-052.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Health care for women. Representative photo.",
+     "te": "మహిళలకు ఆరోగ్య సంరక్షణ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Oleg Yunakov, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-053",
+   "category": "safety",
+   "section": "state",
+   "tags": [
+    "road-safety",
+    "accidents"
+   ],
+   "headline": {
+    "en": "Mission to bring road-accident deaths below 5,000 in 2027",
+    "te": "2027లో రోడ్డు ప్రమాద మరణాలు 5,000 లోపుకు తగ్గించే లక్ష్యం"
+   },
+   "body": {
+    "en": "Andhra Pradesh has set a target of bringing road-accident deaths below 5,000 in 2027, after 7,119 people died in 14,931 accidents up to December 12 this year — about 21 deaths a day. Police, transport, roads, health, municipal and panchayat departments will work to one action plan, focusing on highways, helmet and seat-belt enforcement, accident-prone spots and faster emergency care. District-wise targets will be fixed from January 1.",
+    "te": "ఈ ఏడాది డిసెంబరు 12 వరకు 14,931 రోడ్డు ప్రమాదాల్లో 7,119 మంది మరణించగా — రోజుకు సుమారు 21 మరణాలు — 2027లో రోడ్డు ప్రమాద మరణాలను 5,000 లోపుకు తగ్గించాలని ఆంధ్రప్రదేశ్ లక్ష్యం పెట్టుకుంది. పోలీసు, రవాణా, రహదారులు, ఆరోగ్య, పురపాలక, పంచాయతీ శాఖలు ఒకే కార్యాచరణ ప్రణాళికతో, జాతీయ రహదారులు, హెల్మెట్, సీటు బెల్టు అమలు, ప్రమాద ప్రాంతాలు, వేగవంతమైన అత్యవసర చికిత్సపై దృష్టి పెట్టి పనిచేస్తాయి. జనవరి 1 నుంచి జిల్లాల వారీగా లక్ష్యాలు నిర్ణయిస్తారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-053.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Helmet use on roads. Representative photo.",
+     "te": "రోడ్లపై హెల్మెట్ వినియోగం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Wasiul Bahar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-054",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "ration",
+    "palm-oil",
+    "steamed-rice"
+   ],
+   "headline": {
+    "en": "Palm oil at Rs 110 and steamed-rice pilot join ration shops",
+    "te": "రేషన్ దుకాణాల్లో రూ.110కి పామాయిల్, ఆవిరి బియ్యం ప్రయోగాత్మకంగా"
+   },
+   "body": {
+    "en": "After toor dal at Rs 100 a kilo began through 29,800 ration shops for 1.48 crore card-holding families, palm oil will also be supplied at Rs 110 a litre for Sankranti. Steamed rice will be introduced in the public distribution system from January 2 on a pilot basis in select areas before a wider rollout. About 10,000 tonnes of toor dal have reached shops, and complaints can be made by scanning the QR code on packets.",
+    "te": "29,800 రేషన్ దుకాణాల ద్వారా 1.48 కోట్ల కార్డు కుటుంబాలకు కిలో రూ.100కి కందిపప్పు ప్రారంభమైన తర్వాత, సంక్రాంతికి లీటరు రూ.110కి పామాయిల్ కూడా ఇస్తారు. జనవరి 2 నుంచి ఎంపిక చేసిన ప్రాంతాల్లో ప్రయోగాత్మకంగా ప్రజా పంపిణీ వ్యవస్థలో ఆవిరి బియ్యం ప్రవేశపెట్టి, తర్వాత విస్తరిస్తారు. సుమారు 10,000 టన్నుల కందిపప్పు దుకాణాలకు చేరింది; ప్యాకెట్లపై ఉన్న క్యూఆర్ కోడ్ స్కాన్ చేసి ఫిర్యాదు చేయవచ్చు."
+   },
+   "image": {
+    "file": "images/2026-12-31-054.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A ration shop. Representative photo.",
+     "te": "రేషన్ దుకాణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Rajasekhar1961, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-055",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "tomato",
+    "onion",
+    "farmers",
+    "prices"
+   ],
+   "headline": {
+    "en": "Government to buy tomato and onion directly as prices crash",
+    "te": "ధరలు పడిపోవడంతో టమాటా, ఉల్లిని నేరుగా కొనేందుకు ప్రభుత్వం ముందుకు"
+   },
+   "body": {
+    "en": "The state government will buy tomato and onion directly from farmers through market intervention where prices have fallen below remunerative levels, and sell the produce through Rythu Bazaars without middlemen. At Pattikonda market on December 29, tomato fetched only Rs 7 to Rs 12 a kilo, averaging Rs 9, and traders had stopped buying at some yards. Purchases are planned for three to four days with continuous market monitoring, officials said.",
+    "te": "ధరలు లాభసాటి స్థాయి కంటే తగ్గిన చోట్ల మార్కెట్ జోక్యం ద్వారా రైతుల నుంచి టమాటా, ఉల్లిని నేరుగా కొని, మధ్యవర్తులు లేకుండా రైతు బజార్ల ద్వారా అమ్ముతామని రాష్ట్ర ప్రభుత్వం చెప్పింది. డిసెంబరు 29న పత్తికొండ మార్కెట్లో టమాటా కిలో రూ.7 నుంచి రూ.12 మాత్రమే పలికి, సగటు రూ.9గా ఉంది; కొన్ని యార్డుల్లో వ్యాపారులు కొనుగోలు ఆపేశారు. మూడు నాలుగు రోజులు కొనుగోళ్లు, నిరంతర మార్కెట్ పర్యవేక్షణ ఉంటుందని అధికారులు చెప్పారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-055.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Vegetables at a market. Representative photo.",
+     "te": "మార్కెట్లో కూరగాయలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Compassfoodie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-056",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "amaravati",
+    "loan-waiver",
+    "farmers"
+   ],
+   "headline": {
+    "en": "Loan waiver up to Rs 1.5 lakh for Amaravati land-pooling farmers; apply from January 1",
+    "te": "అమరావతి భూ సమీకరణ రైతులకు రూ.1.5 లక్షల వరకు రుణమాఫీ; జనవరి 1 నుంచి దరఖాస్తులు"
+   },
+   "body": {
+    "en": "Farm families who gave land under the second phase of Amaravati land pooling can apply from January 1 for waiver of agricultural loans up to Rs 1.5 lakh. Only families in the land-pooling villages who gave land are eligible, and loans of family members are covered within the limit. Applicants must submit Aadhaar, ration card or family certificate, bank loan details and the prescribed annexure forms at their local competent authority office.",
+    "te": "అమరావతి భూ సమీకరణ రెండో దశలో భూమి ఇచ్చిన రైతు కుటుంబాలు రూ.1.5 లక్షల వరకు వ్యవసాయ రుణమాఫీ కోసం జనవరి 1 నుంచి దరఖాస్తు చేయవచ్చు. భూ సమీకరణ గ్రామాల్లో భూమి ఇచ్చిన కుటుంబాలే అర్హులు; పరిమితిలో కుటుంబ సభ్యుల రుణాలు కూడా వర్తిస్తాయి. ఆధార్, రేషన్ కార్డు లేదా కుటుంబ ధ్రువపత్రం, బ్యాంకు రుణ వివరాలు, నిర్దేశించిన అనుబంధ ఫారాలను స్థానిక సమర్థ అధికారి కార్యాలయంలో సమర్పించాలి."
+   },
+   "image": {
+    "file": "images/2026-12-31-056.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Farmers in a field. Representative photo.",
+     "te": "పొలంలో రైతులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-057",
+   "category": "water",
+   "section": "state",
+   "tags": [
+    "somasila",
+    "irrigation",
+    "high-court"
+   ],
+   "headline": {
+    "en": "What use is water after crops dry up, High Court asks on Somasila release",
+    "te": "పంటలు ఎండిన తర్వాత నీరు ఎందుకు, సోమశిల విడుదలపై హైకోర్టు ప్రశ్న"
+   },
+   "body": {
+    "en": "The High Court questioned the state government for not releasing Somasila reservoir water for the 2026-27 kharif season, asking what use water would be after crops dry up. Farmers sowed about 85,000 acres in the first phase and prepared another 40,000 acres expecting irrigation for 1.75 lakh acres in the Penna delta. The court sought full details from the government and posted the matter for further hearing.",
+    "te": "2026-27 ఖరీఫ్‌కు సోమశిల జలాశయం నీరు విడుదల చేయకపోవడంపై, పంటలు ఎండిపోయిన తర్వాత నీరు ఎందుకని హైకోర్టు రాష్ట్ర ప్రభుత్వాన్ని ప్రశ్నించింది. పెన్నా డెల్టాలో 1.75 లక్షల ఎకరాలకు సాగునీరు అందుతుందని ఆశించి రైతులు మొదటి దశలో సుమారు 85,000 ఎకరాల్లో విత్తి, మరో 40,000 ఎకరాలు సిద్ధం చేశారు. పూర్తి వివరాలు సమర్పించాలని కోర్టు ఆదేశించి, తదుపరి విచారణకు వాయిదా వేసింది."
+   },
+   "image": {
+    "file": "images/2026-12-31-057.jpg",
+    "kind": "illustration",
+    "caption": {
+     "en": "Illustration — not a photograph.",
+     "te": "చిత్రీకరణ — ఫోటో కాదు."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2026-12-31-058",
+   "category": "safety",
+   "section": "state",
+   "tags": [
+    "liquor",
+    "new-year",
+    "excise"
+   ],
+   "headline": {
+    "en": "Liquor shops open till midnight tonight and tomorrow; bars till 1 a.m.",
+    "te": "ఈరోజు, రేపు మద్యం దుకాణాలు అర్ధరాత్రి వరకు; బార్లు రాత్రి 1 గంట వరకు"
+   },
+   "body": {
+    "en": "For New Year, liquor retail shops may sell till midnight on December 31 and January 1, while bars and permitted event premises may serve till 1 a.m., the excise department ordered. Officials were directed to act strictly against non-duty-paid and spurious liquor. Women's groups objected to the extended hours and demanded earlier closing, citing road accidents and harm to families.",
+    "te": "కొత్త సంవత్సరం సందర్భంగా డిసెంబరు 31, జనవరి 1 తేదీల్లో మద్యం చిల్లర దుకాణాలు అర్ధరాత్రి వరకు, బార్లు, అనుమతి ఉన్న కార్యక్రమ ప్రాంగణాలు రాత్రి 1 గంట వరకు అమ్మవచ్చని ఎక్సైజ్ శాఖ ఆదేశించింది. సుంకం చెల్లించని, కల్తీ మద్యంపై కఠిన చర్యలు తీసుకోవాలని అధికారులకు సూచించారు. రోడ్డు ప్రమాదాలు, కుటుంబాలకు హాని చూపుతూ మహిళా సంఘాలు ఈ పొడిగింపును వ్యతిరేకించి ముందే మూసేయాలని కోరాయి."
+   }
+  },
+  {
+   "id": "2026-12-31-059",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "dsc",
+    "teachers",
+    "recruitment",
+    "high-court"
+   ],
+   "headline": {
+    "en": "High Court issues notices on DSC-2026 teacher recruitment rules",
+    "te": "డీఎస్సీ-2026 ఉపాధ్యాయ నియామక నిబంధనలపై హైకోర్టు నోటీసులు"
+   },
+   "body": {
+    "en": "The High Court issued notices to the Centre and state education officials on a petition challenging the DSC-2026 teacher recruitment rules. The petitioner argues that conditions on non-local and non-language-medium candidates, English-medium requirements for principal posts, and testing English proficiency without subject knowledge disadvantage many eligible candidates, including Telugu-medium aspirants. The hearing was adjourned for counter-affidavits.",
+    "te": "డీఎస్సీ-2026 ఉపాధ్యాయ నియామక నిబంధనలను సవాలు చేసే పిటిషన్‌పై కేంద్ర, రాష్ట్ర విద్యా అధికారులకు హైకోర్టు నోటీసులు జారీ చేసింది. స్థానికేతరులు, భాషా మాధ్యమం కాని అభ్యర్థులపై షరతులు, ప్రిన్సిపాల్ పోస్టులకు ఇంగ్లీషు మాధ్యమం అవసరం, సబ్జెక్టు పరిజ్ఞానం లేకుండా ఇంగ్లీషు ప్రావీణ్యం మాత్రమే పరీక్షించడం వల్ల తెలుగు మాధ్యమ అభ్యర్థులతో సహా చాలా మంది అర్హులు నష్టపోతారని పిటిషనర్ వాదించారు. కౌంటర్ దాఖలు కోసం విచారణ వాయిదా పడింది."
+   },
+   "image": {
+    "file": "images/2026-12-31-059.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Candidates preparing for an examination. Representative photo.",
+     "te": "పరీక్షకు సిద్ధమవుతున్న అభ్యర్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Alison wood, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2026-12-31-060",
+   "category": "education",
+   "section": "state",
+   "tags": [
+    "ai",
+    "students",
+    "gpu"
+   ],
+   "headline": {
+    "en": "Advanced AI computing at Rs 100 an hour for students and start-ups",
+    "te": "విద్యార్థులు, స్టార్టప్‌లకు గంటకు రూ.100కే అధునాతన ఏఐ కంప్యూటింగ్"
+   },
+   "body": {
+    "en": "Advanced Nvidia H100 GPU services will be available at Rs 100 an hour through the state's AI living-labs platform, far below market rates, so students, start-ups and researchers can build AI models, including in Telugu. Free AI training will run from Class 6 to college level, including data analysis in ITIs and polytechnics, with a goal of one AI-skilled person in every household.",
+    "te": "విద్యార్థులు, స్టార్టప్‌లు, పరిశోధకులు తెలుగులో సహా ఏఐ నమూనాలు తయారు చేయడానికి, రాష్ట్ర ఏఐ లివింగ్ ల్యాబ్స్ వేదిక ద్వారా అధునాతన ఎన్విడియా హెచ్100 జీపీయూ సేవలు మార్కెట్ ధరల కంటే చాలా తక్కువగా గంటకు రూ.100కే అందుతాయి. 6వ తరగతి నుంచి కళాశాల స్థాయి వరకు, ఐటీఐలు, పాలిటెక్నిక్‌ల్లో డేటా విశ్లేషణతో సహా ఉచిత ఏఐ శిక్షణ ఉంటుంది; ప్రతి ఇంట్లో ఒక ఏఐ నైపుణ్యం ఉన్న వ్యక్తి లక్ష్యంగా పెట్టుకున్నారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-060.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students learning to code at a school. Representative photo.",
+     "te": "పాఠశాలలో కోడింగ్ నేర్చుకుంటున్న విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Nayakyashraj, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-061",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "cybercrime",
+    "banks"
+   ],
+   "headline": {
+    "en": "Two more banks hit: Rs 3.63 crore from Jio Payments Bank, Rs 5.22 crore from Bank of India accounts",
+    "te": "మరో రెండు బ్యాంకులపై దాడి: జియో పేమెంట్స్ బ్యాంకు నుంచి రూ.3.63 కోట్లు, బ్యాంక్ ఆఫ్ ఇండియా ఖాతాల నుంచి రూ.5.22 కోట్లు"
+   },
+   "body": {
+    "en": "Cyber criminals looted Rs 3.63 crore from Jio Payments Bank through a third-party vendor system breach, and Rs 5.22 crore was taken from 67 Bank of India customer accounts in 175 successful unauthorised transactions. Police froze part of the Jio Payments Bank money and identified mule accounts in several states, while Maharashtra cyber police registered a case on the Bank of India complaint. Customers should report unauthorised debits immediately to their bank and on the 1930 helpline.",
+    "te": "మూడో పక్ష విక్రేత వ్యవస్థలోకి చొరబడి సైబర్ నేరగాళ్లు జియో పేమెంట్స్ బ్యాంకు నుంచి రూ.3.63 కోట్లు దోచుకున్నారు; 175 అనధికార లావాదేవీల్లో 67 బ్యాంక్ ఆఫ్ ఇండియా వినియోగదారుల ఖాతాల నుంచి రూ.5.22 కోట్లు తీసుకున్నారు. జియో పేమెంట్స్ బ్యాంకు సొమ్ములో కొంత భాగాన్ని పోలీసులు స్తంభింపజేసి, పలు రాష్ట్రాల్లో మ్యూల్ ఖాతాలను గుర్తించారు; బ్యాంక్ ఆఫ్ ఇండియా ఫిర్యాదుపై మహారాష్ట్ర సైబర్ పోలీసులు కేసు నమోదు చేశారు. అనధికార డెబిట్లు కనిపిస్తే వెంటనే బ్యాంకుకు, 1930 హెల్ప్‌లైన్‌కు తెలపాలి."
+   },
+   "image": {
+    "file": "images/2026-12-31-061.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A smartphone warning about online fraud. Representative photo.",
+     "te": "ఆన్‌లైన్ మోసంపై హెచ్చరికతో స్మార్ట్‌ఫోన్. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Dennis Cortés, CC0"
+   }
+  },
+  {
+   "id": "2026-12-31-062",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "digital-fraud",
+    "banks"
+   ],
+   "headline": {
+    "en": "Fraud-risk system blocks over Rs 7,500 crore in suspicious transactions",
+    "te": "రూ.7,500 కోట్లకు పైగా అనుమానాస్పద లావాదేవీలను అడ్డుకున్న మోసం-ప్రమాద వ్యవస్థ"
+   },
+   "body": {
+    "en": "Transactions worth over Rs 7,500 crore in fraudulent accounts have been blocked or frozen through the Financial Fraud Risk Indicator and the citizen financial cyber-fraud reporting system, the Centre told Parliament. The indicator is shared with banks, financial institutions and payment providers so they can verify customers, send alerts and delay suspicious transfers. Lakhs of mobile numbers linked to cyber fraud have also been blocked or disconnected.",
+    "te": "ఆర్థిక మోసం ప్రమాద సూచిక, పౌర ఆర్థిక సైబర్ మోసం నివేదిక వ్యవస్థ ద్వారా మోసపూరిత ఖాతాల్లో రూ.7,500 కోట్లకు పైగా లావాదేవీలు అడ్డుకున్నామని లేదా స్తంభింపజేశామని కేంద్రం పార్లమెంటుకు తెలిపింది. వినియోగదారులను ధ్రువీకరించడానికి, హెచ్చరికలు పంపడానికి, అనుమానాస్పద బదిలీలను ఆలస్యం చేయడానికి ఈ సూచికను బ్యాంకులు, ఆర్థిక సంస్థలు, చెల్లింపు సేవలకు అందిస్తారు. సైబర్ మోసంతో ముడిపడిన లక్షలాది మొబైల్ నంబర్లు కూడా అడ్డుకున్నారు లేదా నిలిపివేశారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-062.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Indian rupee banknotes held in a hand. Representative photo.",
+     "te": "చేతిలో ఉన్న రూపాయి నోట్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sourabh Jatav, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2026-12-31-063",
+   "category": "weather",
+   "section": "national",
+   "tags": [
+    "snow",
+    "weather",
+    "trains"
+   ],
+   "headline": {
+    "en": "Snow deaths in the north rise to 28; special trains carry 11,000 stranded passengers",
+    "te": "ఉత్తరాదిలో మంచు మరణాలు 28కి; ప్రత్యేక రైళ్లలో 11,000 మంది చిక్కుకున్న ప్రయాణికులు"
+   },
+   "body": {
+    "en": "Heavy snow and fog across Jammu and Kashmir, Ladakh and Himachal Pradesh have raised deaths to 28, with about 1,000 tourists shifted from Sonamarg and hundreds of roads, including two national highways in Himachal Pradesh, closed. With Srinagar airport shut by weather, special Vande Bharat trains helped about 11,000 stranded passengers reach their destinations. Travellers to the hills should check road and flight status before starting.",
+    "te": "జమ్మూ కశ్మీర్, లడఖ్, హిమాచల్ ప్రదేశ్‌లలో భారీ మంచు, పొగమంచుతో మరణాలు 28కి చేరాయి; సోనమార్గ్ నుంచి సుమారు 1,000 మంది పర్యాటకులను తరలించారు, హిమాచల్ ప్రదేశ్‌లో రెండు జాతీయ రహదారులతో సహా వందలాది రోడ్లు మూతపడ్డాయి. వాతావరణం వల్ల శ్రీనగర్ విమానాశ్రయం మూతపడటంతో, ప్రత్యేక వందే భారత్ రైళ్లు సుమారు 11,000 మంది చిక్కుకున్న ప్రయాణికులు గమ్యస్థానాలకు చేరడానికి సాయపడ్డాయి. కొండ ప్రాంతాలకు వెళ్లేవారు బయలుదేరే ముందు రోడ్డు, విమాన స్థితి చూసుకోవాలి."
+   }
+  },
+  {
+   "id": "2026-12-31-064",
+   "category": "civic-works",
+   "section": "national",
+   "tags": [
+    "rera",
+    "homebuyers",
+    "housing"
+   ],
+   "headline": {
+    "en": "Supreme Court amicus seeks RERA revamp to protect homebuyers",
+    "te": "గృహ కొనుగోలుదారుల రక్షణకు రెరా సంస్కరణ కోరిన సుప్రీంకోర్టు అమికస్"
+   },
+   "body": {
+    "en": "A Supreme Court-appointed amicus has recommended a comprehensive revamp of the real-estate regulation law, flagging widespread non-compliance and loopholes that leave thousands of homebuyers paying EMIs without getting their homes. The report urges the Centre to monitor collections from buyers, regulate how developers disburse funds, and recover money diverted from projects. The law, in force since 2017, registers real-estate projects and provides state-level regulators.",
+    "te": "వేలాది గృహ కొనుగోలుదారులు ఇళ్లు అందకుండానే ఈఎంఐలు చెల్లించేలా చేసే విస్తృత ఉల్లంఘనలు, లోపాలను చూపుతూ, రియల్ ఎస్టేట్ నియంత్రణ చట్టాన్ని సమగ్రంగా సంస్కరించాలని సుప్రీంకోర్టు నియమించిన అమికస్ సిఫార్సు చేశారు. కొనుగోలుదారుల నుంచి వసూళ్లను పర్యవేక్షించాలని, డెవలపర్లు నిధులు ఖర్చు చేసే విధానాన్ని నియంత్రించాలని, ప్రాజెక్టుల నుంచి మళ్లించిన సొమ్మును వసూలు చేయాలని నివేదిక కేంద్రాన్ని కోరింది. 2017 నుంచి అమల్లో ఉన్న ఈ చట్టం రియల్ ఎస్టేట్ ప్రాజెక్టులను నమోదు చేసి, రాష్ట్ర స్థాయి నియంత్రణ సంస్థలను ఏర్పాటు చేస్తుంది."
+   },
+   "image": {
+    "file": "images/2026-12-31-064.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Housing blocks under construction. Representative photo.",
+     "te": "నిర్మాణంలో ఉన్న గృహ సముదాయాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "IM3847, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-065",
+   "category": "education",
+   "section": "national",
+   "tags": [
+    "ncert",
+    "textbooks",
+    "class-10"
+   ],
+   "headline": {
+    "en": "Class 10 social science syllabus revised; new chapters added",
+    "te": "10వ తరగతి సాంఘిక శాస్త్ర పాఠ్యాంశాలు మార్పు; కొత్త అధ్యాయాలు చేర్చారు"
+   },
+   "body": {
+    "en": "The national textbook council has revised the Class 10 social science syllabus, removing five chapters of the democratic politics textbook, including power sharing, federal system and political parties. New lessons cover topics such as dharma, Operation Sindoor and the fight against Naxalism, along with border security, cyber attacks, fake news, constitutional values and citizens' duties in national security.",
+    "te": "జాతీయ పాఠ్యపుస్తక మండలి 10వ తరగతి సాంఘిక శాస్త్ర పాఠ్యాంశాలను మార్చి, అధికార పంపిణీ, సమాఖ్య వ్యవస్థ, రాజకీయ పార్టీలతో సహా ప్రజాస్వామ్య రాజకీయాల పుస్తకంలోని ఐదు అధ్యాయాలను తొలగించింది. ధర్మం, ఆపరేషన్ సిందూర్, నక్సలిజంపై పోరాటం వంటి అంశాలతో పాటు సరిహద్దు భద్రత, సైబర్ దాడులు, నకిలీ సమాచారం, రాజ్యాంగ విలువలు, జాతీయ భద్రతలో పౌరుల విధులపై కొత్త పాఠాలు చేర్చారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-065.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A stack of school books on a table. Representative photo.",
+     "te": "బల్లపై పాఠశాల పుస్తకాల కుప్ప. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "mycurrency.com, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-066",
+   "category": "welfare",
+   "section": "national",
+   "tags": [
+    "crop-loans",
+    "farmers",
+    "disaster"
+   ],
+   "headline": {
+    "en": "Disaster-hit farmers' crop loans to be rescheduled within 45 days",
+    "te": "విపత్తు బాధిత రైతుల పంట రుణాలు 45 రోజుల్లో పునర్వ్యవస్థీకరణ"
+   },
+   "body": {
+    "en": "New central bank guidelines require banks to start rescheduling loans of farmers hit by cyclones, floods or drought within 45 days of a disaster declaration and complete the process within 135 days, with a possible 30-day extension. Crop loss of 33 to 50 percent allows rescheduling, and loss above 50 percent allows longer-term conversion. Accounts following the plan will not be stamped as non-performing, and banks may give up to Rs 10,000 without collateral for family expenses.",
+    "te": "తుఫాన్లు, వరదలు లేదా కరవుతో నష్టపోయిన రైతుల రుణాల పునర్వ్యవస్థీకరణను విపత్తు ప్రకటన నుంచి 45 రోజుల్లో ప్రారంభించి, 30 రోజుల పొడిగింపు అవకాశంతో 135 రోజుల్లో పూర్తి చేయాలని కేంద్ర బ్యాంకు కొత్త మార్గదర్శకాలు చెబుతున్నాయి. 33 నుంచి 50 శాతం పంట నష్టానికి పునర్వ్యవస్థీకరణ, 50 శాతానికి పైగా నష్టానికి దీర్ఘకాలిక మార్పు అనుమతిస్తారు. ప్రణాళికను పాటించే ఖాతాలను నిరర్థక ఆస్తులుగా ముద్ర వేయరు; కుటుంబ ఖర్చుల కోసం హామీ లేకుండా రూ.10,000 వరకు బ్యాంకులు ఇవ్వవచ్చు."
+   },
+   "image": {
+    "file": "images/2026-12-31-066.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A farmer in a field. Representative photo.",
+     "te": "పొలంలో రైతు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2026-12-31-067",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "consumers",
+    "online",
+    "dark-patterns"
+   ],
+   "headline": {
+    "en": "Misleading 'free' offers online face action; public comments sought by January 31",
+    "te": "ఆన్‌లైన్‌లో తప్పుదారి పట్టించే 'ఉచిత' ఆఫర్లపై చర్యలు; జనవరి 31 లోపు ప్రజాభిప్రాయం"
+   },
+   "body": {
+    "en": "A draft online safety consultation paper, open for public opinion till January 31, would make platforms liable for dark patterns, fake engagement and misleading free offers, and require e-commerce sellers to verify their identity before listing. Separately, the consumer affairs authority fined nine companies, including food-delivery and ride-hailing apps, a total of Rs 41 lakh for deceptive design practices that mislead consumers.",
+    "te": "జనవరి 31 వరకు ప్రజాభిప్రాయానికి తెరిచి ఉన్న ఆన్‌లైన్ భద్రత ముసాయిదా సంప్రదింపు పత్రం ప్రకారం, తప్పుదారి పట్టించే రూపకల్పనలు, నకిలీ ప్రచారం, తప్పుదారి పట్టించే ఉచిత ఆఫర్లకు వేదికలే బాధ్యత వహించాలి; ఈ-కామర్స్ విక్రేతలు జాబితా చేసే ముందు గుర్తింపు ధ్రువీకరించుకోవాలి. మరోవైపు, వినియోగదారులను తప్పుదారి పట్టించే రూపకల్పనలకు ఆహార పంపిణీ, రైడ్ యాప్‌లతో సహా తొమ్మిది సంస్థలకు వినియోగదారుల వ్యవహారాల సంస్థ మొత్తం రూ.41 లక్షల జరిమానా విధించింది."
+   },
+   "image": {
+    "file": "images/2026-12-31-067.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Online fraud warning on a phone. Representative photo.",
+     "te": "ఫోన్‌లో ఆన్‌లైన్ మోసం హెచ్చరిక. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "HLundgaard, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2026-12-31-068",
+   "category": "education",
+   "section": "national",
+   "tags": [
+    "scholarships",
+    "students"
+   ],
+   "headline": {
+    "en": "Pre-matric scholarship beneficiaries fall by about 39 lakh in four years",
+    "te": "నాలుగు ఏళ్లలో ప్రీ-మెట్రిక్ ఉపకారవేతన లబ్ధిదారులు సుమారు 39 లక్షలు తగ్గుదల"
+   },
+   "body": {
+    "en": "Beneficiaries of pre-matric scholarships for Scheduled Caste, Scheduled Tribe, Other Backward Class and other backward-category students fell from 1.05 crore in 2021-22 to 66 lakh in 2025-26, a drop of about 39 lakh, figures cited in Parliament show. Other Backward Class beneficiaries fell from 58.62 lakh to 29.81 lakh and Scheduled Tribe beneficiaries from 13.78 lakh to 9.34 lakh. Scholarships for all eligible students were demanded.",
+    "te": "షెడ్యూల్డ్ కులాలు, షెడ్యూల్డ్ తెగలు, ఇతర వెనుకబడిన తరగతులు, ఇతర వెనుకబడిన వర్గాల విద్యార్థుల ప్రీ-మెట్రిక్ ఉపకారవేతన లబ్ధిదారులు 2021-22లో 1.05 కోట్ల నుంచి 2025-26లో 66 లక్షలకు, సుమారు 39 లక్షలు తగ్గారని పార్లమెంటులో చూపిన గణాంకాలు చెబుతున్నాయి. ఇతర వెనుకబడిన తరగతుల లబ్ధిదారులు 58.62 లక్షల నుంచి 29.81 లక్షలకు, షెడ్యూల్డ్ తెగల లబ్ధిదారులు 13.78 లక్షల నుంచి 9.34 లక్షలకు తగ్గారు. అర్హులైన విద్యార్థులందరికీ ఉపకారవేతనాలు ఇవ్వాలని కోరారు."
+   },
+   "image": {
+    "file": "images/2026-12-31-068.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students at a school. Representative photo.",
+     "te": "పాఠశాలలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  }
+ ]
+}
