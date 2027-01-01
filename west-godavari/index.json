@@ -31,6 +31,12 @@
    "path": "west-godavari/2026/2026-12/2026-12-31.json",
    "brief_count": 79,
    "corrected": false
+  },
+  {
+   "date": "2027-01-01",
+   "path": "west-godavari/2027/2027-01/2027-01-01.json",
+   "brief_count": 87,
+   "corrected": false
   }
  ],
  "held_dates": []

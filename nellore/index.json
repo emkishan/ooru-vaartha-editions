@@ -31,6 +31,12 @@
    "path": "nellore/2026/2026-12/2026-12-31.json",
    "brief_count": 59,
    "corrected": false
+  },
+  {
+   "date": "2027-01-01",
+   "path": "nellore/2027/2027-01/2027-01-01.json",
+   "brief_count": 65,
+   "corrected": false
   }
  ],
  "held_dates": []

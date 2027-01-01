@@ -43,6 +43,12 @@
    "path": "visakhapatnam/2026/2026-12/2026-12-31.json",
    "brief_count": 98,
    "corrected": false
+  },
+  {
+   "date": "2027-01-01",
+   "path": "visakhapatnam/2027/2027-01/2027-01-01.json",
+   "brief_count": 96,
+   "corrected": false
   }
  ],
  "held_dates": []

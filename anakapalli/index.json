@@ -31,6 +31,12 @@
    "path": "anakapalli/2026/2026-12/2026-12-31.json",
    "brief_count": 70,
    "corrected": false
+  },
+  {
+   "date": "2027-01-01",
+   "path": "anakapalli/2027/2027-01/2027-01-01.json",
+   "brief_count": 89,
+   "corrected": false
   }
  ],
  "held_dates": []
