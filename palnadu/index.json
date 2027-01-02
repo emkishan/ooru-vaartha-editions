@@ -37,6 +37,12 @@
    "path": "palnadu/2027/2027-01/2027-01-01.json",
    "brief_count": 47,
    "corrected": false
+  },
+  {
+   "date": "2027-01-02",
+   "path": "palnadu/2027/2027-01/2027-01-02.json",
+   "brief_count": 52,
+   "corrected": false
   }
  ],
  "held_dates": []

@@ -1,0 +1,2489 @@
+{
+ "schema_version": 1,
+ "locality": "vizianagaram",
+ "edition_date": "2027-01-02",
+ "published_at": "2027-01-02T06:00:00+05:30",
+ "briefs": [
+  {
+   "id": "2027-01-02-001",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation"
+   ],
+   "headline": {
+    "te": "స్వచ్ఛ సర్వేక్షణ్‌లో రాష్ట్రంలో ప్రథమం, దేశంలో 53వ స్థానం",
+    "en": "Vizianagaram first in state, 53rd nationally in Swachh Survekshan with 90 percent marks"
+   },
+   "body": {
+    "te": "కేంద్ర స్వచ్ఛ సర్వేక్షణ్ 2025-26లో విజయనగరం నగరపాలక సంస్థ 50 వేల నుంచి 3 లక్షల జనాభా విభాగంలో రాష్ట్రంలో ప్రథమ స్థానం, దేశంలో 53వ స్థానం సాధించింది. 10,500 మార్కులకు 9,451.9 మార్కులు (90 శాతం) వచ్చాయి; గత ఏడాది 58 శాతం మార్కులతో 401వ స్థానంలో ఉంది. ఇంటింటి చెత్త సేకరణలో పూర్తి మార్కులు వచ్చాయని, రోజూ సుమారు 120 మెట్రిక్ టన్నుల చెత్తను విశాఖ వ్యర్థాల నుంచి విద్యుత్ ప్లాంటుకు పంపుతున్నామని అధికారులు తెలిపారు.",
+    "en": "Vizianagaram municipal corporation stood first in the state and 53rd nationally in its population category in Swachh Survekshan 2025-26, scoring 9,451.9 of 10,500 marks (90 percent), up from 58 percent and rank 401 last year. Officials said door-to-door waste collection scored full marks and about 120 metric tonnes of waste collected daily is sent to the Visakhapatnam waste-to-energy plant."
+   },
+   "image": {
+    "file": "images/2027-01-02-001.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Cleanliness and waste management. Representative photo.",
+     "te": "పారిశుధ్యం, వ్యర్థాల నిర్వహణ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "MaplesyrupSushi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-002",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "3 లక్షల టన్నుల ధాన్యం కొనుగోలుకు అనుమతి; ట్రక్ షీట్లు రాక రైతుల ఇబ్బంది",
+    "en": "Paddy procurement permitted up to 3 lakh tonnes; farmers still wait for truck sheets"
+   },
+   "body": {
+    "te": "జిల్లాలో ఈ ఏడాది 3 లక్షల మెట్రిక్ టన్నుల ధాన్యం కొనుగోలుకు ప్రభుత్వం అనుమతి ఇచ్చింది; ఇప్పటివరకు 1.53 లక్షల టన్నులు కొనుగోలు చేశారు, 284 కొనుగోలు కేంద్రాల్లో 282 పనిచేస్తున్నాయని అధికారులు తెలిపారు. అయితే మిల్లులకు బ్యాంకు గ్యారంటీ లేక, కోటా నిండిపోవడంతో ట్రక్ షీట్లు రాక ధాన్యం అమ్ముకోలేక రైతులు పొలాల్లోనే కాపలా కాస్తున్నారని నివేదికలు చెబుతున్నాయి.",
+    "en": "The government has permitted paddy procurement of up to 3 lakh metric tonnes in the district this year, with 1.53 lakh tonnes procured so far and 282 of 284 purchase centres functioning, officials said. Yet some farmers say truck sheets are not being generated because nearby mills lack bank guarantee or their quota is full, forcing them to guard paddy in fields."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-002.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jahnvi Verma, Pexels"
+   }
+  },
+  {
+   "id": "2027-01-02-003",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "ఉపాధి హామీ పనులు నత్తనడక; మూడు నెలల్లో నిధులు ల్యాప్స్ అయ్యే ప్రమాదం",
+    "en": "Employment-guarantee works lag; funds may lapse in three months"
+   },
+   "body": {
+    "te": "జిల్లాలో ఉపాధి హామీ పథకం కింద సుమారు రూ.300 కోట్ల పనులు తీవ్రంగా ఆలస్యమవుతున్నాయి; ఆర్థిక సంవత్సరం ముగియడానికి మూడు నెలలే ఉండగా పనులు పూర్తి కాకపోతే నిధులు ల్యాప్స్ అవుతాయని నివేదిక చెబుతోంది. మెటీరియల్ కాంపోనెంట్ కింద మంజూరైన రోడ్డు పనులు, పశువుల షెడ్లలో చాలా వరకు బిల్లులు అప్‌లోడ్ కాలేదని, పురోగతి లేకపోవడంపై కలెక్టర్ అధికారులపై ఆగ్రహం వ్యక్తం చేశారని తెలుస్తోంది.",
+    "en": "Employment-guarantee works worth about Rs 300 crore in the district are badly delayed, and with only three months left in the financial year the funds may lapse if works are not completed, a report says. Many sanctioned road works and cattle sheds under the material component have not had bills uploaded, and the Collector has pulled up officials over the lack of progress."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-003.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-004",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "పీజీఆర్ఎస్ అర్జీల్లో రెవెన్యూ, సర్వే విభాగాలదే ఎక్కువ పెండింగ్",
+    "en": "Most pending grievance petitions are with revenue and survey departments"
+   },
+   "body": {
+    "te": "జిల్లాలో ప్రజా సమస్యల పరిష్కార వేదికకు వచ్చిన అర్జీల్లో ఎక్కువ భాగం రెవెన్యూ, సర్వే విభాగాలకు సంబంధించినవేనని, నోటీసులు ఇచ్చినా చాలా అర్జీలు పరిష్కారం కావడం లేదని నివేదిక చెబుతోంది. గత నెల 14వ తేదీ నాటికి 75,370 అర్జీలు రాగా 136 పెండింగ్‌లో ఉన్నాయని, అవినీతి ఫిర్యాదులు కూడా వందల్లో ఉన్నాయని అందులో పేర్కొన్నారు.",
+    "en": "Most petitions received through the public grievance platform in the district relate to the revenue and survey departments and many remain unresolved despite notices, a report says. Of 75,370 petitions received by the 14th of last month, 136 remained pending, and corruption complaints numbered in the hundreds."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-004.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-005",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "health"
+   ],
+   "headline": {
+    "te": "ప్రభుత్వ ఆసుపత్రిలో థైరాయిడ్ యంత్రం పనిచేయక ప్రైవేటు ల్యాబ్‌లకు రోగులు",
+    "en": "Thyroid machine down at government hospital; patients sent to private labs"
+   },
+   "body": {
+    "te": "విజయనగరం ప్రభుత్వ ఆసుపత్రిలో థైరాయిడ్ నిర్ధారణ యంత్రం సుమారు నెల రోజులుగా పనిచేయకపోవడంతో రోగులను ప్రైవేటు ల్యాబ్‌లకు పంపుతున్నారు; అక్కడ పరీక్షకు రూ.400 నుంచి రూ.1,000 వరకు ఖర్చవుతోంది. మరమ్మతుకు పంపిన యంత్రం రెండు మూడు రోజుల్లో వస్తుందని అధికారులు చెప్పారు.",
+    "en": "Thyroid patients at the Vizianagaram government hospital are being sent to private labs because the thyroid-testing machine has not worked for about a month, with private tests costing Rs 400 to Rs 1,000. Officials said the machine sent for repair would return in two to three days."
+   },
+   "image": {
+    "file": "images/2027-01-02-005.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Healthcare services. Representative photo.",
+     "te": "వైద్య సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pippa Ranger/Department for International Development, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-006",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "సంక్రాంతికి రేషన్ కార్డుదారులకు కందిపప్పు; 282 మెట్రిక్ టన్నులు కేటాయింపు",
+    "en": "Toor dal for ration cardholders for Sankranti; 282 tonnes allotted to Manyam"
+   },
+   "body": {
+    "te": "పార్వతీపురం మన్యం జిల్లాలో సంక్రాంతికి రేషన్ కార్డుదారులకు కందిపప్పు పంపిణీ చేస్తామని జాయింట్ కలెక్టర్ ఆర్. వైశాలి తెలిపారు. జిల్లాకు 282 మెట్రిక్ టన్నులు కేటాయించగా 141 మెట్రిక్ టన్నులు మండల స్టాక్ పాయింట్లకు చేరి చౌక ధరల దుకాణాలకు సరఫరా అవుతున్నాయి; మిగిలినవి రెండు రోజుల్లో వస్తాయని, అర్హులందరికీ అందేలా చర్యలు తీసుకుంటున్నామని ఆమె చెప్పారు.",
+    "en": "Toor dal will be distributed to ration cardholders in Parvathipuram Manyam district for Sankranti, Joint Collector R. Vaishali said. Of 282 metric tonnes allotted to the district, 141 tonnes have reached mandal stock points and are being supplied to fair price shops; the rest will arrive in two days and steps are being taken so every eligible cardholder receives it."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-006.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Rajasekhar1961, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-007",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "రేషన్ దుకాణాల్లో పప్పు కొరత; అవసరం 582 టన్నులు, ఉన్నది 306 టన్నులే",
+    "en": "Ration dal shortage: 582 tonnes needed, only 306 tonnes available"
+   },
+   "body": {
+    "te": "జిల్లాలో 1,249 రేషన్ దుకాణాలు, 5,81,326 రేషన్ కార్డులు ఉండగా సుమారు 582 మెట్రిక్ టన్నుల పప్పు అవసరమైనా ఎంఎల్ఎస్ పాయింటు వద్ద 306 మెట్రిక్ టన్నులే ఉన్నాయని డీలర్లు, కార్డుదారులు చెబుతున్నారు. తమకు చేరని సరుకును పంపిణీ చేయలేమని డీలర్లు అంటుండగా, మిగిలిన నిల్వ త్వరలో వస్తుందని అధికారి ఒకరు తెలిపారు.",
+    "en": "The district has 1,249 ration shops and 5,81,326 ration cards needing about 582 metric tonnes of dal, but only 306 tonnes is available at the MLS point, dealers and cardholders say. Dealers say they cannot distribute what has not reached them, while an official said the remaining stock would arrive soon."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-007.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Compassfoodie, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-008",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "సంక్రాంతి కానుకల కోసం బలిజిపేట లబ్ధిదారుల ఎదురుచూపు",
+    "en": "Balijipeta beneficiaries wait for Sankranti ration gifts"
+   },
+   "body": {
+    "te": "బలిజిపేటలో తెల్ల రేషన్ కార్డుదారులకు సంక్రాంతికి నిత్యావసరాలు పూర్తిగా అందుతాయా లేదా అని లబ్ధిదారులు ఎదురుచూస్తున్నారు; గత మూడేళ్లుగా బియ్యం, చక్కెర మాత్రమే ఇస్తున్నారని వారు చెబుతున్నారు. కార్డుకు కిలో కందిపప్పు ఇవ్వాల్సి ఉండగా జిల్లాకు 60 శాతమే కేటాయించారని నివేదిక చెబుతోంది.",
+    "en": "Beneficiaries in Balijipeta are waiting to see whether essential commodities will reach white ration cardholders in full for Sankranti, saying only rice and sugar have been given for three years. One kilo of toor dal is due per card but only 60 percent was allotted to the district, a report says."
+   },
+   "places": [
+    {
+     "mandal_en": "Balijipeta",
+     "town_en": "Balijipeta",
+     "mandal_te": "బలిజిపేట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-008.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Raneakshay00, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-009",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "safety"
+   ],
+   "headline": {
+    "te": "24 గంటల్లో 113 డ్రంకెన్ డ్రైవ్ కేసులు",
+    "en": "113 drunk-driving cases in 24 hours in the district"
+   },
+   "body": {
+    "te": "గత 24 గంటల్లో మద్యం తాగి వాహనాలు నడిపిన వారిపై జిల్లావ్యాప్తంగా 113 కేసులు నమోదు చేశామని, 39 మంది నుంచి రూ.4 లక్షల జరిమానా వసూలు చేశామని ఎస్పీ ఏ.ఆర్. దామోదర్ తెలిపారు. మద్యం తాగి ప్రమాదాలకు గురికాకుండా రోజూ తనిఖీలు చేస్తున్నామని ఆయన చెప్పారు.",
+    "en": "Police registered 113 drunk-driving cases across the district in 24 hours and collected Rs 4 lakh in fines from 39 people, SP A.R. Damodar said. He said checks are held daily so no one meets with an accident after drinking."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-009.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Police and public safety. Representative photo.",
+     "te": "పోలీసు, ప్రజా భద్రత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Trishik Bose, Pexels"
+   }
+  },
+  {
+   "id": "2027-01-02-010",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "safety"
+   ],
+   "headline": {
+    "te": "భోగాపురంలో కోడి పందేలపై దాడి; 11 మంది అరెస్టు",
+    "en": "Cockfight raid in Bhogapuram; 11 arrested"
+   },
+   "body": {
+    "te": "భోగాపురం మండలం కవులవాడ శివారులో కోడి పందేలు నిర్వహిస్తున్న 11 మందిని పోలీసులు అరెస్టు చేసి మూడు పందెం కోళ్లు, రూ.10,090 నగదు స్వాధీనం చేసుకున్నారు. కోడి పందేలు, జూదం వంటి అక్రమాలపై కఠిన చర్యలు తీసుకుంటామని, ఎక్కడైనా జరిగితే సమాచారం ఇవ్వాలని పోలీసులు హెచ్చరించారు.",
+    "en": "Police arrested 11 people conducting cockfights on the outskirts of Kavulavada in Bhogapuram mandal, seizing three roosters and Rs 10,090 in cash. Police warned of strict action against cockfights and gambling and asked people to report such activity anywhere."
+   },
+   "places": [
+    {
+     "mandal_en": "Bhogapuram",
+     "village_en": "Kavulavada",
+     "mandal_te": "భోగాపురం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-010.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Police and public safety. Representative photo.",
+     "te": "పోలీసు, ప్రజా భద్రత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Wasiul Bahar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-011",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "safety"
+   ],
+   "headline": {
+    "te": "గరుగుబిల్లి, భామినిలో ఏనుగుల బీభత్సం; పంట నష్టపరిహారం కోరుతున్న రైతులు",
+    "en": "Elephants damage crops in Garugubilli and Bhamini; farmers seek relief"
+   },
+   "body": {
+    "te": "గరుగుబిల్లి మండలంలో ఏనుగుల గుంపు ఆయిల్ పామ్ మొక్కలను ధ్వంసం చేస్తోందని, భామిని మండలంలో రాత్రిపూట గ్రామాల్లోకి వచ్చి ధాన్యం రాసులను చెదరగొడుతున్నాయని రైతులు చెబుతున్నారు. ఎనిమిదేళ్లుగా పంట నష్టం జరుగుతున్నా శాశ్వత పరిష్కారం లేదని, నష్టపరిహారం ఇచ్చి ఏనుగులను నివాసాల వైపు రాకుండా నియంత్రించాలని వారు కోరుతున్నారు.",
+    "en": "Elephant herds are destroying oil palm saplings in Garugubilli mandal and scattering paddy heaps at night in Bhamini mandal, farmers say. They say crop losses have continued for eight years without a permanent solution and demand compensation and measures to keep elephants away from habitations and fields."
+   },
+   "places": [
+    {
+     "mandal_en": "Garugubilli",
+     "mandal_te": "గరుగుబిల్లి"
+    },
+    {
+     "mandal_en": "Bhamini"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-011.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Police and public safety. Representative photo.",
+     "te": "పోలీసు, ప్రజా భద్రత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sourabh Jatav, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2027-01-02-012",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "safety"
+   ],
+   "headline": {
+    "te": "పార్వతీపురం గ్రామీణ మండలంలో బాలిక అదృశ్యం; సమాచారం ఇవ్వాలని పోలీసుల విజ్ఞప్తి",
+    "en": "Girl missing in Parvathipuram rural mandal; police appeal for information"
+   },
+   "body": {
+    "te": "పార్వతీపురం గ్రామీణ మండలంలో పదేళ్ల బాలిక దుకాణానికి వెళ్లి ఇంటికి తిరిగి రాలేదని తల్లి ఫిర్యాదు మేరకు పోలీసులు కేసు నమోదు చేసి ప్రత్యేక దర్యాప్తు ప్రారంభించారు. బాలిక గురించి సమాచారం ఉన్నవారు 9121109468 లేదా 9121109434 నంబర్లకు వెంటనే తెలియజేయాలని ఎస్సై రాజేష్ కోరారు.",
+    "en": "A 10-year-old girl who went to a shop in Parvathipuram rural mandal did not return home, and police have registered a case on her mother's complaint and begun a special investigation. Anyone with information should call 9121109468 or 9121109434 immediately, SI Rajesh said."
+   },
+   "places": [
+    {
+     "mandal_en": "Parvathipuram",
+     "mandal_te": "పార్వతీపురం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-013",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "roads"
+   ],
+   "headline": {
+    "te": "పాచిపెంట ఘాట్ రోడ్డులో ధ్వంసమైన రక్షణ గోడలు; ప్రయాణికుల భయం",
+    "en": "Broken crash barriers on Pachipenta ghat road frighten travellers"
+   },
+   "body": {
+    "te": "పాచిపెంట మండలంలో ఒడిశా సరిహద్దు వైపు వెళ్లే ఘాట్ రోడ్డులో రక్షణ గోడలు పూర్తిగా ధ్వంసమై వాహనాలు లోయ వైపు జారుతున్నాయని, తరచూ ప్రమాదాలు జరుగుతున్నాయని ప్రయాణికులు చెబుతున్నారు. రోజూ వేలాది మంది, సరుకు లారీలు ఈ దారిలో వెళ్తున్నా మరమ్మతు లేదని, మలుపుల వద్ద హెచ్చరిక బోర్డులు, ఘాట్ ప్రారంభంలో మద్యం తనిఖీలు కావాలని స్థానికులు కోరుతున్నారు.",
+    "en": "Travellers on the Pachipenta ghat road towards the Odisha border say protective crash walls are completely damaged, vehicles slip towards the valley and accidents are frequent. Thousands travel daily along with goods lorries, yet there is no repair; locals demand warning signs at bends and drunk-driving checks at the start of the ghat."
+   },
+   "places": [
+    {
+     "mandal_en": "Pachipenta",
+     "mandal_te": "పాచిపెంట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-013.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A village road. Representative photo.",
+     "te": "గ్రామ రోడ్డు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Ashish Choudhary, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2027-01-02-014",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "బానాది పంచాయతీ వివాదంపై నేడు విచారణ",
+    "en": "Inquiry today into Banadi panchayat dispute in Vepada"
+   },
+   "body": {
+    "te": "వేపాడ మండలం బానాదిలో కొత్త సర్పంచ్ ప్రమాణ స్వీకారం జరగకపోవడం, సచివాలయం తాళం వేయడం, ప్రైవేటు స్థలంలో భవనం వాడకంపై ఫిర్యాదులపై శనివారం ఉదయం 11 గంటలకు డివిజనల్ పంచాయతీ అధికారి విచారణ జరుపుతారు. రికార్డులతో అధికారులు, సిబ్బంది హాజరు కావాలని ఆదేశించారు; ఐదు రోజుల్లో నివేదిక ఇవ్వాలి.",
+    "en": "The divisional panchayat officer will inquire on Saturday at 11 a.m. into complaints in Banadi, Vepada mandal, over the new sarpanch's oath-taking not being held, the secretariat being locked and use of a building on private land. Officials and staff must attend with records, and a report is due in five days."
+   },
+   "places": [
+    {
+     "mandal_en": "Vepada",
+     "village_en": "Banadi",
+     "mandal_te": "వేపాడ"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-014.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-015",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "సర్పంచ్‌లకు చెక్ పవర్ లేక బిల్లులు ఆగిపోయాయి",
+    "en": "New sarpanches without cheque power; bills and wages delayed"
+   },
+   "body": {
+    "te": "కొత్త సర్పంచ్‌లు బాధ్యతలు తీసుకుని రెండు వారాలైనా చెక్ పవర్ ప్రత్యేక అధికారుల వద్దే ఉండటంతో పంచాయతీ నిధులు ఖర్చు చేయలేక బిల్లులు ఆగిపోతున్నాయని నివేదిక చెబుతోంది. గజపతినగరం మేజర్ పంచాయతీలో పారిశుధ్య కార్మికులకు నాలుగు నెలల వేతనాలు రాక సర్పంచ్ అప్పు తెచ్చి రెండు నెలల వేతనం ఇచ్చారని, చెక్ పవర్ వెంటనే ఇవ్వాలని సర్పంచ్‌లు కోరుతున్నారు.",
+    "en": "Two weeks after new sarpanches took charge, cheque power still rests with special officers, so panchayat funds cannot be spent and bill payments are delayed, a report says. In Gajapathinagaram major panchayat, sanitation workers unpaid for four months were given two months' wages from a loan raised by the sarpanch; sarpanches demand cheque power immediately."
+   },
+   "places": [
+    {
+     "mandal_en": "Gajapathinagaram",
+     "mandal_te": "గజపతినగరం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-015.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Wikideas1, CC0"
+   }
+  },
+  {
+   "id": "2027-01-02-016",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "పంచాయతీ ఎన్నికల నిధులు చాలా మంది కార్యదర్శులకు చేరలేదు",
+    "en": "Panchayat election funds have not reached many secretaries"
+   },
+   "body": {
+    "te": "పోలింగ్ ఏర్పాట్ల కోసం సొంత డబ్బు ఖర్చు చేసిన చాలా మంది పంచాయతీ కార్యదర్శులకు ఎన్నికల నిధులు చేరలేదని నివేదిక చెబుతోంది. జిల్లాలో సుమారు రూ.6 కోట్లు విడుదలైనా 30 నుంచి 40 శాతం మంది కార్యదర్శులకు డబ్బు రాలేదని తెలుస్తోంది.",
+    "en": "Many panchayat secretaries who spent their own money on polling arrangements have not received election funds, a report says. About Rs 6 crore was released in the district, yet 30 to 40 percent of secretaries say they received nothing."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-016.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Helar Lukats, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-017",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "ఏజెన్సీ ప్రాంతంలో 312 పనులు రద్దు",
+    "en": "312 works cancelled in agency area"
+   },
+   "body": {
+    "te": "గిరిజన సంక్షేమం కింద ఏజెన్సీ ప్రాంతంలో 2017-18 నుంచి 2023-24 మధ్య మంజూరైన రూ.42.78 కోట్ల విలువైన 312 పనులను ప్రభుత్వం రద్దు చేసింది. అందుబాటులో ఉన్న నిధులతో పూర్తి చేయగల పనులే చేపట్టాలని అధికారులను ఆదేశించారు.",
+    "en": "The government has cancelled 312 works worth Rs 42.78 crore sanctioned between 2017-18 and 2023-24 in the agency area under tribal welfare. Officials were directed to take up only works that can be completed with available funds."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-017.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-018",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "కార్యాలయాలు, పాఠశాలల్లో క్యూఆర్ కోడ్ స్కాన్ చేసి అభిప్రాయం చెప్పండి",
+    "en": "Scan QR codes in offices and schools to give feedback on services"
+   },
+   "body": {
+    "te": "ప్రభుత్వ కార్యాలయాలు, గ్రామ సచివాలయాలు, విద్యాసంస్థల్లో సేవల నాణ్యతపై ప్రజాభిప్రాయం సేకరించేందుకు జిల్లావ్యాప్తంగా క్యూఆర్ కోడ్లు ఏర్పాటు చేశారు. సేవలు బాగున్నాయా, సిబ్బంది ఉన్నారా, డబ్బు అడుగుతున్నారా అని స్కాన్ చేసి చెప్పవచ్చు; పాఠశాలల్లో బోధన, మధ్యాహ్న భోజనం, మరుగుదొడ్లపై అభిప్రాయం ఇవ్వవచ్చు.",
+    "en": "QR codes have been set up in government offices, gram secretariats and educational institutions across the district to collect public opinion on service quality. People can scan and say whether services are good, staff are available or money is being demanded; in schools, teaching, midday meals and toilets can be rated."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-018.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-019",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "safety"
+   ],
+   "headline": {
+    "te": "విదేశాల్లో ఉన్నవారి వివరాలు గ్రామ సచివాలయంలో నమోదు చేయండి",
+    "en": "Register details of family members abroad at gram secretariat"
+   },
+   "body": {
+    "te": "విదేశాలకు వెళ్లినవారి సంక్షేమం, భద్రత కోసం వారి వివరాలను సచివాలయ మహిళా పోలీసులు కుటుంబ సభ్యులను కలిసి సేకరిస్తున్నారు. ఆధార్, పాస్‌పోర్ట్, వీసా రకం, విదేశీ చిరునామా, ఫోన్ నంబరు ఇవ్వాలని, నమోదైనవారిని మూడు నెలలకోసారి సంప్రదించి సమస్యలు తెలుసుకుంటామని అధికారులు చెప్పారు.",
+    "en": "Secretariat women police have begun recording details of people who went abroad, for their welfare and safety, by meeting family members. Families should give Aadhaar, passport, visa type, address abroad and phone number; officials will contact registered persons once every three months about problems such as unpaid salaries."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-019.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Police and public safety. Representative photo.",
+     "te": "పోలీసు, ప్రజా భద్రత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-020",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "ఎస్.కోటలో ఇంటి అనుమతితో వ్యాపార భవనాలు; పన్ను నష్టం",
+    "en": "House permits used for commercial buildings in S. Kota; tax loss to panchayat"
+   },
+   "body": {
+    "te": "ఎస్.కోటలో చాలామంది ఇంటి నిర్మాణం పేరుతో పంచాయతీ అనుమతి తీసుకుని వ్యాపారాలు నడుపుతున్నారని, దీంతో ఆస్తి పన్ను, అనుమతి రుసుముల్లో పంచాయతీకి భారీ నష్టం, ట్రాఫిక్ సమస్యలు తగ్గడం లేదని నివేదిక చెబుతోంది. డ్రైనేజీ దారి వదలకుండా వాణిజ్య సముదాయాలు కడుతున్నారని స్థానికులు చెబుతున్నారు.",
+    "en": "Many owners in S. Kota take panchayat permits for house construction and then run commercial businesses, causing heavy property-tax and permission-fee loss and continuing traffic problems, a report says. Commercial complexes are being built without leaving drainage paths, locals say."
+   },
+   "places": [
+    {
+     "mandal_en": "Srungavarapukota",
+     "town_en": "S. Kota",
+     "mandal_te": "శృంగవరపుకోట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-020.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-021",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "రామలింగాపురం రైతు సేవా కేంద్రం రెండేళ్లుగా తెరవలేదు",
+    "en": "Ramalingapuram Rythu Seva Kendram unopened for two years"
+   },
+   "body": {
+    "te": "కొత్తవలస మండలం రామలింగాపురంలో సుమారు రూ.21 లక్షలతో కట్టిన రైతు సేవా కేంద్రం భవనం రెండేళ్లుగా తెరవకపోవడంతో రైతులకు సేవలు అందడం లేదు. సిబ్బందిని తుమ్మికపల్లికి మార్చారని, మంగళ, గురువారాల్లో ఉద్యోగి అందుబాటులో ఉండాలని ఆదేశించామని వ్యవసాయ అధికారి చెప్పారు.",
+    "en": "The Rythu Seva Kendram building at Ramalingapuram in Kothavalasa mandal, built for about Rs 21 lakh, has not opened for two years, so farmers get no services there. Staff were shifted to Tummikapalli; the agriculture officer said an employee was ordered to be available on Tuesdays and Thursdays."
+   },
+   "places": [
+    {
+     "mandal_en": "Kothavalasa",
+     "village_en": "Ramalingapuram",
+     "mandal_te": "కొత్తవలస"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-021.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Acred99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-022",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "ఏడు గ్రామాల్లో అంగన్‌వాడీ భవనాలు మొండిగోడలతోనే",
+    "en": "Anganwadi buildings incomplete in seven villages"
+   },
+   "body": {
+    "te": "నాడు-నేడు కింద ఒక్కో భవనానికి రూ.12 లక్షలతో మంజూరైన అంగన్‌వాడీ భవనాలు ఏడు గ్రామాల్లో నిధులు విడుదల కాక మొండిగోడలతోనే నిలిచిపోయాయి. 2024లో ప్రభుత్వం మారిన తర్వాత మిగిలిన నిధులు రాక పనులు ఆగాయని, విషయాన్ని ఉన్నతాధికారుల దృష్టికి తీసుకెళ్తామని ఐసీడీఎస్ అధికారి తెలిపారు.",
+    "en": "Anganwadi buildings sanctioned at Rs 12 lakh each under Nadu-Nedu in seven villages remain incomplete with bare walls as funds were not released. Works stopped after the government changed in 2024; the ICDS official said the matter would be taken to higher officials."
+   },
+   "image": {
+    "file": "images/2027-01-02-022.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students at a school. Representative photo.",
+     "te": "పాఠశాలలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-023",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "health"
+   ],
+   "headline": {
+    "te": "రెయ్యివానివలసలో కొత్త అంగన్‌వాడీ కేంద్రం ప్రారంభం",
+    "en": "New anganwadi centre opened in Reyyivanivalasa"
+   },
+   "body": {
+    "te": "సాలూరు మండలం రెయ్యివానివలస గ్రామంలో ఐటీడీఏ ఆధ్వర్యంలో సుమారు రూ.12 లక్షలతో కట్టిన అంగన్‌వాడీ కేంద్రం ప్రారంభమైంది. మారుమూల గిరిజన గ్రామాలకు కూడా మౌలిక సదుపాయాలు చేరడం సంతోషమని గ్రామస్తులు అన్నారు.",
+    "en": "A new anganwadi centre built for about Rs 12 lakh under ITDA was inaugurated in Reyyivanivalasa village, Saluru mandal. Villagers said basic facilities reaching remote tribal villages is welcome."
+   },
+   "places": [
+    {
+     "mandal_en": "Saluru",
+     "village_en": "Reyyivanivalasa"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-023.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Healthcare services. Representative photo.",
+     "te": "వైద్య సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-024",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "జనవరి 4న సీతంపేట ఐటీడీఏలో ప్రజా సమస్యల పరిష్కార వేదిక",
+    "en": "Public grievance forum at Seethampeta ITDA on January 4"
+   },
+   "body": {
+    "te": "సోమవారం జనవరి 4న సీతంపేట ఐటీడీఏ సమావేశ మందిరంలో ప్రజా సమస్యల పరిష్కార వేదిక జరుగుతుందని కలెక్టర్ డాక్టర్ ఎన్. ప్రభాకరరెడ్డి తెలిపారు; ప్రజలు నేరుగా అర్జీలు ఇవ్వవచ్చు. మీకోసం వెబ్‌సైట్‌లో కూడా ఫిర్యాదులు నమోదు చేయవచ్చని, 1100 టోల్ ఫ్రీ నంబరుకు కాల్ చేసి అర్జీ స్థితి తెలుసుకోవచ్చని ఆయన చెప్పారు.",
+    "en": "A public grievance redressal forum will be held at the Seethampeta ITDA meeting hall on Monday, January 4, Collector Dr N. Prabhakar Reddy said, and people can submit petitions directly. Complaints can also be registered on the Mee Kosam website and petition status checked by calling toll-free 1100."
+   },
+   "places": [
+    {
+     "mandal_en": "Seethampeta"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-024.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Public works and civic services. Representative photo.",
+     "te": "ప్రజా పనులు, పౌర సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-025",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "పుష్పగుచ్ఛాల బదులు వచ్చిన పుస్తకాలు పేద విద్యార్థులకు",
+    "en": "Books received instead of bouquets to go to poor students"
+   },
+   "body": {
+    "te": "నూతన సంవత్సర శుభాకాంక్షలకు వచ్చిన అధికారులు ఇచ్చిన పుస్తకాలు, పెన్నులు, పెన్సిళ్లు ప్రభుత్వ పాఠశాలల్లోని పేద విద్యార్థులకు పంపిణీ చేయాలని కలెక్టర్ ఎస్. రామసుందరరెడ్డి ఆదేశించారు. పుష్పగుచ్ఛాల బదులు చదువుకు ఉపయోగపడే సామగ్రి ఇవ్వాలన్న పిలుపుకు స్పందించినవారికి ఆయన కృతజ్ఞతలు తెలిపారు.",
+    "en": "Books, pens and pencils presented by officials who came with New Year greetings will be distributed to poor students in government schools, Collector S. Ram Sundar Reddy directed. He thanked officials who responded to his call to gift study material instead of bouquets."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-025.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students at a school. Representative photo.",
+     "te": "పాఠశాలలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Bianca ciw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-026",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "జేఎన్‌టీయూలో విద్యార్థుల క్యాంపస్ మార్ట్, ఎలక్ట్రిక్ స్కూటర్లు",
+    "en": "Student campus mart and electric scooters launched at JNTU-GV"
+   },
+   "body": {
+    "te": "జేఎన్‌టీయూ గురజాడ విజయనగరంలో విద్యార్థులు నడిపే క్యాంపస్ మార్ట్, విద్యార్థుల వాడకానికి రెండు ఎలక్ట్రిక్ స్కూటర్లు ప్రారంభించారు. విద్యార్థులు తమ సాంకేతిక పరిజ్ఞానంతో రూపొందించిన వస్తువులు అమ్మి వ్యాపార అనుభవం పొందవచ్చని, దివ్యాంగ విద్యార్థులు కూడా స్కూటర్లు వాడవచ్చని వైస్ ఛాన్సలర్ ప్రొఫెసర్ వి.వి. సుబ్బారావు చెప్పారు.",
+    "en": "A student-run campus mart and two electric scooters for student use were launched at JNTU-GV Vizianagaram. Students can sell products designed with their technical knowledge and gain business experience; differently-abled students can also use the scooters, Vice-Chancellor Prof. V.V. Subba Rao said."
+   },
+   "image": {
+    "file": "images/2027-01-02-026.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students at a school. Representative photo.",
+     "te": "పాఠశాలలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Nayakyashraj, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-027",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "పోతనాపల్లిలో ఆదివారం ఐఐటీ అవగాహన సదస్సు",
+    "en": "IIT awareness seminar on Sunday at Potanapalli"
+   },
+   "body": {
+    "te": "ఎస్.కోట మండలం పోతనాపల్లిలో ఆదివారం 8వ తరగతి నుంచి పీజీ వరకు విద్యార్థుల కోసం ఐఐటీ అవగాహన సదస్సు జరుగుతుంది; వివిధ ఐఐటీల ప్రొఫెసర్లు పాల్గొంటారు. విద్యార్థులు, తల్లిదండ్రులు అదే రోజు ఉచితంగా నమోదు చేసుకోవాలని నిర్వాహకులు కోరారు.",
+    "en": "An IIT awareness seminar for students from Class 8 to PG will be held on Sunday at Potanapalli in S. Kota mandal, with professors from various IITs attending. Students and parents should register free of charge on the day, organisers said."
+   },
+   "places": [
+    {
+     "mandal_en": "Srungavarapukota",
+     "village_en": "Potanapalli",
+     "mandal_te": "శృంగవరపుకోట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-027.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students at a school. Representative photo.",
+     "te": "పాఠశాలలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Roseli1990, CC0"
+   }
+  },
+  {
+   "id": "2027-01-02-028",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "ఎస్.కోటలో అన్న క్యాంటీన్ ఏర్పాటుకు చర్యలు",
+    "en": "Steps to set up Anna Canteen in S. Kota"
+   },
+   "body": {
+    "te": "ఎస్.కోట పట్టణంలో అన్న క్యాంటీన్ ఏర్పాటుకు చర్యలు తీసుకుంటున్నారని, శనివారం స్థల పరిశీలన జరుగుతుందని ఎమ్మెల్యే కొల్ల లలితకుమారి తెలిపారు. గతంలో తహసీల్దార్ కార్యాలయం ఎదురుగా ఉన్న క్యాంటీన్‌లో రోజూ సుమారు 300 మంది పేదలకు భోజనం పెట్టేవారు.",
+    "en": "Steps are being taken to set up an Anna Canteen in S. Kota town and site inspection will be done on Saturday, MLA Kolla Lalithakumari said. The earlier canteen opposite the tahsildar office served about 300 poor people daily."
+   },
+   "places": [
+    {
+     "mandal_en": "Srungavarapukota",
+     "town_en": "S. Kota",
+     "mandal_te": "శృంగవరపుకోట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-028.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "IM3847, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-029",
+   "category": "weather",
+   "section": "local",
+   "tags": [
+    "weather"
+   ],
+   "headline": {
+    "te": "బొబ్బిలిలో దట్టమైన పొగమంచు; మామిడి పూతపై ప్రభావం భయం",
+    "en": "Dense fog in Bobbili; farmers fear impact on mango flowering"
+   },
+   "body": {
+    "te": "శుక్రవారం ఉదయం బొబ్బిలి ప్రాంతాన్ని దట్టమైన పొగమంచు కమ్మేసి ఉదయం 9 గంటల వరకు తగ్గలేదు; రోడ్లు కనిపించక వాహనాలు లైట్లు వేసుకుని వెళ్లాల్సి వచ్చింది. ప్రారంభ దశలో ఉన్న మామిడి పూతపై ప్రభావం పడుతుందని రైతులు ఆందోళన చెందుతున్నారు.",
+    "en": "Dense fog covered Bobbili on Friday morning and did not clear till 9 a.m., forcing vehicles to move with lights on. Farmers fear an impact on mango flowering, which is at an initial stage."
+   },
+   "places": [
+    {
+     "mandal_en": "Bobbili",
+     "mandal_te": "బొబ్బిలి"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-030",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "safety"
+   ],
+   "headline": {
+    "te": "బొబ్బిలిలో నేడు మత్తు పదార్థాలపై అవగాహన సదస్సు",
+    "en": "Awareness seminar on intoxicants today in Bobbili"
+   },
+   "body": {
+    "te": "గంజాయి, మత్తు పదార్థాల హానిపై శనివారం ఉదయం బొబ్బిలిలో అవగాహన సదస్సు జరుగుతుంది; యువత హాజరు కావాలని నిర్వాహకులు కోరారు. మత్తు పదార్థాలు అమ్మినా, రవాణా చేసినా వచ్చే శిక్షలపై కూడా అవగాహన కల్పిస్తారు.",
+    "en": "An awareness seminar on harm from ganja and intoxicants will be held on Saturday morning in Bobbili, and youth are urged to attend. Awareness will also be created on punishments for selling or transporting intoxicants."
+   },
+   "places": [
+    {
+     "mandal_en": "Bobbili",
+     "mandal_te": "బొబ్బిలి"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-030.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Police and public safety. Representative photo.",
+     "te": "పోలీసు, ప్రజా భద్రత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Drashokk, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-031",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "power"
+   ],
+   "headline": {
+    "te": "రేగిడి మండలంలో ప్రమాదకరంగా విద్యుత్ స్తంభాలు",
+    "en": "Dilapidated electric poles a danger in Regidi mandal"
+   },
+   "body": {
+    "te": "రేగిడి మండలంలోని చాలా గ్రామాల్లో విద్యుత్ స్తంభాలు శిథిలావస్థకు చేరి ప్రమాద భయం ఉందని స్థానికులు చెబుతున్నారు; ప్రతి పంచాయతీలో ఐదు నుంచి పది స్తంభాలు ఇలా ఉన్నాయని అంటున్నారు. శిథిల స్తంభాల విషయం ఉన్నతాధికారులకు నివేదించామని విద్యుత్ ఏఈ తెలిపారు.",
+    "en": "Electric poles in many villages of Regidi mandal are dilapidated and locals fear an accident; five to ten poles in each panchayat are said to be in such condition. The electricity AE said dilapidated poles were reported to higher officials."
+   },
+   "places": [
+    {
+     "mandal_en": "Regidi Amadalavalasa",
+     "mandal_te": "రేగిడి"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-031.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Electricity supply. Representative photo.",
+     "te": "విద్యుత్ సరఫరా. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Datta Parekar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-032",
+   "category": "events",
+   "section": "local",
+   "tags": [
+    "events"
+   ],
+   "headline": {
+    "te": "జనవరి 8 నుంచి 10 వరకు సీతంపేటలో మన్యం ఉత్సవాలు",
+    "en": "Manyam Utsavalu at Seethampeta from January 8 to 10"
+   },
+   "body": {
+    "te": "మూడు రోజుల మన్యం ఉత్సవాలు జనవరి 8, 9, 10 తేదీల్లో సీతంపేటలో జరుగుతాయి; గిరిజన సంస్కృతి, సంప్రదాయాలు, జలపాతాలు, పర్యాటక ప్రదేశాలను ప్రదర్శిస్తారు. ప్రజలు హాజరు కావాలని మంత్రి గుమ్మిడి సంధ్యారాణి ఆహ్వానించారు.",
+    "en": "The three-day Manyam Utsavalu will be held at Seethampeta on January 8, 9 and 10, showcasing tribal culture, traditions, waterfalls and tourism. Minister Gummidi Sandhya Rani invited people to attend."
+   },
+   "places": [
+    {
+     "mandal_en": "Seethampeta"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-032.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A public cultural event. Representative photo.",
+     "te": "ప్రజా సాంస్కృతిక కార్యక్రమం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "ReDHumus.Org Abonamos el cambio, CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-033",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation"
+   ],
+   "headline": {
+    "te": "గంట్యాడ రైతు బజారులో నీరు, మరుగుదొడ్లు, చెత్త సమస్యలు",
+    "en": "Water, toilet and waste problems at Gantyada Rythu Bazar"
+   },
+   "body": {
+    "te": "గంట్యాడ మండలంలో సుమారు 20 గ్రామాలకు కూడలి అయిన రైతు బజారులో తాగునీటి ప్లాంటు వాడుకకు పనికిరాకుండా పోయిందని, చెత్త పేరుకుపోయి దుర్వాసన వస్తోందని, మహిళా మరుగుదొడ్డి శిథిలమైందని స్థానికులు చెబుతున్నారు. కనీస సదుపాయాలు వెంటనే మెరుగుపరచాలని వారు కోరుతున్నారు.",
+    "en": "At the Rythu Bazar in Gantyada mandal, a junction for about 20 villages, the drinking-water plant is unusable, waste is piled up causing stench and the women's toilet is dilapidated, locals say. They demand basic facilities be improved immediately."
+   },
+   "places": [
+    {
+     "mandal_en": "Gantyada",
+     "mandal_te": "గంట్యాడ"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-033.jpg",
+    "kind": "illustration",
+    "caption": {
+     "en": "Cleanliness and waste management. Representative photo. Illustration.",
+     "te": "పారిశుధ్యం, వ్యర్థాల నిర్వహణ. ప్రాతినిధ్య చిత్రం. చిత్రీకరణ."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2027-01-02-034",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation"
+   ],
+   "headline": {
+    "te": "ఉత్తరావల్లిలో పారిశుధ్య పనులు జోరుగా",
+    "en": "Sanitation drive in Uttaravalli drains"
+   },
+   "body": {
+    "te": "మెరకముదిదాం మండలం ఉత్తరావల్లి గ్రామంలో డ్రైన్లలో ఏళ్లుగా పేరుకుపోయిన చెత్త, పూడిక తొలగించి బ్లీచింగ్ పౌడర్, ఫినాయిల్ చల్లారు. పారిశుధ్య పనులపై గ్రామస్తులు సంతోషం వ్యక్తం చేశారు.",
+    "en": "In Uttaravalli village of Merakamudidam mandal, silt and garbage accumulated for years in drains were cleared and bleaching powder and phenol sprayed. Villagers expressed happiness at the sanitation works."
+   },
+   "places": [
+    {
+     "mandal_en": "Merakamudidam",
+     "village_en": "Uttaravalli",
+     "mandal_te": "మెరకముడిదాం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-035",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "roads"
+   ],
+   "headline": {
+    "te": "తెర్లాం రోడ్డు నాణ్యత, గ్రావెల్ బిల్లులపై ఫిర్యాదులు",
+    "en": "Complaints over Therlam road quality and gravel bills"
+   },
+   "body": {
+    "te": "తెర్లాం మండలంలో కోట్ల రూపాయలతో వేస్తున్న బీటీ రోడ్డులో నాణ్యత లోపాలు కనిపిస్తున్నాయని ప్రయాణికులు, రైతులు చెబుతున్నారు. గ్రావెల్ తెచ్చినవారికి బిల్లులు ఇవ్వమని చెప్పారన్న ఫిర్యాదు కూడా వచ్చింది; తనిఖీ చేసి నాణ్యత పాటిస్తామని పంచాయతీరాజ్ జేఈ తెలిపారు.",
+    "en": "Travellers and farmers say quality defects are visible in the BT road being laid for crores of rupees in Therlam mandal. There is also a complaint that people who brought gravel were told bills would not be given; the Panchayat Raj JE said they would inspect and maintain quality."
+   },
+   "places": [
+    {
+     "mandal_en": "Therlam",
+     "mandal_te": "థెర్లాం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-035.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A village road. Representative photo.",
+     "te": "గ్రామ రోడ్డు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-036",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation"
+   ],
+   "headline": {
+    "te": "పారాపురంలో వ్యర్థాల సేకరణ కేంద్రం వాడకంలో లేదు; రోడ్డు పక్కనే చెత్త",
+    "en": "Waste centre unused in Parapuram; garbage dumped by roadside"
+   },
+   "body": {
+    "te": "కొత్తూరు మండలం పారాపురంలో లక్షల రూపాయలతో కట్టిన వ్యర్థాల సేకరణ కేంద్రం వాడకంలో లేక, చెత్తను ప్రధాన రోడ్డు పక్కనే కుప్పలుగా పోస్తున్నారని స్థానికులు చెబుతున్నారు. కేంద్రాన్ని వాడి రోడ్డు పక్క చెత్త తొలగించాలని వారు కోరుతున్నారు.",
+    "en": "In Parapuram, Kothuru mandal, the waste collection centre built spending lakhs lies unused while garbage is dumped in heaps beside the main road, locals say. They demand the centre be used and roadside garbage removed."
+   },
+   "places": [
+    {
+     "mandal_en": "Kothuru",
+     "village_en": "Parapuram"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-037",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "గంట్యాడ గ్రంథాలయ భవనం శిథిలం; కొత్త భవనం మంజూరు",
+    "en": "Gantyada library building dilapidated; new building sanctioned"
+   },
+   "body": {
+    "te": "గంట్యాడ మండల కేంద్రంలోని శాఖా గ్రంథాలయ భవనం శిథిలావస్థలో ఉండటంతో పాఠకులు లోపల కూర్చోవడానికి భయపడుతున్నారు, సిబ్బంది అద్దె గదిలో పనిచేస్తున్నారు. కొత్త భవనం మంజూరు చేశారని, నిర్మాణం పూర్తయ్యే వరకు గ్రంథాలయాన్ని సురక్షిత ప్రదేశానికి మార్చాలని పాఠకులు కోరారు.",
+    "en": "The branch library building at Gantyada mandal centre is dilapidated, readers are afraid to sit inside and staff work from a rented room. A new building has been sanctioned; readers asked that the library be shifted to a safer place until construction is complete."
+   },
+   "places": [
+    {
+     "mandal_en": "Gantyada",
+     "mandal_te": "గంట్యాడ"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-037.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students at a school. Representative photo.",
+     "te": "పాఠశాలలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "mycurrency.com, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-038",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "రాజాం పురపాలక సంఘానికి కొత్త కార్యాలయ భవనం",
+    "en": "New office building for Rajam municipality"
+   },
+   "body": {
+    "te": "రాజాం పురపాలక సంఘంలో 21 ఏళ్లుగా చైర్‌పర్సన్, కమిషనర్‌కు వేర్వేరు గదులు లేక మండలి సమావేశాలు ఒకే ఇరుకైన గదిలో జరుగుతున్నాయి. కొత్త కార్యాలయ భవనానికి రూ.2.95 కోట్లు మంజూరై స్థలం గుర్తించారని, నిర్మాణం త్వరలో మొదలవుతుందని తెలిపారు.",
+    "en": "Rajam municipality has had no separate chamber for its chairperson and commissioner for 21 years, so council meetings are held in one cramped room. Funds of Rs 2.95 crore have been sanctioned for a new office building and land identified; construction will begin soon."
+   },
+   "places": [
+    {
+     "mandal_en": "Rajam",
+     "mandal_te": "రాజాం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-039",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "roads"
+   ],
+   "headline": {
+    "te": "తెర్లాంలో వంతెన పని మొదలు; ప్రయాణ కష్టాలు తీరనున్నాయి",
+    "en": "Bridge work begins in Therlam; travel hardship to end"
+   },
+   "body": {
+    "te": "తెర్లాం మండలంలో మూడు నెలలుగా గ్రామస్తులు ఇబ్బంది పడుతున్న వంతెన పనికి సుమారు రూ.67 లక్షల అంచనాతో మంజూరు వచ్చి పని మొదలుపెట్టారు. పని త్వరగా పూర్తి చేస్తామని అధికారులు చెప్పారు.",
+    "en": "A bridge work in Therlam mandal, where villagers faced difficulty for three months, has been sanctioned at an estimated Rs 67 lakh and work has begun. Officials said it would be completed soon."
+   },
+   "places": [
+    {
+     "mandal_en": "Therlam",
+     "mandal_te": "థెర్లాం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-039.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A village road. Representative photo.",
+     "te": "గ్రామ రోడ్డు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Saiphani02, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-040",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "జీసీసీ ద్వారా గిరిజన రైతులకు అటవీ ఉత్పత్తుల కొనుగోలు",
+    "en": "Forest produce procurement through GCC benefits tribal farmers"
+   },
+   "body": {
+    "te": "పార్వతీపురం డివిజన్‌లో 25 కేంద్రాల ద్వారా అటవీ ఉత్పత్తులు కొనుగోలు చేస్తూ 5,852 మంది గిరిజన రైతులకు లబ్ధి చేకూరుస్తున్నామని జీసీసీ అధికారి తెలిపారు. ఈ ఏడాది సుమారు రూ.82 కోట్ల లక్ష్యం పెట్టుకున్నారని, ఖాళీ పోస్టులను గిరిజన యువతతో భర్తీ చేసే చర్యలు తీసుకుంటున్నారని ఆయన చెప్పారు.",
+    "en": "Forest produce is being procured through 25 centres in Parvathipuram division, benefiting 5,852 tribal farmers, a GCC official said. About Rs 82 crore is targeted this year, and steps are being taken to fill vacant posts with tribal youth."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-040.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Oxfam East Africa, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-041",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "safety"
+   ],
+   "headline": {
+    "te": "నందికొండపై రూ.8 లక్షల పంచలోహ విగ్రహాల చోరీ",
+    "en": "Panchaloha idols worth Rs 8 lakh stolen on Nandikonda"
+   },
+   "body": {
+    "te": "లక్కవరపుకోట మండలంలో నందికొండపై శ్రీ సీతారామచంద్రస్వామి ఆలయం తలుపులు పగలగొట్టి సుమారు రూ.8 లక్షల విలువైన పంచలోహ విగ్రహాలు చోరీ చేశారు. పోలీసులు కేసు నమోదు చేశారు; గతంలో కూడా ఈ ఆలయంలో చోరీ జరిగిందని గ్రామస్తులు చెప్పారు.",
+    "en": "Panchaloha idols worth about Rs 8 lakh were stolen from the Sri Sita Ramachandra Swamy temple on Nandikonda in Lakkavarapukota mandal, with doors found broken. Police registered a case; villagers said a similar theft had occurred earlier."
+   },
+   "places": [
+    {
+     "mandal_en": "Lakkavarapukota",
+     "village_en": "Gangubudi",
+     "mandal_te": "లక్కవరపుకోట"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-042",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "water"
+   ],
+   "headline": {
+    "te": "చీపురుపల్లిలో 14 చెరువుల మదుముల మరమ్మతు",
+    "en": "Sluice repairs for 14 tanks in Cheepurupalli"
+   },
+   "body": {
+    "te": "చీపురుపల్లి మండలంలో 14 చెరువుల మదుముల మరమ్మతులకు సుమారు రూ.80 లక్షలు అవసరమని, సుమారు 1,036 ఎకరాల ఆయకట్టు ఉందని అధికారులు గుర్తించారు; ఈ నెలలో పనులు మొదలుపెడతామని చెప్పారు.",
+    "en": "Officials identified 14 tanks in Cheepurupalli mandal where sluice repairs costing about Rs 80 lakh are needed, covering about 1,036 acres of ayacut, and said works would start this month."
+   },
+   "places": [
+    {
+     "mandal_en": "Cheepurupalle",
+     "mandal_te": "చీపురుపల్లి"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-042.jpg",
+    "kind": "illustration",
+    "caption": {
+     "en": "Water supply works. Representative photo. Illustration.",
+     "te": "నీటి సరఫరా పనులు. ప్రాతినిధ్య చిత్రం. చిత్రీకరణ."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2027-01-02-043",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "water"
+   ],
+   "headline": {
+    "te": "ఎస్.కోట నియోజకవర్గంలో మదుములు, చెక్ డ్యాముల మరమ్మతు",
+    "en": "Tank sluice and check dam repairs in S. Kota constituency"
+   },
+   "body": {
+    "te": "ఎస్.కోట నియోజకవర్గంలోని ఐదు మండలాల్లో చెరువు మదుములు, చెక్ డ్యాముల మరమ్మతులకు ప్రభుత్వం మంజూరు ఇచ్చింది; లక్కవరపుకోటలో రూ.1.22 కోట్లు, జామిలో రూ.80 లక్షల పనులు ఉన్నాయి. ఫిబ్రవరి నాటికి పనులు పూర్తి చేస్తామని అధికారులు చెప్పారు.",
+    "en": "The government has sanctioned repairs to tank sluices and check dams in five mandals of S. Kota constituency, including works of Rs 1.22 crore in Lakkavarapukota and Rs 80 lakh in Jami. Officials said works would be completed by February."
+   },
+   "places": [
+    {
+     "mandal_en": "Lakkavarapukota",
+     "mandal_te": "లక్కవరపుకోట"
+    },
+    {
+     "mandal_en": "Jami",
+     "mandal_te": "జామి"
+    },
+    {
+     "mandal_en": "Kothavalasa",
+     "mandal_te": "కొత్తవలస"
+    },
+    {
+     "mandal_en": "Vepada",
+     "mandal_te": "వేపాడ"
+    },
+    {
+     "mandal_en": "Srungavarapukota",
+     "mandal_te": "శృంగవరపుకోట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-043.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Water supply works. Representative photo.",
+     "te": "నీటి సరఫరా పనులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Vershita yadav, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-044",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "గంట్యాడ, తెర్లాం పాఠశాలలు, హాస్టళ్లలో సదుపాయాల కొరత",
+    "en": "Classroom and facility shortage in Gantyada and Therlam schools, hostels"
+   },
+   "body": {
+    "te": "గంట్యాడ, తెర్లాం మండలాల్లో ప్రభుత్వ పాఠశాలలు, హాస్టళ్లలో తరగతి గదుల కొరత ఉంది; ఒక పాఠశాలలో 11 గదుల్లో 225 మంది విద్యార్థులు ఉండి చెట్ల కింద తరగతులు జరుగుతున్నాయి. బాలికల హాస్టల్‌లో కిటికీలకు మెష్ లేక దోమలు ఇబ్బంది పెడుతున్నాయని, మరుగుదొడ్లకు నీరు లేదని అదనపు గదులు, సదుపాయాలు కోరుతున్నారు.",
+    "en": "Government schools and hostels in Gantyada and Therlam mandals face classroom shortages, with 225 students in 11 rooms at one school and classes under trees. A girls' hostel has no window meshes and toilets lack water; additional classrooms and facilities are sought."
+   },
+   "places": [
+    {
+     "mandal_en": "Gantyada",
+     "mandal_te": "గంట్యాడ"
+    },
+    {
+     "mandal_en": "Therlam",
+     "mandal_te": "థెర్లాం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-044.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students at a school. Representative photo.",
+     "te": "పాఠశాలలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-045",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "శంతకవిటి పాఠశాల ప్రహరీ గోడ శిథిలం",
+    "en": "Dilapidated school compound wall in Santakaviti"
+   },
+   "body": {
+    "te": "శంతకవిటి మండలంలో ప్రభుత్వ పాఠశాల ప్రహరీ గోడ శిథిలమై కూలిపోయే ప్రమాదం ఉందని తల్లిదండ్రులు చెబుతున్నారు. అధికారులు పరిశీలించి గోడ మళ్లీ కట్టాలని వారు కోరారు.",
+    "en": "The compound wall of a government school in Santakaviti mandal is dilapidated and may collapse, parents say. They asked officials to inspect and rebuild the wall."
+   },
+   "places": [
+    {
+     "mandal_en": "Santhakaviti",
+     "mandal_te": "సంతకవిటి"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-045.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students at a school. Representative photo.",
+     "te": "పాఠశాలలో విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-046",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation"
+   ],
+   "headline": {
+    "te": "గుర్ల చెరువే డంపింగ్ యార్డుగా మారింది",
+    "en": "Gurla tank turned into dumping yard"
+   },
+   "body": {
+    "te": "గుర్ల మండల కేంద్రంలోని చెరువు గట్టుపై, నీటిలో చెత్త వేయడంతో అది డంపింగ్ యార్డుగా మారిందని స్థానికులు చెబుతున్నారు. చెత్త వేయడం ఆపి చెరువు శుభ్రం చేయాలని వారు కోరారు.",
+    "en": "The tank at Gurla mandal centre has become a dumping yard, with garbage thrown on its bund and into the water, residents say. They asked officials to stop dumping and clean the tank."
+   },
+   "places": [
+    {
+     "mandal_en": "Gurla",
+     "mandal_te": "గుర్ల"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-047",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "రాజాంలో అనధికార ప్రచార బోర్డులు తొలగింపు",
+    "en": "Unauthorised publicity boards removed in Rajam"
+   },
+   "body": {
+    "te": "రాజాం పురపాలక సంఘం అనధికార ప్రచార ఫ్లెక్స్ బోర్డులు తొలగించి 21 మందికి నోటీసులు ఇచ్చింది. అనుమతి లేకుండా బోర్డులు పెడితే తొలగిస్తామని అధికారులు హెచ్చరించారు.",
+    "en": "Rajam municipality removed unauthorised publicity flex boards and issued notices to 21 persons. Officials warned that boards put up without permission would be removed."
+   },
+   "places": [
+    {
+     "mandal_en": "Rajam",
+     "mandal_te": "రాజాం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-048",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "water"
+   ],
+   "headline": {
+    "te": "గజపతినగరంలో కాలువ పూడికతీత",
+    "en": "Canal desilting in Gajapathinagaram"
+   },
+   "body": {
+    "te": "గజపతినగరం మండలం ఎం. వెంకటాపురంలో ప్రవాహం తగ్గిందని రైతులు ఫిర్యాదు చేయడంతో కాలువలో పూడికతీత చేపట్టారు. పూడిక తొలగిస్తే పొలాలకు నీటి సరఫరా మెరుగవుతుందని అధికారులు చెప్పారు.",
+    "en": "Desilting was taken up in a canal at M. Venkatapuram in Gajapathinagaram mandal after farmers complained of reduced flow. Officials said silt removal would improve water supply to fields."
+   },
+   "places": [
+    {
+     "mandal_en": "Gajapathinagaram",
+     "village_en": "M. Venkatapuram",
+     "mandal_te": "గజపతినగరం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-048.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Water supply works. Representative photo.",
+     "te": "నీటి సరఫరా పనులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Vershita yadav, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-049",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "రామభద్రపురంలో ఉల్లి రైతులు నష్టాల్లో",
+    "en": "Onion farmers in losses in Ramabhadrapuram"
+   },
+   "body": {
+    "te": "రామభద్రపురం ప్రాంతంలో సుమారు 100 ఎకరాల్లో ఉల్లి సాగు చేసిన రైతులు ధరలు పడిపోయి నష్టాల్లో ఉన్నారు. సాగు ఖర్చులు కూడా రావడం లేదని, ప్రభుత్వం జోక్యం చేసుకోవాలని రైతులు కోరారు.",
+    "en": "Onion farmers in Ramabhadrapuram area, who cultivated about 100 acres, are in losses as prices have fallen sharply. Farmers said they cannot recover cultivation costs and asked the government to intervene."
+   },
+   "places": [
+    {
+     "mandal_en": "Ramabhadrapuram",
+     "mandal_te": "రామభద్రపురం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-049.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-050",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "power"
+   ],
+   "headline": {
+    "te": "తెర్లాంలో విద్యుత్ లోపంతో ఇంట్లో మంటలు",
+    "en": "House fire from electrical fault in Therlam"
+   },
+   "body": {
+    "te": "తెర్లాం మండలంలోని ఒక ఇంట్లో శుక్రవారం ఉదయం విద్యుత్ లోపంతో మంటలు చెలరేగి సుమారు రూ.80 వేల విలువైన సామగ్రి కాలిపోయింది. గ్రామస్తులు మంటలు ఆర్పారని, సహాయం అందిస్తామని అధికారులు చెప్పారు.",
+    "en": "A house in Therlam mandal caught fire due to an electrical fault on Friday morning, burning household material worth about Rs 80,000. Villagers doused the flames and officials said relief would be provided."
+   },
+   "places": [
+    {
+     "mandal_en": "Therlam",
+     "mandal_te": "థెర్లాం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-051",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "power"
+   ],
+   "headline": {
+    "te": "విజయనగరం నియోజకవర్గంలో 4,216 సూర్యఘర్ ప్లాంట్లు",
+    "en": "4,216 rooftop solar plants in Vizianagaram constituency under Surya Ghar"
+   },
+   "body": {
+    "te": "పీఎం సూర్యఘర్ కింద విజయనగరం నియోజకవర్గంలో 2,000 లక్ష్యానికి 4,216 రూఫ్‌టాప్ సోలార్ ప్లాంట్లు ఏర్పాటు చేశారని, 4,644 దరఖాస్తులు వచ్చాయని అధికారులు తెలిపారు. 2 కిలోవాట్ ప్లాంటుకు రూ.40 వేల సబ్సిడీ ఇస్తున్నామని వారు చెప్పారు.",
+    "en": "Under PM Surya Ghar, Vizianagaram constituency has 4,216 rooftop solar plants installed against a target of 2,000, with 4,644 applications received, officials said. A subsidy of Rs 40,000 is given for 2 kW plants."
+   },
+   "image": {
+    "file": "images/2027-01-02-051.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Electricity supply. Representative photo.",
+     "te": "విద్యుత్ సరఫరా. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Datta Parekar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-052",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "transport"
+   ],
+   "headline": {
+    "te": "వేపాడ నుంచి విశాఖకు మరో బస్సు రెండు మూడు రోజుల్లో",
+    "en": "Extra Vepada to Visakhapatnam bus in two to three days"
+   },
+   "body": {
+    "te": "వేపాడ నుంచి సోంపురం మీదుగా విశాఖపట్నానికి మరో బస్సు సర్వీసు రెండు మూడు రోజుల్లో నడుపుతామని ఆర్టీసీ అధికారులు హామీ ఇచ్చారు. ప్రస్తుతం ఒకే సర్వీసు ఉండటంతో ప్రయాణికులు ఇబ్బంది పడుతున్నారని స్థానికులు చెప్పారు.",
+    "en": "RTC officials assured that another bus service from Vepada to Visakhapatnam via Sompuram will run in two to three days. Passengers face difficulty with only one service currently running, locals said."
+   },
+   "places": [
+    {
+     "mandal_en": "Vepada",
+     "mandal_te": "వేపాడ"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-052.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Bus and road transport. Representative photo.",
+     "te": "బస్సు, రోడ్డు రవాణా. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-053",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation"
+   ],
+   "headline": {
+    "te": "17వ డివిజన్‌లో డ్రైన్లు, కుళాయిల సమస్యలు",
+    "en": "Choked drains and irregular taps in Division 17"
+   },
+   "body": {
+    "te": "విజయనగరం 17వ డివిజన్‌లో డ్రైన్లు మూసుకుపోయి మురుగు నిలిచిపోతోందని, కుళాయి నీరు క్రమం తప్పి వస్తోందని నివాసితులు చెబుతున్నారు. డివిజన్‌లో 1,600 ఇళ్లు, సుమారు 6,500 జనాభా ఉందని, డ్రైన్లు, కుళాయిలు, వీధి దీపాలు సరిచేయాలని వారు కోరారు.",
+    "en": "Residents of Division 17 in Vizianagaram town face choked drains, sewage stagnation and irregular tap water. The division has 1,600 houses and about 6,500 population; residents asked officials to fix drains, taps and street lights."
+   }
+  },
+  {
+   "id": "2027-01-02-054",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation"
+   ],
+   "headline": {
+    "te": "డ్రైన్ నిర్మాణానికి రూ.26 లక్షలు మంజూరైనా పని మొదలుకాలేదు",
+    "en": "Rs 26 lakh sanctioned for drain, work not taken up"
+   },
+   "body": {
+    "te": "విజయనగరం పట్టణంలోని ఒక ప్రాంతంలో డ్రైన్ నిర్మాణానికి రూ.26 లక్షలు మంజూరైనా పని చేపట్టక మురుగు నిలిచిపోతోందని నివాసితులు చెబుతున్నారు. డ్రైన్ వెంటనే కట్టాలని వారు కోరారు.",
+    "en": "Though Rs 26 lakh was sanctioned for drain construction in a locality in Vizianagaram town, work has not been taken up and sewage stagnates, residents say. They asked officials to build the drain immediately."
+   }
+  },
+  {
+   "id": "2027-01-02-055",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "roads"
+   ],
+   "headline": {
+    "te": "దెంకాడలో గుంతల రోడ్డుతో అవస్థలు",
+    "en": "Pothole road hardship in Denkada"
+   },
+   "body": {
+    "te": "దెంకాడ మండలంలో మోపాడ నుంచి వెళ్లే ప్రధాన రోడ్డు గుంతలతో నిండి వాహనదారులు ఇబ్బంది పడుతున్నారు. రోడ్డు మరమ్మతు చేయాలని నివాసితులు కోరారు.",
+    "en": "The main road from Mopada in Denkada mandal is full of potholes, causing hardship to motorists. Residents asked officials to repair the road."
+   },
+   "places": [
+    {
+     "mandal_en": "Denkada",
+     "village_en": "Mopada",
+     "mandal_te": "దెంకాడ"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-056",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "transport"
+   ],
+   "headline": {
+    "te": "నెల్లిమర్ల మీదుగా ఓవర్‌లోడ్ వాహనాల ప్రమాదం",
+    "en": "Overloaded vehicles through Nellimarla a danger"
+   },
+   "body": {
+    "te": "పారిశ్రామిక ప్రాంతం నుంచి నెల్లిమర్ల మీదుగా సామర్థ్యానికి మించి లోడు వేసిన వాహనాలు రోజూ వెళ్తూ ప్రమాదాలకు కారణమవుతున్నాయని నివాసితులు చెబుతున్నారు. ఓవర్‌లోడ్ వాహనాలపై చర్యలు తీసుకోవాలని వారు కోరారు.",
+    "en": "Vehicles carrying loads far beyond capacity travel daily from the industrial area through Nellimarla, risking accidents, residents say. They asked officials to act against overloaded vehicles."
+   },
+   "places": [
+    {
+     "mandal_en": "Nellimarla",
+     "mandal_te": "నెల్లిమర్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-056.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Bus and road transport. Representative photo.",
+     "te": "బస్సు, రోడ్డు రవాణా. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "DesiBoy101, CC BY 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-057",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "roads"
+   ],
+   "headline": {
+    "te": "రామభద్రపురం సమీప హైవేపై హెచ్చరిక బోర్డులు లేవు",
+    "en": "No warning boards at accident spots near Ramabhadrapuram"
+   },
+   "body": {
+    "te": "రామభద్రపురం సమీప జాతీయ రహదారిపై ప్రమాదాలు జరిగే చోట్ల హెచ్చరిక బోర్డులు లేవని నివాసితులు చెబుతున్నారు. హెచ్చరిక బోర్డులు, స్పీడ్ బ్రేకర్లు ఏర్పాటు చేయాలని వారు కోరారు.",
+    "en": "Warning boards are missing at accident-prone spots on the national highway near Ramabhadrapuram, residents say. They asked officials to install warning boards and speed breakers."
+   },
+   "places": [
+    {
+     "mandal_en": "Ramabhadrapuram",
+     "mandal_te": "రామభద్రపురం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-058",
+   "category": "roads",
+   "section": "local",
+   "tags": [
+    "roads"
+   ],
+   "headline": {
+    "te": "గంట్యాడ రోడ్డుపై వాలిన చెట్టు, పొదల ప్రమాదం",
+    "en": "Leaning tree and bushes endanger Gantyada road"
+   },
+   "body": {
+    "te": "గంట్యాడ మండలంలో రోడ్డుపైకి వాలిన పెద్ద చెట్టు వాహనాలకు ప్రమాదంగా ఉందని గ్రామస్తులు చెబుతున్నారు; సమీపంలో దారికి అడ్డంగా ఉన్న పొదలను అధికారులు తొలగించారు. ప్రమాదం జరగకముందే చెట్టు ప్రమాదాన్ని తొలగించాలని వారు కోరారు.",
+    "en": "A large tree leaning over the road in Gantyada mandal endangers passing vehicles, villagers say; bushes obstructing the road nearby were removed by officials. They asked that the tree danger be removed before an accident."
+   },
+   "places": [
+    {
+     "mandal_en": "Gantyada",
+     "mandal_te": "గంట్యాడ"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-059",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "రాజాం, రామభద్రపురంలో చెత్త, నీటి సమస్యలపై ఫిర్యాదులు",
+    "en": "Complaints on garbage and water problems in Rajam, Ramabhadrapuram"
+   },
+   "body": {
+    "te": "రాజాంలో చెత్త కుప్పలు, రామభద్రపురం మండల గ్రామాల్లో చెత్త తొలగించకపోవడం, అసంపూర్తి తాగునీటి పనులు, పాఠశాల స్థల ఆక్రమణ, దెబ్బతిన్న పైపులైన్‌పై పాఠకులు ఫిర్యాదు చేశారు. చెత్త తొలగిస్తామని, ఆక్రమణలు పరిశీలిస్తామని అధికారులు స్పందించారు.",
+    "en": "Readers complained about garbage heaps in Rajam, garbage not cleared in Ramabhadrapuram mandal villages, incomplete drinking-water works, encroachment on school land and a damaged pipeline. Officials responded that garbage would be cleared and encroachments examined."
+   },
+   "places": [
+    {
+     "mandal_en": "Rajam",
+     "mandal_te": "రాజాం"
+    },
+    {
+     "mandal_en": "Ramabhadrapuram",
+     "mandal_te": "రామభద్రపురం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-060",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "ఎస్.కోటలో మురుగు, విజయనగరంలో వీధి దీపాల ఫిర్యాదులు",
+    "en": "Sewage in S. Kota, street lights not working in Vizianagaram"
+   },
+   "body": {
+    "te": "ఎస్.కోటలో రోడ్లపై మురుగు ప్రవహిస్తోందని, విజయనగరంలో ఒక కాలనీలో రెండు నెలలుగా వీధి దీపాలు వెలగడం లేదని పాఠకులు ఫిర్యాదు చేశారు. డ్రైన్లు శుభ్రం చేస్తామని, దీపాలు మరమ్మతు చేస్తామని అధికారులు స్పందించారు.",
+    "en": "Readers complained about sewage flowing on roads in S. Kota and street lights not working for two months in a Vizianagaram colony. Officials responded that drains would be cleaned and lights repaired."
+   },
+   "places": [
+    {
+     "mandal_en": "Srungavarapukota",
+     "mandal_te": "శృంగవరపుకోట"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-061",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "power"
+   ],
+   "headline": {
+    "te": "రామభద్రపురం, ప్రదీప్ నగర్‌లో వీధి దీపాలు మరమ్మతు",
+    "en": "Street lights repaired in Ramabhadrapuram and Pradeep Nagar"
+   },
+   "body": {
+    "te": "రామభద్రపురంలో పనిచేయని వీధి దీపాలను నివాసితుల ఫిర్యాదుతో మరమ్మతు చేసి వెలిగించారు. విజయనగరం ప్రదీప్ నగర్ కాలనీలోనూ వీధి దీపాలు మరమ్మతు చేశారు.",
+    "en": "Street lights that were not working in Ramabhadrapuram were repaired and lit after residents complained. Street lights in Pradeep Nagar colony in Vizianagaram were also repaired."
+   },
+   "places": [
+    {
+     "mandal_en": "Ramabhadrapuram",
+     "mandal_te": "రామభద్రపురం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-061.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Electricity supply. Representative photo.",
+     "te": "విద్యుత్ సరఫరా. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Datta Parekar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-062",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "sanitation"
+   ],
+   "headline": {
+    "te": "రాజాంలో డ్రైన్ శుభ్రం, చెత్త తొలగింపు",
+    "en": "Drain cleaned and garbage cleared in Rajam"
+   },
+   "body": {
+    "te": "రాజాం పట్టణంలో మురుగు నిలిచిన డ్రైన్‌ను పురపాలక సిబ్బంది శుభ్రం చేశారు; మరో ప్రాంతంలో పేరుకుపోయిన చెత్తను కూడా తొలగించారు. శుభ్రత పనులు కొనసాగుతాయని పారిశుధ్య ఇన్‌స్పెక్టర్ చెప్పారు.",
+    "en": "Municipal staff cleaned a choked drain in Rajam town and cleared piled-up garbage in another locality. Cleaning would continue, the sanitary inspector said."
+   },
+   "places": [
+    {
+     "mandal_en": "Rajam",
+     "mandal_te": "రాజాం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-063",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "ఆటో కార్మికుల సంక్షేమ పథకాలు వెంటనే విడుదల చేయాలి",
+    "en": "Release welfare schemes for auto workers immediately: JAC in Saluru"
+   },
+   "body": {
+    "te": "ఆటో కార్మికుల సంక్షేమాన్ని ప్రభుత్వం గాలికొదిలేసిందని సాలూరులో జరిగిన సమావేశంలో ఆటో వర్కర్స్ జేఏసీ ఆందోళన వ్యక్తం చేసింది. 2025 అక్టోబర్‌లో రూ.15 వేలు జమ చేసిన తర్వాత లబ్ధిదారుల సమాచారం లేదని, మన్యం జిల్లాలో కొత్త బస్సులు పెరగక ప్రయాణికులు ఓవర్‌లోడ్‌తో ఇబ్బంది పడుతున్నారని వారు చెప్పారు.",
+    "en": "The Auto Workers JAC at a meeting in Saluru expressed concern that the government has neglected auto workers' welfare. After Rs 15,000 was deposited in October 2025 there is no information on beneficiaries, and no new buses have been added in Manyam district causing overload, they said."
+   },
+   "places": [
+    {
+     "mandal_en": "Saluru"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-063.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-064",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "other"
+   ],
+   "headline": {
+    "te": "పాలకొండలో నిత్యావసర ధరల భారం",
+    "en": "Essential commodity prices soar in Palakonda"
+   },
+   "body": {
+    "te": "పాలకొండలో మూడు నెలల్లో నిత్యావసర ధరలు భారీగా పెరిగాయి; బియ్యం కిలో రూ.80 నుంచి రూ.100, వంట నూనె లీటరు సుమారు రూ.200, కందిపప్పు కిలో రూ.180కి చేరాయని నివేదిక చెబుతోంది. మార్కెట్లను పర్యవేక్షించి ధరలు నియంత్రించాలని ప్రజలు కోరుతున్నారు.",
+    "en": "Essential prices in Palakonda have risen heavily in three months, with rice at Rs 80 to Rs 100 a kilo, cooking oil about Rs 200 a litre and toor dal Rs 180 a kilo, a report says. People demand market monitoring and price control."
+   },
+   "places": [
+    {
+     "mandal_en": "Palakonda"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-064.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Local market and daily life. Representative photo.",
+     "te": "స్థానిక మార్కెట్, దైనందిన జీవితం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Election Commission of India, GODL-India"
+   }
+  },
+  {
+   "id": "2027-01-02-065",
+   "category": "power",
+   "section": "local",
+   "tags": [
+    "power"
+   ],
+   "headline": {
+    "te": "కురుపాంలో నేడు ఉదయం 10 నుంచి మధ్యాహ్నం 2 వరకు విద్యుత్ అంతరాయం",
+    "en": "Power cut today in Kurupam from 10 a.m. to 2 p.m."
+   },
+   "body": {
+    "te": "కురుపాం సబ్‌స్టేషన్ పరిధిలో కొత్త బ్రేకర్ ఏర్పాటు పనుల కోసం శనివారం ఉదయం 10 గంటల నుంచి మధ్యాహ్నం 2 గంటల వరకు విద్యుత్ సరఫరా నిలిపివేస్తామని విద్యుత్ అధికారి తెలిపారు. వినియోగదారులు గమనించి సహకరించాలని ఆయన కోరారు.",
+    "en": "Power supply will be interrupted in Kurupam substation limits on Saturday from 10 a.m. to 2 p.m. for new breaker works, the electricity official said. Consumers were asked to note this and cooperate."
+   },
+   "places": [
+    {
+     "mandal_en": "Kurupam"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-066",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "కొమరాడలో వృద్ధులు, వితంతువులకు దుప్పట్లు పంపిణీ",
+    "en": "Blankets distributed to elderly and widows in Komarada"
+   },
+   "body": {
+    "te": "కొమరాడ మండలం పాలెం గిరిజన పంచాయతీలో వృద్ధులు, వితంతువులకు శుక్రవారం ఉచితంగా దుప్పట్లు పంపిణీ చేశారు. సర్పంచ్, గ్రామ పెద్దలు కార్యక్రమంలో పాల్గొన్నారు.",
+    "en": "Blankets were distributed free to elderly and widows in Palem Girijana panchayat, Komarada mandal, on Friday. The sarpanch and village elders took part."
+   },
+   "places": [
+    {
+     "mandal_en": "Komarada",
+     "village_en": "Palem",
+     "mandal_te": "కొమరాడ"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-066.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Welfare support for families. Representative photo.",
+     "te": "కుటుంబాలకు సంక్షేమ సహాయం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Oxfam East Africa, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-067",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "పార్వతీపురం రాత్రి వసతి కేంద్రం కేటాయింపుపై వివాదం",
+    "en": "Row over Parvathipuram night shelter allotment"
+   },
+   "body": {
+    "te": "పార్వతీపురంలో నిరాశ్రయుల రాత్రి వసతి కేంద్రం నిర్వహణ కేటాయింపులో మండలి తీర్మానాన్ని పక్కనపెట్టి ఎమ్మెల్యే సిఫార్సుకు ప్రాధాన్యం ఇచ్చారని ఆరోపణలు వస్తున్నాయి. కేంద్రంలో సుమారు 10 మంది మాత్రమే ఉంటున్నా 40 నుంచి 50 మంది ఉన్నట్లు నిధులు తీసుకుంటున్నారన్న విమర్శలు ఉన్నాయి.",
+    "en": "Municipal officials in Parvathipuram are alleged to have set aside a council resolution and given priority to the MLA's recommendation in allotting management of the night shelter for the destitute. Criticism says funds are claimed showing 40 to 50 inmates though only about 10 stay there."
+   },
+   "places": [
+    {
+     "mandal_en": "Parvathipuram",
+     "mandal_te": "పార్వతీపురం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-068",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "jobs"
+   ],
+   "headline": {
+    "te": "సీతానగరంలో భవన నిర్మాణ కార్మికుల కష్టాలు",
+    "en": "Building construction workers in hardship in Seethanagaram"
+   },
+   "body": {
+    "te": "భవన నిర్మాణ కార్మికులకు పని దొరకక కుటుంబాలు వదిలి దూర ప్రాంతాలకు వలస వెళ్తున్నారని సీతానగరంలో జరిగిన సమావేశంలో కార్మిక సంఘం నాయకులు చెప్పారు. సంక్షేమ బోర్డు పేరుకే ఉందని, 50 ఏళ్లు పైబడిన కార్మికులకు పెన్షన్, గృహ రుణాలు మళ్లీ ఇవ్వాలని వారు కోరారు.",
+    "en": "Building construction workers are not getting work and are migrating leaving families, union leaders said at a meeting in Seethanagaram. The welfare board exists only in name; pension for workers above 50 and housing loans must be restored, they demanded."
+   },
+   "places": [
+    {
+     "mandal_en": "Seethanagaram"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-068.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Youth and employment. Representative photo.",
+     "te": "యువత, ఉద్యోగాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Robert Scoble, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-069",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "health"
+   ],
+   "headline": {
+    "te": "సీతంపేట ఆసుపత్రిలో మెరుగైన వైద్య సేవలు",
+    "en": "Improved medical services at Seethampeta area hospital"
+   },
+   "body": {
+    "te": "సీతంపేట ఏరియా ఆసుపత్రిలో రోజువారీ ఓపీ 150 నుంచి 350కి, నెలవారీ ప్రసవాలు 50 నుంచి 150 వరకు పెరిగాయని, నెలకు సుమారు 400 శస్త్రచికిత్సలు జరుగుతున్నాయని నివేదిక చెబుతోంది. డయాలసిస్, కిడ్నీ సంరక్షణ సహా ప్రత్యేక విభాగాల సేవలు అందుబాటులో ఉన్నాయని తెలుస్తోంది.",
+    "en": "Daily outpatients at Seethampeta area hospital have risen from 150 to 350, monthly deliveries from 50 to up to 150, and about 400 surgeries a month are done, a report says. Dialysis, kidney care and other special services are available."
+   },
+   "places": [
+    {
+     "mandal_en": "Seethampeta"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-069.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Healthcare services. Representative photo.",
+     "te": "వైద్య సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Intel Free Press, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-070",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "jobs"
+   ],
+   "headline": {
+    "te": "పీఆర్‌సీ, పాత పెన్షన్ కోసం ఉపాధ్యాయ సంఘాల డిమాండ్లు",
+    "en": "Teachers demand PRC and old pension restoration"
+   },
+   "body": {
+    "te": "12వ పీఆర్‌సీ వెంటనే అమలు చేయాలని, కనీస వేతనం, మధ్యంతర భృతి, పాత పెన్షన్ పథకం పునరుద్ధరణ కోరుతూ రామభద్రపురంలో ఉపాధ్యాయ సంఘాలు డిమాండ్ చేశాయి. పెండింగ్ బిల్లులు, డీఏ బకాయిలు విడుదల చేయాలని, డిమాండ్లు నెరవేరకపోతే ఆందోళన చేస్తామని వారు హెచ్చరించారు.",
+    "en": "Teachers' unions at Ramabhadrapuram demanded immediate implementation of the 12th PRC, minimum wage, interim relief and restoration of the old pension scheme. Pending bills and DA arrears should be released, failing which they warned of agitation."
+   },
+   "places": [
+    {
+     "mandal_en": "Ramabhadrapuram",
+     "mandal_te": "రామభద్రపురం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-070.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Youth and employment. Representative photo.",
+     "te": "యువత, ఉద్యోగాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Acred99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-071",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "jobs"
+   ],
+   "headline": {
+    "te": "జరజాపుపేటలో 11 మంది యువతకు ఉద్యోగాలు",
+    "en": "11 Jarajapupeta youth secure jobs"
+   },
+   "body": {
+    "te": "నెల్లిమర్ల నగర పంచాయతీ పరిధిలోని జరజాపుపేటకు చెందిన 11 మంది యువత ఒకేసారి ఉద్యోగాలు సాధించడం అభినందనీయమని అధికారులు అన్నారు. ఉచిత శిక్షణ ఇచ్చిన సంస్థను అభినందించారు; యువత ఉద్యోగ సాధనపై దృష్టి పెట్టాలని చైర్మన్ సూచించారు.",
+    "en": "It is commendable that 11 youth of Jarajapupeta in Nellimarla nagar panchayat secured jobs at once, officials said. The society that gave free training was congratulated; youth should focus on securing jobs, the chairman advised."
+   },
+   "places": [
+    {
+     "mandal_en": "Nellimarla",
+     "village_en": "Jarajapupeta",
+     "mandal_te": "నెల్లిమర్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-071.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Youth and employment. Representative photo.",
+     "te": "యువత, ఉద్యోగాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Alison wood, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-072",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "welfare"
+   ],
+   "headline": {
+    "te": "వాసవి వనిత క్లబ్ 365 రోజుల సేవా కార్యక్రమాలు",
+    "en": "Vasavi Vanitha Club launches 365 days of service programmes"
+   },
+   "body": {
+    "te": "శృంగవరపుకోట మండలంలో వాసవి వనిత క్లబ్ నూతన సంవత్సరం నుంచి 365 రోజుల సేవా కార్యక్రమాలు ప్రారంభించింది; మొదట పేద మహిళలకు చీరలు పంపిణీ చేశారు. ఆరోగ్యం, విద్యపై దృష్టి పెట్టి ప్రతిరోజూ ఏదో ఒక ప్రాంతంలో సేవా కార్యక్రమం చేయాలని క్లబ్ లక్ష్యంగా పెట్టుకుంది.",
+    "en": "The Vasavi Vanitha Club in Srungavarapukota mandal launched 365 days of service programmes from the New Year, beginning with saree distribution to poor women. The club aims to hold a service programme every day, focusing on health and education."
+   },
+   "places": [
+    {
+     "mandal_en": "Srungavarapukota",
+     "mandal_te": "శృంగవరపుకోట"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-073",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "civic-works"
+   ],
+   "headline": {
+    "te": "పుట్టినరోజులు, పెళ్లిళ్లకు మొక్క నాటి కాపాడండి",
+    "en": "Plant a sapling on birthdays and weddings and protect it"
+   },
+   "body": {
+    "te": "విజయనగరం 45వ డివిజన్‌లో నూతన సంవత్సరం సందర్భంగా మొక్కలు నాటి, పుట్టినరోజులు, పెళ్లిళ్ల వంటి ప్రత్యేక రోజుల్లో మొక్క నాటి ఏడాది పాటు కాపాడాలని నిర్వాహకులు పిలుపునిచ్చారు. జీవరాశుల మనుగడ కోసం అందరూ మొక్కలు నాటాలని వారు అన్నారు.",
+    "en": "Saplings were planted in Vizianagaram's 45th division for the New Year, with an appeal to plant a sapling on special days like birthdays and weddings and protect it for a year. Everyone should plant saplings for the survival of living beings, organisers said."
+   }
+  },
+  {
+   "id": "2027-01-02-074",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "health"
+   ],
+   "headline": {
+    "te": "విజయనగరంలో రక్తదాన శిబిరానికి స్పందన",
+    "en": "Response to blood donation camp in Vizianagaram"
+   },
+   "body": {
+    "te": "విజయనగరంలో రోటరీ బ్లడ్ బ్యాంకులో రక్తదాన శిబిరం జరిగింది; రక్తదానం, అవయవదానంపై గ్రామాల్లో విస్తృత అవగాహన కార్యక్రమాలు చేయాలని వక్తలు సూచించారు. రక్తదానం ప్రాణాలు కాపాడుతుందని, యువత ముందుకు రావాలని వారు అన్నారు.",
+    "en": "A blood donation camp was held at the Rotary blood bank in Vizianagaram; speakers suggested extensive awareness programmes in villages on blood and organ donation. Blood donation saves lives and youth should come forward, they said."
+   },
+   "image": {
+    "file": "images/2027-01-02-074.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Healthcare services. Representative photo.",
+     "te": "వైద్య సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Stephen Witherden, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-075",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "ఒత్తిడి లేకుండా పరీక్షలకు సిద్ధం కావాలి: పదో తరగతి విద్యార్థులకు సూచన",
+    "en": "Prepare for exams without pressure, Class 10 students advised in Vepada"
+   },
+   "body": {
+    "te": "వేపాడ మండలంలో పదో తరగతి విద్యార్థులు ఒత్తిడి లేకుండా ప్రణాళికతో పరీక్షలకు సిద్ధం కావాలని మండల విద్యాధికారులు సూచించారు. సంక్రాంతి సెలవుల్లో ఇంట్లో కూడా ప్రణాళిక ప్రకారం చదవాలని, స్లిప్ టెస్టులు, చదువు గంటలు పాటించాలని వారు చెప్పారు.",
+    "en": "Class 10 students in Vepada mandal should prepare for examinations without pressure and with proper planning, mandal education officers advised. Students should study as per plan at home during Sankranti holidays and follow slip tests and study hours."
+   },
+   "places": [
+    {
+     "mandal_en": "Vepada",
+     "mandal_te": "వేపాడ"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-076",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "health"
+   ],
+   "headline": {
+    "te": "బొబ్బిలి కంటి ఆసుపత్రిని ఆరోగ్యశ్రీలో చేర్చాలని కోరిక",
+    "en": "Request to include Bobbili eye hospital in Aarogyasri"
+   },
+   "body": {
+    "te": "బొబ్బిలి పట్టణంలోని కంటి ఆసుపత్రి ఆధునిక కంటి చికిత్స సేవలు అందిస్తోందని, పేదలకు ఉత్తమ చికిత్స అందించేందుకు 2027లో దీన్ని ఆరోగ్యశ్రీలో చేర్చాలని కోరారు. ఆసుపత్రి బొబ్బిలికి గర్వకారణమని వక్తలు అన్నారు.",
+    "en": "The eye hospital in Bobbili town is providing modern eye treatment services, and it should be included in Aarogyasri in 2027 to provide best treatment to the poor, speakers requested. The hospital is a pride for Bobbili, they said."
+   },
+   "places": [
+    {
+     "mandal_en": "Bobbili",
+     "mandal_te": "బొబ్బిలి"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-076.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Healthcare services. Representative photo.",
+     "te": "వైద్య సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sumita Roy Dutta, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-077",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "education"
+   ],
+   "headline": {
+    "te": "సరసిపురం పాఠశాలకు రూ.20 వేల మెగాఫోన్ వితరణ",
+    "en": "Mega phone worth Rs 20,000 donated to Sarasipuram school"
+   },
+   "body": {
+    "te": "వీరఘట్టం మండలం సరసిపురం మోడల్ ప్రాథమిక పాఠశాలకు సర్పంచ్, ఎంపీటీసీ, గ్రామ పెద్దలు సుమారు రూ.20 వేల విలువైన మెగాఫోన్ వితరణ చేశారు. పాఠశాల ప్రారంభ దశలో దీన్ని వాడాలని వారు సూచించారు.",
+    "en": "The sarpanch, MPTC and village elders donated a mega phone worth about Rs 20,000 to Sarasipuram model primary school in Veeraghattam mandal. They suggested it be used in the school's initial stage."
+   },
+   "places": [
+    {
+     "mandal_en": "Veeraghattam",
+     "village_en": "Sarasipuram",
+     "mandal_te": "వీరఘట్టం"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-078",
+   "category": "safety",
+   "section": "state",
+   "tags": [
+    "road-safety",
+    "accidents"
+   ],
+   "headline": {
+    "en": "At least 14 dead in three New Year road crashes; seven burnt alive near Somandepalli",
+    "te": "కొత్త సంవత్సర రోడ్డు ప్రమాదాల్లో కనీసం 14 మంది మృతి; సోమందేపల్లి సమీపంలో ఏడుగురు సజీవ దహనం"
+   },
+   "body": {
+    "en": "At least 14 people died in three road accidents on New Year's Day. Near Somandepalli in Sri Sathya Sai district, a container truck whose tyre burst crossed the divider on the highway and hit two cars and a two-wheeler; seven people returning from Sabarimala were burnt alive in one car. Four students died when their car hit a tractor near Brahmanakotur in the Nandyal area, and three women died in a car crash in Tirupati district. The Chief Minister expressed shock, sought details and directed preventive measures, a day after a road-safety target for 2027 was announced.",
+    "te": "కొత్త సంవత్సరం రోజున మూడు రోడ్డు ప్రమాదాల్లో కనీసం 14 మంది మరణించారు. శ్రీ సత్యసాయి జిల్లా సోమందేపల్లి సమీపంలో టైరు పేలిన కంటైనర్ లారీ రహదారి డివైడర్ దాటి రెండు కార్లు, ఒక ద్విచక్ర వాహనాన్ని ఢీకొట్టింది; శబరిమల నుంచి తిరిగి వస్తున్న ఏడుగురు ఒక కారులో సజీవ దహనమయ్యారు. నంద్యాల ప్రాంతంలో బ్రహ్మణకోటూరు సమీపంలో కారు ట్రాక్టర్‌ను ఢీకొట్టడంతో నలుగురు విద్యార్థులు, తిరుపతి జిల్లాలో కారు ప్రమాదంలో ముగ్గురు మహిళలు మరణించారు. 2027 కోసం రోడ్డు భద్రతా లక్ష్యం ప్రకటించిన మరుసటి రోజే ఈ ప్రమాదాలు జరగడంతో ముఖ్యమంత్రి దిగ్భ్రాంతి వ్యక్తం చేసి, వివరాలు తెలుసుకుని నివారణ చర్యలు ఆదేశించారు."
+   }
+  },
+  {
+   "id": "2027-01-02-079",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "crop-insurance",
+    "farmers"
+   ],
+   "headline": {
+    "en": "Rs 3,000 crore plan to clear crop insurance dues; rabi enrolment open, helplines given",
+    "te": "పంట బీమా బకాయిల చెల్లింపునకు రూ.3,000 కోట్ల ప్రణాళిక; రబీ నమోదు కొనసాగుతోంది, హెల్ప్‌లైన్లు ఇవి"
+   },
+   "body": {
+    "en": "The state government has drawn up a Rs 3,000 crore plan, approved by the Centre, to clear crop insurance premium subsidy dues pending since 2022-23 in phases: Rs 500 crore in 2026-27, Rs 1,000 crore in 2027-28 and Rs 1,500 crore in 2028-29, with Rs 250 crore released in advance for the current season. For rabi 2026-27, 4.81 lakh applications from 1.85 lakh farmers covering 7.16 lakh acres have been received so far, and eligible farmers were urged to enrol. Helplines: 1800-180-1551, 155251 and 14447.",
+    "te": "2022-23 నుంచి పెండింగ్‌లో ఉన్న పంట బీమా ప్రీమియం సబ్సిడీ బకాయిలను దశలవారీగా చెల్లించేందుకు కేంద్రం ఆమోదంతో రూ.3,000 కోట్ల ప్రణాళికను రాష్ట్ర ప్రభుత్వం రూపొందించింది: 2026-27లో రూ.500 కోట్లు, 2027-28లో రూ.1,000 కోట్లు, 2028-29లో రూ.1,500 కోట్లు; ప్రస్తుత సీజన్ కోసం రూ.250 కోట్లు ముందస్తుగా విడుదల చేశారు. రబీ 2026-27 కోసం ఇప్పటివరకు 1.85 లక్షల మంది రైతుల నుంచి 7.16 లక్షల ఎకరాలకు 4.81 లక్షల దరఖాస్తులు వచ్చాయి, అర్హులైన రైతులు నమోదు చేసుకోవాలని కోరారు. హెల్ప్‌లైన్లు: 1800-180-1551, 155251, 14447."
+   },
+   "image": {
+    "file": "images/2027-01-02-079.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Farmers in a field. Representative photo.",
+     "te": "పొలంలో రైతులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-080",
+   "category": "health",
+   "section": "state",
+   "tags": [
+    "health",
+    "infant-mortality"
+   ],
+   "headline": {
+    "en": "Health department gets Rs 150 crore Centre incentive; 28 newborn units planned",
+    "te": "ఆరోగ్య శాఖకు కేంద్రం రూ.150 కోట్ల ప్రోత్సాహకం; 28 నవజాత శిశు విభాగాలు ఏర్పాటు"
+   },
+   "body": {
+    "en": "The state health department has received a Rs 150 crore incentive from the Centre for better performance, including Rs 95 crore under the National Health Mission for 2026-27. Of this, Rs 48.80 crore is for reducing infant mortality from 19 per 1,000 live births in 2023 to 18 in 2024, and Rs 46.20 crore for hospital quality standards, where the state stood second in the country. The funds will help set up 28 newborn stabilisation units, the Health Minister said.",
+    "te": "మెరుగైన పనితీరుకు రాష్ట్ర ఆరోగ్య శాఖకు కేంద్రం నుంచి రూ.150 కోట్ల ప్రోత్సాహకం లభించింది, ఇందులో 2026-27 కోసం జాతీయ ఆరోగ్య మిషన్ కింద రూ.95 కోట్లు ఉన్నాయి. శిశు మరణాల రేటు 2023లో వెయ్యి జననాలకు 19 నుంచి 2024లో 18కి తగ్గినందుకు రూ.48.80 కోట్లు, ఆసుపత్రి నాణ్యతా ప్రమాణాల్లో రాష్ట్రం దేశంలో రెండో స్థానంలో నిలిచినందుకు రూ.46.20 కోట్లు ఇందులో ఉన్నాయి. ఈ నిధులతో 28 నవజాత శిశు స్థిరీకరణ విభాగాలు ఏర్పాటు చేస్తారని ఆరోగ్య మంత్రి తెలిపారు."
+   },
+   "image": {
+    "file": "images/2027-01-02-080.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Medical services. Representative photo.",
+     "te": "వైద్య సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sumita Roy Dutta, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-081",
+   "category": "safety",
+   "section": "state",
+   "tags": [
+    "corruption",
+    "acb"
+   ],
+   "headline": {
+    "en": "161 corruption cases in 2026, up 40 percent; revenue department tops the list",
+    "te": "2026లో 161 అవినీతి కేసులు, 40 శాతం పెరుగుదల; రెవెన్యూ శాఖ అగ్రస్థానంలో"
+   },
+   "body": {
+    "en": "The Anti-Corruption Bureau registered 161 cases against officials in 2026, about 40 percent more than the previous year, and detected disproportionate assets worth Rs 54.18 crore, its annual report says. The revenue department accounted for the most cases, followed by municipal and police departments. Reports differ on how many people were trapped or arrested, and the bureau says its 2027 focus will be transparency and use of technology including AI.",
+    "te": "2026లో అధికారులపై అవినీతి నిరోధక శాఖ 161 కేసులు నమోదు చేసింది, ఇది గత ఏడాది కంటే సుమారు 40 శాతం ఎక్కువ, రూ.54.18 కోట్ల అక్రమ ఆస్తులను గుర్తించినట్లు వార్షిక నివేదిక తెలిపింది. రెవెన్యూ శాఖలో అత్యధిక కేసులు నమోదయ్యాయి, తర్వాత పురపాలక, పోలీసు శాఖలు ఉన్నాయి. ఎంతమంది పట్టుబడ్డారనే దానిపై నివేదికలు భిన్నంగా ఉన్నాయి; 2027లో పారదర్శకత, ఏఐ సహా సాంకేతికత వినియోగంపై దృష్టి పెడతామని శాఖ తెలిపింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-081.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Indian rupee banknotes held in a hand. Representative photo.",
+     "te": "చేతిలో రూపాయి నోట్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Dennis Cortés, CC0"
+   }
+  },
+  {
+   "id": "2027-01-02-082",
+   "category": "civic-works",
+   "section": "state",
+   "tags": [
+    "land-records",
+    "re-survey"
+   ],
+   "headline": {
+    "en": "Land re-survey problems to be resolved by July; tahsildars to meet public every afternoon",
+    "te": "భూమి రీ-సర్వే సమస్యలు జులై నాటికి పరిష్కారం; తహసీల్దార్లు ప్రతిరోజూ మధ్యాహ్నం ప్రజలకు అందుబాటులో"
+   },
+   "body": {
+    "en": "All land re-survey problems in the state will be resolved by July this year and problem-free land records given to people, the Revenue Minister said. Errors in about 10,000 villages have been corrected so far, and correction work is being speeded up in 65 of 113 villages where errors were extensive. Tahsildars must now be available in their offices in the afternoon for the public, and strict action was warned against officials negligent in e-KYC and other duties.",
+    "te": "రాష్ట్రంలో భూమి రీ-సర్వే సమస్యలన్నీ ఈ ఏడాది జులై నాటికి పరిష్కరించి, సమస్యలు లేని భూమి రికార్డులు ప్రజలకు ఇస్తామని రెవెన్యూ మంత్రి తెలిపారు. ఇప్పటివరకు సుమారు 10,000 గ్రామాల్లో లోపాలు సరిదిద్దారు, లోపాలు ఎక్కువగా ఉన్న 113 గ్రామాల్లో 65 గ్రామాల్లో సవరణ పనులు వేగవంతం చేస్తున్నారు. తహసీల్దార్లు ఇకపై మధ్యాహ్నం కార్యాలయాల్లో ప్రజలకు అందుబాటులో ఉండాలి, ఈ-కేవైసీ తదితర విధుల్లో నిర్లక్ష్యం వహించే అధికారులపై కఠిన చర్యలు తీసుకుంటామని హెచ్చరించారు."
+   },
+   "image": {
+    "file": "images/2027-01-02-082.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Government land. Representative photo.",
+     "te": "ప్రభుత్వ భూమి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-083",
+   "category": "jobs",
+   "section": "state",
+   "tags": [
+    "promotions",
+    "secretariat-staff"
+   ],
+   "headline": {
+    "en": "Promotion path opened for Swarna Gram and Swarna Ward staff",
+    "te": "స్వర్ణ గ్రామ, స్వర్ణ వార్డు సిబ్బందికి పదోన్నతుల మార్గం"
+   },
+   "body": {
+    "en": "Welfare and education assistants in Swarna Gram and Swarna Ward secretariats can now be promoted or transferred to Junior Assistant and Hostel Welfare Officer Grade-3 posts in departments including social, tribal, BC, women and child and minority welfare, school education and panchayat raj. The posts carry a pay scale of Rs 25,220 to Rs 80,190 and will be filled subject to vacancies, qualifications, seniority and service rules, government orders say.",
+    "te": "స్వర్ణ గ్రామ, స్వర్ణ వార్డు సచివాలయాల్లోని సంక్షేమ, విద్యా సహాయకులు ఇకపై సాంఘిక, గిరిజన, బీసీ, మహిళా శిశు, మైనారిటీ సంక్షేమం, పాఠశాల విద్య, పంచాయతీ రాజ్ తదితర శాఖల్లో జూనియర్ అసిస్టెంట్, హాస్టల్ వెల్ఫేర్ ఆఫీసర్ గ్రేడ్-3 పోస్టులకు పదోన్నతి లేదా బదిలీ పొందవచ్చు. ఈ పోస్టుల వేతన శ్రేణి రూ.25,220 నుంచి రూ.80,190 వరకు ఉంటుంది, ఖాళీలు, అర్హతలు, సీనియారిటీ, సర్వీసు నిబంధనలకు లోబడి భర్తీ చేస్తారని ప్రభుత్వ ఉత్తర్వులు తెలిపాయి."
+   },
+   "image": {
+    "file": "images/2027-01-02-083.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Village administration staff. Representative photo.",
+     "te": "గ్రామ పరిపాలన సిబ్బంది. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-084",
+   "category": "jobs",
+   "section": "state",
+   "tags": [
+    "pension",
+    "employees"
+   ],
+   "headline": {
+    "en": "Deadline to switch to old pension scheme extended to January 15",
+    "te": "పాత పింఛను విధానానికి మారే గడువు జనవరి 15 వరకు పొడిగింపు"
+   },
+   "body": {
+    "en": "The one-time option for contributory pension scheme employees to switch to the Old Pension Scheme has been extended to January 15. The earlier deadline was December 31, and difficulties in uploading records were cited for the extension. Eligible employees, retirees and family pensioners can apply through the portal, which one report says will be available from January 7.",
+    "te": "కంట్రిబ్యూటరీ పింఛను విధానంలోని ఉద్యోగులు పాత పింఛను విధానానికి మారే ఒకసారి అవకాశాన్ని జనవరి 15 వరకు పొడిగించారు. మునుపటి గడువు డిసెంబర్ 31, రికార్డులు అప్‌లోడ్ చేయడంలో ఇబ్బందుల వల్ల పొడిగించినట్లు తెలిపారు. అర్హులైన ఉద్యోగులు, పదవీ విరమణ చేసినవారు, కుటుంబ పింఛనుదారులు పోర్టల్ ద్వారా దరఖాస్తు చేసుకోవచ్చు, పోర్టల్ జనవరి 7 నుంచి అందుబాటులో ఉంటుందని ఒక నివేదిక తెలిపింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-084.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A pension beneficiary. Representative photo.",
+     "te": "పింఛను లబ్ధిదారు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jahnvi Verma, Pexels"
+   }
+  },
+  {
+   "id": "2027-01-02-085",
+   "category": "civic-works",
+   "section": "state",
+   "tags": [
+    "panchayats",
+    "awards"
+   ],
+   "headline": {
+    "en": "Four AP panchayats win national awards, to get Rs 3.50 crore in incentives",
+    "te": "నాలుగు ఏపీ పంచాయతీలకు జాతీయ అవార్డులు, రూ.3.50 కోట్ల ప్రోత్సాహకాలు"
+   },
+   "body": {
+    "en": "Four gram panchayats in Andhra Pradesh have won national panchayat awards for 2026 and will receive Rs 3.50 crore in incentives for development works. The winning panchayats are Boravanipeta in Srikakulam district, Navara Gudem in Krishna district, Saranabandi in Sri Sathya Sai district and Nainaru in Chittoor district. The Chief Minister called the awards recognition of the panchayats' progress.",
+    "te": "ఆంధ్రప్రదేశ్‌లోని నాలుగు గ్రామ పంచాయతీలు 2026 జాతీయ పంచాయతీ అవార్డులు గెలుచుకున్నాయి, అభివృద్ధి పనుల కోసం రూ.3.50 కోట్ల ప్రోత్సాహకాలు పొందుతాయి. శ్రీకాకుళం జిల్లా బొరవానిపేట, కృష్ణా జిల్లా నవర గూడెం, శ్రీ సత్యసాయి జిల్లా శరణబండి, చిత్తూరు జిల్లా నైనారు పంచాయతీలు విజేతలు. ఈ అవార్డులు పంచాయతీల పురోగతికి గుర్తింపు అని ముఖ్యమంత్రి తెలిపారు."
+   },
+   "image": {
+    "file": "images/2027-01-02-085.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A village school campus. Representative photo.",
+     "te": "గ్రామ పాఠశాల ప్రాంగణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-086",
+   "category": "weather",
+   "section": "national",
+   "tags": [
+    "avalanche",
+    "snow",
+    "rescue"
+   ],
+   "headline": {
+    "en": "Gurez avalanche toll rises to 72, 10 still missing; inquiry into delayed protective barriers",
+    "te": "గురేజ్ మంచు చరియ మృతుల సంఖ్య 72కి పెరిగింది, 10 మంది గల్లంతు; రక్షణ గోడల ఆలస్యంపై విచారణ"
+   },
+   "body": {
+    "en": "The death toll from avalanches in the Gurez area of Jammu and Kashmir has risen to 72, with 10 people still missing; 47 bodies were recovered in GG Sheikh village and 13 more in another village, while rescue and relief operations continued and avalanche warnings were issued for 12 more districts. The Jammu and Kashmir government has ordered a seven-day inquiry into the alleged delay in forest clearance for protective avalanche barriers at GG Sheikh village, for which an application was submitted in October.",
+    "te": "జమ్మూ కశ్మీర్‌లోని గురేజ్ ప్రాంతంలో మంచు చరియల వల్ల మరణించినవారి సంఖ్య 72కి పెరిగింది, 10 మంది ఇంకా గల్లంతయ్యారు; జీజీ షేక్ గ్రామంలో 47 మృతదేహాలు, మరో గ్రామంలో 13 మృతదేహాలు వెలికితీశారు, సహాయక చర్యలు కొనసాగుతున్నాయి, మరో 12 జిల్లాలకు మంచు చరియల హెచ్చరికలు జారీ చేశారు. జీజీ షేక్ గ్రామంలో రక్షణ మంచు గోడల కోసం అటవీ అనుమతి ఆలస్యమైందనే ఆరోపణలపై ఏడు రోజుల విచారణకు జమ్మూ కశ్మీర్ ప్రభుత్వం ఆదేశించింది, ఈ అనుమతి కోసం అక్టోబర్‌లోనే దరఖాస్తు చేశారు."
+   }
+  },
+  {
+   "id": "2027-01-02-087",
+   "category": "other",
+   "section": "national",
+   "tags": [
+    "currency",
+    "rbi"
+   ],
+   "headline": {
+    "en": "Rs 10, Rs 20 and Rs 100 notes to get stronger security features; old notes stay valid",
+    "te": "రూ.10, రూ.20, రూ.100 నోట్లకు మరింత బలమైన భద్రతా లక్షణాలు; పాత నోట్లు చెల్లుబాటులోనే ఉంటాయి"
+   },
+   "body": {
+    "en": "The Reserve Bank will issue Rs 10, Rs 20 and Rs 100 notes with enhanced security features and no change in design or colour. The Rs 10 and Rs 20 notes will have a clearer watermark and fluorescent security fibres, while the Rs 100 note will get a transparent protective coating against dirt and moisture to make it last longer. Existing notes will continue to be legal tender and need not be exchanged.",
+    "te": "డిజైన్, రంగు మార్చకుండా మెరుగైన భద్రతా లక్షణాలతో రూ.10, రూ.20, రూ.100 నోట్లను రిజర్వ్ బ్యాంక్ జారీ చేయనుంది. రూ.10, రూ.20 నోట్లపై స్పష్టమైన వాటర్‌మార్క్, ఫ్లోరోసెంట్ భద్రతా పీచులు ఉంటాయి, రూ.100 నోటుపై మురికి, తేమ నుంచి రక్షణ కోసం పారదర్శక పూత వేస్తారు, దీనివల్ల నోటు ఎక్కువ కాలం మన్నుతుంది. ప్రస్తుత నోట్లు చట్టబద్ధంగా చెల్లుబాటులోనే ఉంటాయి, మార్చుకోవాల్సిన అవసరం లేదు."
+   },
+   "image": {
+    "file": "images/2027-01-02-087.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Indian rupee banknotes held in a hand. Representative photo.",
+     "te": "చేతిలో రూపాయి నోట్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sourabh Jatav, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2027-01-02-088",
+   "category": "transport",
+   "section": "national",
+   "tags": [
+    "railways",
+    "tickets"
+   ],
+   "headline": {
+    "en": "New railway reservation system by May 15; 1.5 lakh tickets a minute, berth choice promised",
+    "te": "మే 15 నాటికి కొత్త రైల్వే రిజర్వేషన్ విధానం; నిమిషానికి 1.5 లక్షల టిక్కెట్లు, బెర్త్ ఎంపిక అవకాశం"
+   },
+   "body": {
+    "en": "Indian Railways will replace its 40-year-old passenger reservation system with a completely new system by May 15, the Railway Minister said. Ticket booking capacity will rise from 25,000 to 1.5 lakh tickets a minute, and passengers will get the opportunity to choose berths of their liking. New Amrit Bharat trains are also being introduced in January, one report said.",
+    "te": "40 ఏళ్ల నాటి ప్రయాణికుల రిజర్వేషన్ విధానాన్ని మే 15 నాటికి పూర్తిగా కొత్త విధానంతో మార్చనున్నట్లు రైల్వే మంత్రి తెలిపారు. టిక్కెట్ల బుకింగ్ సామర్థ్యం నిమిషానికి 25,000 నుంచి 1.5 లక్షలకు పెరుగుతుంది, ప్రయాణికులు తమకు నచ్చిన బెర్త్‌ను ఎంచుకునే అవకాశం కూడా ఉంటుంది. జనవరిలో కొత్త అమృత్ భారత్ రైళ్లు కూడా ప్రవేశపెడుతున్నారని ఒక నివేదిక తెలిపింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-088.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A train at a station. Representative photo.",
+     "te": "స్టేషన్‌లో రైలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-089",
+   "category": "transport",
+   "section": "national",
+   "tags": [
+    "railways",
+    "penalties"
+   ],
+   "headline": {
+    "en": "Stealing railway linen or damaging seats now punishable under amended law",
+    "te": "రైల్వే దుప్పట్లు దొంగిలించినా, సీట్లు ధ్వంసం చేసినా సవరించిన చట్టం కింద శిక్ష"
+   },
+   "body": {
+    "en": "Railway authorities can now impose penalties for offences such as stone-pelting at trains, stealing linen and deliberately damaging seats and berths, after the Railway Amendment Act came into force with presidential assent. The law also provides a framework for high-speed railway systems, empowers the Railway Protection Force to investigate specified offences, and brings malicious wrecking of trains under the national investigation agency law. A railway employees' federation has opposed the amendment, calling it a route to privatisation and demanding its withdrawal.",
+    "te": "రాష్ట్రపతి ఆమోదంతో రైల్వే సవరణ చట్టం అమల్లోకి వచ్చిన తర్వాత, రైళ్లపై రాళ్లు విసరడం, దుప్పట్లు దొంగిలించడం, సీట్లు, బెర్త్‌లను ఉద్దేశపూర్వకంగా ధ్వంసం చేయడం వంటి నేరాలకు రైల్వే అధికారులు ఇకపై జరిమానాలు విధించవచ్చు. అధిక వేగ రైల్వే వ్యవస్థల కోసం చట్టంలో నిబంధనలు ఉన్నాయి, కొన్ని నేరాలను దర్యాప్తు చేసే అధికారం రైల్వే రక్షణ దళానికి ఇచ్చారు, రైళ్లను ఉద్దేశపూర్వకంగా ధ్వంసం చేయడాన్ని జాతీయ దర్యాప్తు సంస్థ చట్టం పరిధిలోకి తెచ్చారు. ఈ సవరణ ప్రైవేటీకరణకు దారితీస్తుందని రైల్వే ఉద్యోగుల సమాఖ్య వ్యతిరేకించి, ఉపసంహరించుకోవాలని డిమాండ్ చేసింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-089.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Railway tracks and a train. Representative photo.",
+     "te": "రైల్వే పట్టాలు, రైలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-090",
+   "category": "education",
+   "section": "national",
+   "tags": [
+    "students",
+    "exams"
+   ],
+   "headline": {
+    "en": "Pariksha Pe Charcha registrations open till January 23 for students, parents, teachers",
+    "te": "విద్యార్థులు, తల్లిదండ్రులు, ఉపాధ్యాయుల కోసం పరీక్షా పే చర్చా నమోదులు జనవరి 23 వరకు"
+   },
+   "body": {
+    "en": "Online registrations have opened for the 10th edition of Pariksha Pe Charcha 2027, with students up to class 12, parents and teachers eligible to apply until January 23. Registrations are through a multiple-choice question competition on the MyGov portal, the education ministry said.",
+    "te": "పరీక్షా పే చర్చా 2027 పదో ఎడిషన్ కోసం ఆన్‌లైన్ నమోదులు ప్రారంభమయ్యాయి, 12వ తరగతి వరకు విద్యార్థులు, తల్లిదండ్రులు, ఉపాధ్యాయులు జనవరి 23 వరకు దరఖాస్తు చేసుకోవచ్చు. మైగవ్ పోర్టల్‌లో బహుళైచ్ఛిక ప్రశ్నల పోటీ ద్వారా నమోదులు జరుగుతాయని విద్యా మంత్రిత్వ శాఖ తెలిపింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-090.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students preparing for examinations. Representative photo.",
+     "te": "పరీక్షలకు సిద్ధమవుతున్న విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Alison wood, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-091",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "insurance",
+    "traffic"
+   ],
+   "headline": {
+    "en": "Motor insurance premium may rise with traffic violations, fall for clean record",
+    "te": "ట్రాఫిక్ ఉల్లంఘనలతో మోటారు బీమా ప్రీమియం పెరగవచ్చు, ఉల్లంఘనలు లేకపోతే తగ్గవచ్చు"
+   },
+   "body": {
+    "en": "The Centre has proposed linking third-party motor insurance premiums to traffic violations in draft rules. One to five violations in a year would add 1 percent to the premium and more than five would add 2 percent, while drivers with no violations would get a 1 to 2 percent discount. The draft applies to two-wheelers and cars.",
+    "te": "ట్రాఫిక్ ఉల్లంఘనలకు థర్డ్ పార్టీ మోటారు బీమా ప్రీమియంను అనుసంధానించాలని కేంద్రం ముసాయిదా నిబంధనల్లో ప్రతిపాదించింది. ఏడాదిలో ఒకటి నుంచి ఐదు ఉల్లంఘనలకు ప్రీమియంపై 1 శాతం, ఐదుకు మించితే 2 శాతం అదనంగా వసూలు చేస్తారు, ఉల్లంఘనలు లేనివారికి 1 నుంచి 2 శాతం రాయితీ ఇస్తారు. ఈ ముసాయిదా ద్విచక్ర వాహనాలు, కార్లకు వర్తిస్తుంది."
+   },
+   "image": {
+    "file": "images/2027-01-02-091.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A road with vehicles. Representative photo.",
+     "te": "వాహనాలతో రహదారి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Trishik Bose, Pexels"
+   }
+  },
+  {
+   "id": "2027-01-02-092",
+   "category": "other",
+   "section": "national",
+   "tags": [
+    "aadhaar",
+    "documents"
+   ],
+   "headline": {
+    "en": "Aadhaar document update deadline extended; free update for old documents",
+    "te": "ఆధార్ పత్రాల నవీకరణ గడువు పొడిగింపు; పాత పత్రాలకు ఉచిత నవీకరణ"
+   },
+   "body": {
+    "en": "The deadline for updating Aadhaar documents has been extended, with the free update facility available through December 31, 2027 for documents older than 10 years, a report said. People whose identity and address documents were issued more than a decade ago can use the facility to keep their Aadhaar details current.",
+    "te": "ఆధార్ పత్రాల నవీకరణ గడువును పొడిగించారు, 10 ఏళ్లకు మించిన పాత పత్రాలకు డిసెంబర్ 31, 2027 వరకు ఉచిత నవీకరణ సదుపాయం ఉంటుందని ఒక నివేదిక తెలిపింది. గుర్తింపు, చిరునామా పత్రాలు దశాబ్దం క్రితం జారీ అయినవారు ఈ సదుపాయంతో తమ ఆధార్ వివరాలను తాజాగా ఉంచుకోవచ్చు."
+   }
+  },
+  {
+   "id": "2027-01-02-093",
+   "category": "other",
+   "section": "national",
+   "tags": [
+    "lpg",
+    "prices"
+   ],
+   "headline": {
+    "en": "Commercial LPG cylinder prices raised by Rs 12 to Rs 20",
+    "te": "వాణిజ్య ఎల్‌పీజీ సిలిండర్ ధరలు రూ.12 నుంచి రూ.20 వరకు పెరిగాయి"
+   },
+   "body": {
+    "en": "Commercial LPG cylinder prices have been raised by Rs 12 to Rs 20, a report said. A 19 kg commercial cylinder now costs about Rs 2,840.50 in Delhi, with prices varying by city. Hotels, eateries and other commercial users will bear the increase.",
+    "te": "వాణిజ్య ఎల్‌పీజీ సిలిండర్ ధరలను రూ.12 నుంచి రూ.20 వరకు పెంచారని ఒక నివేదిక తెలిపింది. 19 కిలోల వాణిజ్య సిలిండర్ ధర ఢిల్లీలో సుమారు రూ.2,840.50గా ఉంది, నగరాన్ని బట్టి ధరలు మారుతాయి. హోటళ్లు, తినుబండారాల దుకాణాలు, ఇతర వాణిజ్య వినియోగదారులపై ఈ పెరుగుదల భారం పడుతుంది."
+   }
+  }
+ ]
+}

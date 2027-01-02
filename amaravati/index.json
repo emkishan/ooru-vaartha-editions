@@ -37,6 +37,12 @@
    "path": "amaravati/2027/2027-01/2027-01-01.json",
    "brief_count": 78,
    "corrected": false
+  },
+  {
+   "date": "2027-01-02",
+   "path": "amaravati/2027/2027-01/2027-01-02.json",
+   "brief_count": 137,
+   "corrected": false
   }
  ],
  "held_dates": []

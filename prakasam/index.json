@@ -37,6 +37,12 @@
    "path": "prakasam/2027/2027-01/2027-01-01.json",
    "brief_count": 98,
    "corrected": false
+  },
+  {
+   "date": "2027-01-02",
+   "path": "prakasam/2027/2027-01/2027-01-02.json",
+   "brief_count": 120,
+   "corrected": false
   }
  ],
  "held_dates": []

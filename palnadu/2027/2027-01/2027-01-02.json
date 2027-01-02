@@ -1,0 +1,1403 @@
+{
+ "schema_version": 1,
+ "locality": "palnadu",
+ "edition_date": "2027-01-02",
+ "published_at": "2027-01-02T06:00:00+05:30",
+ "briefs": [
+  {
+   "id": "2027-01-02-001",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "palnadu-narasaraopet-water-sold"
+   ],
+   "headline": {
+    "te": "నరసరావుపేటలో తాగునీరు అమ్మకం ఆరోపణలు",
+    "en": "Drinking water allegedly sold privately in Narasaraopet; supply cut to once a day"
+   },
+   "body": {
+    "te": "జిల్లా కేంద్రం నరసరావుపేటలో రోజుకు రెండుసార్లు ఇవ్వాల్సిన తాగునీరు ఒకసారికే పరిమితమైందని, మున్సిపల్ గెస్ట్‌హౌస్ వద్ద ట్యాంకుల నుంచి ట్యాంకర్లు నింపి ప్రైవేటు అవసరాలకు నీరు అమ్ముతున్నారని పట్టణవాసులు ఆరోపించారు. శివారు, విలీన ప్రాంతాలకు సరఫరా అందడం లేదని, తాగునీటిని ప్రజా సరఫరాకే వాడేలా చూసి అమ్మేవారిపై చర్య తీసుకోవాలని వారు కోరారు.",
+    "en": "Drinking-water supply in Narasaraopet, which should be twice a day, has been limited to once, and tanker operators allegedly filled tankers from tanks at the municipal guest house and sold water for private needs, residents said. Outskirts and merged areas reportedly get no supply, and townspeople demanded that drinking water be kept for public supply and action taken against those selling it."
+   },
+   "places": [
+    {
+     "mandal_en": "Narasaraopet",
+     "town_en": "Narasaraopet",
+     "mandal_te": "నరసరావుపేట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-001.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Drinking water allegedly sold privately in Narasaraopet; supply cut to once a day. Representative photo.",
+     "te": "నరసరావుపేటలో తాగునీరు అమ్మకం ఆరోపణలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Vershita yadav, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-002",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "palnadu-overloaded-sand-vehicles"
+   ],
+   "headline": {
+    "te": "అధిక బరువుతో ఇసుక వాహనాలు; రోడ్లు దెబ్బతింటున్నాయి",
+    "en": "Overloaded sand vehicles damaging roads on Sattenapalli routes"
+   },
+   "body": {
+    "te": "అనుమతి పరిమితికి మించి ఇసుక తరలించే టిప్పర్లు, లారీలు, ట్రాక్టర్లు రోడ్లను దెబ్బతీస్తూ ఇతర వాహనదారులకు ప్రమాదం కలిగిస్తున్నాయని నివేదిక తెలిపింది. సత్తెనపల్లి–అమరావతి, సత్తెనపల్లి–నరసరావుపేట, అచ్చంపేట–క్రోసూరు మార్గాల్లో ప్రమాదాలు తరచుగా జరుగుతున్నాయని, 15–25 టన్నుల సామర్థ్యం గల రోడ్లపై 40 టన్నులకు పైగా బరువు తరలిస్తున్నారని పేర్కొంది. అధిక బరువు వాహనాలు పట్టుబడితే జరిమానాలు వేస్తున్నామని రవాణా అధికారులు చెప్పారు.",
+    "en": "Tippers, lorries and tractors carrying sand far beyond permitted limits are damaging roads and endangering other road users, with frequent accidents on the Sattenapalli-Amaravati, Sattenapalli-Narasaraopet and Achampet-Krosuru routes, the report said. Loads of over 40 tonnes are being carried on roads of 15 to 25 tonne capacity, it said. Transport officials said they fine overloaded vehicles when caught and warn operators to load only as per rules."
+   },
+   "places": [
+    {
+     "mandal_en": "Sattenapalle",
+     "mandal_te": "సత్తెనపల్లి"
+    },
+    {
+     "mandal_en": "Narasaraopet",
+     "mandal_te": "నరసరావుపేట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-002.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Overloaded sand vehicles damaging roads on Sattenapalli routes. Representative photo.",
+     "te": "అధిక బరువుతో ఇసుక వాహనాలు; రోడ్లు దెబ్బతింటున్నాయి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Ashish Choudhary, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2027-01-02-003",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "palnadu-resurvey-disputes"
+   ],
+   "headline": {
+    "te": "తొలగని రీసర్వే, రెవెన్యూ వివాదాలు",
+    "en": "Land resurvey disputes unresolved in Palnadu; farmers allege official indifference"
+   },
+   "body": {
+    "te": "రెండో దశ రీసర్వే తర్వాత కూడా పల్నాడులో భూ వివాదాలు పరిష్కారం కావడం లేదని భూయజమానులు ఆరోపించారు. గత రెండేళ్లలో జిల్లాలో 100 గ్రామాల్లో రీసర్వే లోపాలు సరిదిద్దామని అధికారులు చెప్పగా, నిషేధిత జాబితా నుంచి భూములు తొలగించేందుకు నరసరావుపేట డివిజన్‌లో ఎక్కువ దరఖాస్తులు వచ్చాయని నివేదిక తెలిపింది. సరిహద్దులు, విస్తీర్ణంలో తేడాలు, దరఖాస్తుల ఆలస్యంపై రైతులు నెలల తరబడి తహసీల్దార్, ఆర్డీఓ కార్యాలయాల చుట్టూ తిరగాల్సి వస్తోందని ఫిర్యాదు చేశారు.",
+    "en": "Land resurvey problems in Palnadu are not being resolved even after the second phase of resurvey, landowners alleged. Officials said resurvey errors were corrected in 100 villages in the district in the last two years, while more petitions to remove lands from the prohibited list came in Narasaraopet division than elsewhere. Farmers complained of boundary and extent mismatches and said correction applications take months, forcing repeated trips to tahsildar and RDO offices."
+   },
+   "district_generic": true
+  },
+  {
+   "id": "2027-01-02-004",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "palnadu-collector-books-greetings"
+   ],
+   "headline": {
+    "te": "కలెక్టర్‌కు పుస్తకాలతో శుభాకాంక్షలు; విద్యార్థులకు ఉచిత పంపిణీ",
+    "en": "Books instead of bouquets for Collector; collected books to go free to students"
+   },
+   "body": {
+    "te": "కలెక్టర్ కృతికా శుక్లాకు నూతన సంవత్సర శుభాకాంక్షలు చెప్పేందుకు శుక్రవారం వచ్చిన అధికారులు, ప్రజాప్రతినిధులు, స్వచ్ఛంద సంస్థలు పూలగుచ్ఛాల బదులు పుస్తకాలు, నిఘంటువులు, పోటీ పరీక్షల పుస్తకాలు, అధ్యయన సామగ్రి అందజేశారు. సేకరించిన పుస్తకాలను ప్రభుత్వ పాఠశాలలు, సంక్షేమ వసతిగృహాలు, గ్రంథాలయాల్లోని పేద, మధ్యతరగతి విద్యార్థులకు ఉచితంగా పంపిణీ చేస్తామని కలెక్టర్ తెలిపారు.",
+    "en": "Officials, public representatives and voluntary organisations who came to greet Collector Kritika Shukla on Friday presented books, dictionaries, competitive-exam books and study material instead of bouquets. The Collector said the collected books would be distributed free to poor and middle-class students in government schools, welfare hostels and libraries."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-004.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Books instead of bouquets for Collector; collected books to go free to students. Representative photo.",
+     "te": "కలెక్టర్‌కు పుస్తకాలతో శుభాకాంక్షలు; విద్యార్థులకు ఉచిత పంపిణీ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "mycurrency.com, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-005",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "palnadu-special-needs-devices"
+   ],
+   "headline": {
+    "te": "ప్రత్యేక అవసరాల పిల్లలకు రూ.40 లక్షల పరికరాలు",
+    "en": "Equipment worth Rs 40 lakh allotted for children with special needs in Palnadu"
+   },
+   "body": {
+    "te": "ప్రత్యేక అవసరాలు గల పిల్లల కోసం జిల్లాకు మొత్తం రూ.40 లక్షల విలువైన పరికరాలు కేటాయించారని, సమగ్ర శిక్ష ద్వారా త్వరలో పంపిణీకి విద్యాశాఖ సిద్ధమవుతోందని నివేదిక తెలిపింది. నవంబరు 16–23 తేదీల్లో నియోజకవర్గాల వారీగా వైద్య శిబిరాలు నిర్వహించి అవసరాలు గుర్తించారు. 12 మంది పిల్లలకు బ్యాటరీ మోటారు ట్రైసైకిళ్లతో పాటు కృత్రిమ అవయవాలు, వీల్‌చైర్లు, వినికిడి పరికరాలు వంటి 34 రకాల పరికరాలు ఇవ్వనున్నారు; గత ఏడాది 407 మందికి ఇవ్వగా ఈసారి 480 మందిని ఎంపిక చేశారు.",
+    "en": "Equipment worth Rs 40 lakh in total has been allotted to the district for children with special needs, and the education department is preparing to distribute it soon under Samagra Shiksha. Medical camps held constituency-wise from November 16 to 23 identified the equipment needed. Battery-operated motorised tricycles for 12 children, artificial limbs, wheelchairs and hearing aids are among 34 types of equipment; 480 children were selected this time against 407 last year."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-005.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Equipment worth Rs 40 lakh allotted for children with special needs in Palnadu. Representative photo.",
+     "te": "ప్రత్యేక అవసరాల పిల్లలకు రూ.40 లక్షల పరికరాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Oxfam East Africa, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-006",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "palnadu-piduguralla-railway-station"
+   ],
+   "headline": {
+    "te": "పిడుగురాళ్ల రైల్వే స్టేషన్‌కు ఆధునిక సౌకర్యాలు",
+    "en": "Piduguralla railway station readied with modern facilities under Rs 30 crore scheme"
+   },
+   "body": {
+    "te": "పిడుగురాళ్ల రైల్వే స్టేషన్ ఆధునిక సౌకర్యాలతో సిద్ధమైందని, అమృత్ భారత్ పథకం ద్వారా కేంద్రం సుమారు రూ.30 కోట్లు మంజూరు చేసిందని నివేదిక తెలిపింది. కొత్త స్టేషన్ భవనం, రెండు ప్లాట్‌ఫారాలపై లిఫ్టు, ప్లాట్‌ఫారం విస్తరణ, పార్కింగ్ షెడ్, స్టేషన్ ముందు సిమెంటు రోడ్డు, ప్రయాణికుల విశ్రాంతి గదులు నిర్మించారు. ఇక్కడి నుంచి రోజూ వేలాది మంది ప్రయాణిస్తున్నారు.",
+    "en": "Piduguralla railway station has been readied with modern facilities, with about Rs 30 crore sanctioned by the Centre through the Amrit Bharat scheme. A new station building, lifts on two platforms, platform expansion, a parking shed, a cement road in front of the station and passenger waiting rooms have been built. Thousands of passengers travel from here daily."
+   },
+   "places": [
+    {
+     "mandal_en": "Piduguralla",
+     "town_en": "Piduguralla",
+     "mandal_te": "పిడుగురాళ్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-006.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Piduguralla railway station readied with modern facilities under Rs 30 crore scheme. Representative photo.",
+     "te": "పిడుగురాళ్ల రైల్వే స్టేషన్‌కు ఆధునిక సౌకర్యాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-007",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "palnadu-class10-100day-burden"
+   ],
+   "headline": {
+    "te": "పదో తరగతి 100 రోజుల కార్యక్రమం విద్యార్థులకు భారం",
+    "en": "Class 10 100-day programme leaves students hungry and tired, report says"
+   },
+   "body": {
+    "te": "ప్రభుత్వ పాఠశాలల్లో పదో తరగతిలో 100 శాతం ఉత్తీర్ణత లక్ష్యంగా అమలు చేస్తున్న 100 రోజుల కార్యక్రమం విద్యార్థులకు భారంగా మారిందని నివేదిక తెలిపింది. ఉదయం 8 నుంచి సాయంత్రం 5 వరకు తరగతులు, పరీక్షలు, స్టడీ అవర్స్‌తో పిల్లలు ఆకలి, అలసటతో ఇబ్బంది పడుతున్నారు; గ్రామీణ పిల్లలు ఉదయం 7కు ఇంటి నుంచి బయలుదేరి రాత్రి 7కు చేరుకుంటున్నారు. జిల్లాలో 297 ప్రభుత్వ ఉన్నత పాఠశాలల్లో 14,893 మంది పదో తరగతి విద్యార్థులు ఉన్నారు; కొన్ని పాఠశాలల్లో ఉపాధ్యాయులు సొంత నిధులతో సాయంత్రం స్నాక్స్ ఇస్తున్నారని డీఈఓ తెలిపారు.",
+    "en": "The 100-day programme in government schools targeting 100 percent pass in Class 10 is becoming a burden on students, the report said. Classes, exams and study hours from 8 a.m. to 5 p.m. leave children hungry and tired, and rural children leave home at 7 a.m. and return at 7 p.m. The district has 297 government high schools with 14,893 Class 10 students, and teachers in some schools provide evening snacks with their own funds, the DEO said."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-007.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Class 10 100-day programme leaves students hungry and tired, report says. Representative photo.",
+     "te": "పదో తరగతి 100 రోజుల కార్యక్రమం విద్యార్థులకు భారం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-008",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "palnadu-drought-relief-demand"
+   ],
+   "headline": {
+    "te": "కరువు సహాయక చర్యలు వెంటనే చేపట్టాలి",
+    "en": "Drought relief, pensions for all eligible demanded in Sattenapalli meeting"
+   },
+   "body": {
+    "te": "కరువు మండలాలు ప్రకటించినా సహాయక చర్యలు తీసుకోలేదని, ప్రభుత్వం వెంటనే కరువు సహాయం అమలు చేసి అర్హులందరికీ పింఛన్లు ఇవ్వాలని వ్యవసాయ కార్మిక సంఘం నాయకులు సత్తెనపల్లిలో శుక్రవారం జరిగిన సమావేశంలో డిమాండ్ చేశారు. రేషన్ దుకాణాల ద్వారా 14 రకాల నిత్యావసరాలు తక్కువ ధరకు, 200 రోజుల ఉపాధి హామీ పని, పశుపోషణకు సహాయం కావాలని కోరారు. జిల్లా వ్యాప్తంగా కరువు ఉందని, ప్రతి కుటుంబానికి ఆర్థిక సహాయం, పంట, డ్వాక్రా రుణాల మాఫీ డిమాండ్ చేశారు.",
+    "en": "Agricultural labour union leaders demanded at a Friday meeting in Sattenapalli that the government immediately implement drought relief and give pensions to all eligible people, saying no relief measures followed the drought-mandal declaration. They sought 14 kinds of essential commodities at low prices through ration shops, 200 days of employment-guarantee work and support for cattle rearing. Drought prevails across the district, they said, demanding financial assistance to every family and waiver of crop and DWCRA loans."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-008.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Drought relief, pensions for all eligible demanded in Sattenapalli meeting. Representative photo.",
+     "te": "కరువు సహాయక చర్యలు వెంటనే చేపట్టాలి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-009",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "palnadu-macherla-tiger-radio-collar"
+   ],
+   "headline": {
+    "te": "మాచర్ల సమీప గ్రామాల వద్ద పులి; రేడియో కాలర్‌తో పరిశీలన",
+    "en": "Tiger near Macherla villages being tracked by radio collar; people alerted"
+   },
+   "body": {
+    "te": "మాచర్ల మండలంలోని అచ్చంపేట, లచ్చమ్మతండా సమీప అటవీ ప్రాంతంలో పులి సంచరిస్తోందని అటవీ అధికారులు తెలిపారు. ఆ గ్రామాల ప్రజలు జాగ్రత్తగా ఉండాలని హెచ్చరించారు; రేడియో కాలర్ ద్వారా పులి కదలికలను పరిశీలిస్తున్నామని, అది దూరంగా వెళ్లే వరకు అప్రమత్తంగా ఉండాలని అధికారులు చెప్పారు.",
+    "en": "Forest officials said a tiger is moving in the forest area near Achampet and Lachammathanda villages in Macherla mandal and alerted people there to be careful. Officials are observing the tiger's movements through a radio collar and told people to stay alert until it moves away."
+   },
+   "places": [
+    {
+     "mandal_en": "Macherla",
+     "mandal_te": "మాచర్ల"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-010",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "palnadu-ganja-arrests-narasaraopet"
+   ],
+   "headline": {
+    "te": "నరసరావుపేటలో గంజాయి విక్రేతలు అరెస్టు; 2 కిలోలు స్వాధీనం",
+    "en": "Three ganja sellers arrested in Narasaraopet; 2 kg seized"
+   },
+   "body": {
+    "te": "నరసరావుపేట పరిసరాల్లో గంజాయి అమ్ముతున్న ముగ్గురు నిందితులను అరెస్టు చేసి 2 కిలోల గంజాయి స్వాధీనం చేసుకున్నామని అదనపు ఎస్పీ రోహిత్ కుమార్ చౌదరి శుక్రవారం తెలిపారు. ఒడిశా నుంచి గంజాయి తెచ్చి అమ్ముతున్నారని, సమాచారం మేరకు పోలీసులు తనిఖీలు చేసి పట్టుకున్నారని చెప్పారు. గంజాయి విక్రేతలను అరికడతామని ఆయన అన్నారు.",
+    "en": "Three accused selling ganja in the Narasaraopet surroundings were arrested and 2 kg of ganja seized, Additional SP Rohit Kumar Chowdary said on Friday. The ganja was brought from Odisha and sold locally, and police caught the accused during checks on information, he said. Ganja sellers will be curbed, he added."
+   },
+   "places": [
+    {
+     "mandal_en": "Narasaraopet",
+     "town_en": "Narasaraopet",
+     "mandal_te": "నరసరావుపేట"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-011",
+   "category": "welfare",
+   "section": "local",
+   "tags": [
+    "palnadu-sattenapalli-elderly-house"
+   ],
+   "headline": {
+    "te": "సత్తెనపల్లి వృద్ధురాలికి కొత్త ఇల్లు అందజేత",
+    "en": "New house handed over to elderly woman in Sattenapalli ward 28"
+   },
+   "body": {
+    "te": "సత్తెనపల్లి పట్టణం 28వ వార్డులో 18 ఏళ్లుగా చిన్న గుడిసెలో ఉంటున్న వృద్ధురాలు శ్రీనివాసమ్మకు కొత్త ఇల్లు నిర్మించి అందజేశారు. వార్డు కౌన్సిలర్ పట్టెం శ్రీనివాసరావు సుమారు రూ.1.14 లక్షలతో ఇల్లు కట్టించగా, ఎమ్మెల్యే కన్నా లక్ష్మీనారాయణ శుక్రవారం ప్రారంభించి ఆమెకు అందజేశారు.",
+    "en": "A new house was built and handed over to Srinivasamma, an elderly woman who had lived in a small hut for 18 years in ward 28 of Sattenapalli town. Ward councillor Pattem Srinivasa Rao built the house at about Rs 1.14 lakh, and MLA Kanna Lakshminarayana inaugurated it and handed it over on Friday."
+   },
+   "places": [
+    {
+     "mandal_en": "Sattenapalle",
+     "town_en": "Sattenapalli",
+     "mandal_te": "సత్తెనపల్లి"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-011.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "New house handed over to elderly woman in Sattenapalli ward 28. Representative photo.",
+     "te": "సత్తెనపల్లి వృద్ధురాలికి కొత్త ఇల్లు అందజేత. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "IM3847, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-012",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "palnadu-kgbv-buildings"
+   ],
+   "headline": {
+    "te": "బాలికల విద్యకు భరోసా; కేజీబీవీల్లో కొత్త భవనాలు",
+    "en": "New buildings for girls' KGBV schools; intermediate classes started at Sattenapalli"
+   },
+   "body": {
+    "te": "కస్తూర్బా గాంధీ బాలికా విద్యాలయాల్లో ఇంటర్మీడియట్ తరగతులు, వసతిగృహ సౌకర్యాల కోసం శాశ్వత భవనాలు నిర్మిస్తున్నారని, సత్తెనపల్లి కేజీబీవీలో కొత్త భవనంలో ఇంటర్మీడియట్ తరగతులు ప్రారంభమయ్యాయని నివేదిక తెలిపింది. జిల్లాలో 24 కేజీబీవీలు ఉన్నాయి. సత్తెనపల్లిలో రూ.2.55 కోట్లతో అదనపు తరగతి గదులు, వసతి గదులు కట్టారు; ముప్పాళ్ల భవనం డిసెంబరు 30న ప్రారంభించారు, మిగిలినవి మార్చిలో పూర్తి చేసి ప్రారంభిస్తారని పేర్కొంది.",
+    "en": "Permanent buildings are being built in Kasturba Gandhi Balika Vidyalayas for intermediate classes and hostel facilities, and intermediate classes have started in the new building at Sattenapalli KGBV, the report said. The district has 24 KGBVs. Additional classrooms and dormitories were built at Rs 2.55 crore in Sattenapalli, the Muppalla building was inaugurated on December 30, and the rest will be completed and inaugurated in March."
+   },
+   "district_generic": true,
+   "image": {
+    "file": "images/2027-01-02-012.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "New buildings for girls' KGBV schools; intermediate classes started at Sattenapalli. Representative photo.",
+     "te": "బాలికల విద్యకు భరోసా; కేజీబీవీల్లో కొత్త భవనాలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Nayakyashraj, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-013",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "palnadu-kv-admissions"
+   ],
+   "headline": {
+    "te": "కేంద్రీయ విద్యాలయాల్లో ప్రవేశాలకు దరఖాస్తులు జనవరి 4 నుంచి",
+    "en": "Kendriya Vidyalaya admissions: online applications from January 4 to 23"
+   },
+   "body": {
+    "te": "2027–28 విద్యా సంవత్సరానికి కేంద్రీయ విద్యాలయాల్లో ప్రవేశాల నోటిఫికేషన్ విడుదలైంది. ఒకటో తరగతి, బాలవాటిక–1, 3లకు జనవరి 4 నుంచి 23 వరకు ఆన్‌లైన్ దరఖాస్తులు స్వీకరిస్తారు; రెండో తరగతి పైబడిన వారికి ఖాళీలు ఉంటే ఏప్రిల్ మొదటి వారంలో నమోదు చేయాలి. సత్తెనపల్లి కేవీలో ఒకటో తరగతికి 80, మాచర్ల కేవీలో 40 సీట్లు ఉన్నాయి; ఒకటో తరగతికి వయసు మార్చి 31 నాటికి 6–8 ఏళ్లు ఉండాలి. వచ్చే విద్యా సంవత్సరం నరసరావుపేటలో కొత్త కేవీ ప్రారంభానికి సన్నాహాలు జరుగుతున్నాయి.",
+    "en": "Admissions notification for Kendriya Vidyalayas for 2027-28 is out. Online applications for Class 1 and Balavatika-1 and 3 will be received from January 4 to 23; for Class 2 and above, registration in the first week of April if seats are vacant. Sattenapalli KV has 80 Class 1 seats and Macherla KV 40, with Class 1 age 6 to 8 years as of March 31. Preparations are under way to start a new KV at Narasaraopet next academic year."
+   },
+   "places": [
+    {
+     "mandal_en": "Sattenapalle",
+     "mandal_te": "సత్తెనపల్లి"
+    },
+    {
+     "mandal_en": "Macherla",
+     "mandal_te": "మాచర్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-013.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Kendriya Vidyalaya admissions: online applications from January 4 to 23. Representative photo.",
+     "te": "కేంద్రీయ విద్యాలయాల్లో ప్రవేశాలకు దరఖాస్తులు జనవరి 4 నుంచి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Bianca ciw, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-014",
+   "category": "jobs",
+   "section": "local",
+   "tags": [
+    "palnadu-vishwakarma-awareness-jan7"
+   ],
+   "headline": {
+    "te": "పీఎం విశ్వకర్మ పథకంపై జనవరి 7న అవగాహన సదస్సు",
+    "en": "PM Vishwakarma awareness programme at Vinukonda degree college on January 7"
+   },
+   "body": {
+    "te": "పీఎం విశ్వకర్మ పథకం కింద కళాకారులు, చేతివృత్తిదారుల ఉత్పత్తుల బ్రాండింగ్, మార్కెటింగ్ అవకాశాలపై అవగాహన కార్యక్రమం జనవరి 7న వినుకొండ ప్రభుత్వ డిగ్రీ కళాశాలలో జరుగుతుందని జిల్లా పరిశ్రమల అధికారి తెలిపారు. 18 రకాల వృత్తుల కళాకారులు, చేతివృత్తిదారులు హాజరై మార్కెటింగ్ అవకాశాలపై అవగాహన పొందాలని ఆయన సూచించారు.",
+    "en": "An awareness programme on branding and marketing opportunities for artisans' and handicraft workers' products under the PM Vishwakarma scheme will be held on January 7 at Vinukonda government degree college, the district industries officer said. Artisans of 18 types of trades and handicraft workers should attend and learn about marketing opportunities for their products, he suggested."
+   },
+   "places": [
+    {
+     "mandal_en": "Vinukonda",
+     "town_en": "Vinukonda",
+     "mandal_te": "వినుకొండ"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-014.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "PM Vishwakarma awareness programme at Vinukonda degree college on January 7. Representative photo.",
+     "te": "పీఎం విశ్వకర్మ పథకంపై జనవరి 7న అవగాహన సదస్సు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Acred99, CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-015",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "palnadu-narasaraopet-municipality-vacancies"
+   ],
+   "headline": {
+    "te": "సిబ్బంది లేక నరసరావుపేట మున్సిపాలిటీలో పనులు నిలిచాయి",
+    "en": "Staff vacancies stall work in Narasaraopet municipality"
+   },
+   "body": {
+    "te": "నరసరావుపేట మున్సిపల్ కార్యాలయంలో అనేక విభాగాల్లో రెండేళ్లుగా పోస్టులు ఖాళీగా ఉండటంతో పనుల కోసం వచ్చే ప్రజలు ఇబ్బంది పడుతున్నారని నివేదిక తెలిపింది. వివిధ విభాగాల్లో 8 పోస్టులు ఖాళీగా ఉన్నాయి; ఇంజినీరింగ్ విభాగంలో మూడు ఏఈ పోస్టుల్లో రెండు ఖాళీ, పట్టణ ప్రణాళిక పోస్టులు ఖాళీగా ఉండటంతో భవన అనుమతులు, పర్యవేక్షణ దెబ్బతింటున్నాయి. ఖాళీ పోస్టులను త్వరలో భర్తీ చేస్తామని కమిషనర్ చెప్పారు.",
+    "en": "Posts in many departments of the Narasaraopet municipal office have been vacant for two years, causing hardship to people coming for work, the report said. Eight posts are vacant across departments; two of three AE posts in engineering are vacant, and town-planning vacancies are affecting building permissions and supervision. The commissioner said vacant posts would be filled soon."
+   },
+   "places": [
+    {
+     "mandal_en": "Narasaraopet",
+     "town_en": "Narasaraopet",
+     "mandal_te": "నరసరావుపేట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-015.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Staff vacancies stall work in Narasaraopet municipality. Representative photo.",
+     "te": "సిబ్బంది లేక నరసరావుపేట మున్సిపాలిటీలో పనులు నిలిచాయి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Prabhupuducherry, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-016",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "palnadu-narasaraopet-drainage-parking"
+   ],
+   "headline": {
+    "te": "నరసరావుపేటలో డ్రైనేజీ, పార్కింగ్ సమస్యలు కొనసాగుతున్నాయి",
+    "en": "Drainage silt and road parking trouble Narasaraopet colonies"
+   },
+   "body": {
+    "te": "నరసరావుపేటలో బరంపేట, సాయినగర్, పెద్దచెరువు, ఎన్టీఆర్ కాలనీ, క్రిస్టియన్‌పాలెం తదితర ప్రాంతాల్లో డ్రైన్లలో పూడిక చేరి దోమలు పెరిగి వ్యాధులు వస్తున్నాయని పట్టణవాసులు చెప్పారు. గుంటూరు రోడ్డు, గీతా మందిరం రోడ్డు, కాకుమాను బజారు తదితర చోట్ల రోడ్లపై వాహనాలు నిలపడంతో రోజూ ట్రాఫిక్ జామ్‌లు అవుతున్నాయి; పార్కింగ్ స్థలాలపై గతంలో సర్వే చేసినా పరిష్కారం చూపలేదని వారు అన్నారు.",
+    "en": "In Narasaraopet areas including Barampet, Sainagar, Peddacheruvu, NTR Colony and Christianpalem, silt in drains is breeding mosquitoes and causing diseases, townspeople said. Vehicles parked on roads at Guntur road, Geeta Mandiram road and Kakumanu bazaar cause daily traffic jams; officials surveyed parking places in the past but showed no solution, they said."
+   },
+   "places": [
+    {
+     "mandal_en": "Narasaraopet",
+     "town_en": "Narasaraopet",
+     "mandal_te": "నరసరావుపేట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-016.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Drainage silt and road parking trouble Narasaraopet colonies. Representative photo.",
+     "te": "నరసరావుపేటలో డ్రైనేజీ, పార్కింగ్ సమస్యలు కొనసాగుతున్నాయి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "MaplesyrupSushi, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-017",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "palnadu-ganapavaram-garbage-road"
+   ],
+   "headline": {
+    "te": "గణపవరం–చిలకలూరిపేట రోడ్డు మధ్యలో చెత్త కుప్పలు",
+    "en": "Garbage heaps dumped in middle of Ganapavaram-Chilakaluripet road"
+   },
+   "body": {
+    "te": "నాదెండ్ల మండలం గణపవరం నుంచి చిలకలూరిపేట వెళ్లే రోడ్డు మధ్యలో చెత్త వేస్తుండటంతో కుప్పలు పేరుకుని దుర్వాసన వస్తోందని, వాహనదారులు, పాదచారులు ఇబ్బంది పడుతున్నారని గ్రామస్థులు చెప్పారు. రోడ్డుపై చెత్తను వెంటనే తొలగించి ఇకపై డంపింగ్ యార్డులో వేయాలని కోరారు. వివరాలు తెలుసుకుని రోడ్డుపై చెత్త వేయకుండా చర్య తీసుకుంటామని పంచాయతీ అధికారి తెలిపారు.",
+    "en": "Garbage dumped in the middle of the road from Ganapavaram in Nadendla mandal to Chilakaluripet is piling up and causing stench and trouble to vehicle riders and pedestrians, villagers said. They asked that the garbage be removed immediately and dumped in a dumping yard henceforth. The panchayat officer said action would be taken so garbage is not dumped on the road."
+   },
+   "places": [
+    {
+     "mandal_en": "Nadendla",
+     "village_en": "Ganapavaram",
+     "mandal_te": "నాదెండ్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-017.jpg",
+    "kind": "illustration",
+    "caption": {
+     "en": "Garbage heaps dumped in middle of Ganapavaram-Chilakaluripet road. Illustration.",
+     "te": "గణపవరం–చిలకలూరిపేట రోడ్డు మధ్యలో చెత్త కుప్పలు. చిత్రీకరణ."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2027-01-02-018",
+   "category": "sanitation",
+   "section": "local",
+   "tags": [
+    "palnadu-vinukonda-sewage-road"
+   ],
+   "headline": {
+    "te": "వినుకొండలో రోడ్డుపై నిలిచిన మురుగు నీరు",
+    "en": "Sewage stagnates on Vinukonda road; concrete canal demanded"
+   },
+   "body": {
+    "te": "వినుకొండలో తిమ్మాయిపాలెం వెళ్లే రోడ్డు పక్క డ్రైన్లో ప్రవహించే మురుగు రోడ్డుపై నిలిచిపోయిందని, కాలనీ ఇళ్ల నుంచి వచ్చే నీరు సుమారు 30 మీటర్ల మేర నిలిచి రోడ్డు వాడలేని స్థితికి చేరిందని స్థానికులు చెప్పారు. తారు రోడ్డు దెబ్బతింటూ ప్రమాద ప్రమాదం ఉందని, నీరు నిలవకుండా కాంక్రీటు కాలువ నిర్మించాలని చాలామంది కోరారు.",
+    "en": "Sewage from the drain beside the road to Timmaipalem in Vinukonda has stagnated on the road, with water from colony houses standing for about 30 metres and making the road unusable, locals said. The tar road is being damaged and there is accident risk, so many demanded a concrete canal be built so water does not stagnate."
+   },
+   "places": [
+    {
+     "mandal_en": "Vinukonda",
+     "town_en": "Vinukonda",
+     "mandal_te": "వినుకొండ"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-018.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Sewage stagnates on Vinukonda road; concrete canal demanded. Representative photo.",
+     "te": "వినుకొండలో రోడ్డుపై నిలిచిన మురుగు నీరు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Stephen Witherden, CC BY 2.0"
+   }
+  },
+  {
+   "id": "2027-01-02-019",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "palnadu-chilakaluripet-parking-road"
+   ],
+   "headline": {
+    "te": "చిలకలూరిపేటలో రోడ్డుపై వాహనాల పార్కింగ్; నడవడమే కష్టం",
+    "en": "Vehicles parked on Chilakaluripet road make even walking difficult"
+   },
+   "body": {
+    "te": "చిలకలూరిపేటలో దుకాణాల ముందు రోడ్డుపై వాహనాలు నిలపడంతో సాయంత్రం నడవడమే కష్టంగా మారిందని, ఎదురుగా వాహనాలు వస్తే ట్రాఫిక్ ఇబ్బంది తప్పదని స్థానికులు చెప్పారు. సమస్యలు ఉన్నా రోడ్డుపై వాహనాలు నిలపకుండా చర్య తీసుకోవడం లేదని వారు ఆరోపించారు.",
+    "en": "In Chilakaluripet, vehicles parked on the road in front of shops have made even walking difficult in the evening, and traffic trouble is unavoidable when vehicles come from the opposite side, locals said. They alleged no action is being taken to stop vehicles parking on the road despite the problems."
+   },
+   "places": [
+    {
+     "mandal_en": "Chilakaluripet",
+     "town_en": "Chilakaluripet",
+     "mandal_te": "చిలకలూరిపేట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-019.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Vehicles parked on Chilakaluripet road make even walking difficult. Representative photo.",
+     "te": "చిలకలూరిపేటలో రోడ్డుపై వాహనాల పార్కింగ్; నడవడమే కష్టం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-020",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "palnadu-chilakaluripet-grievances"
+   ],
+   "headline": {
+    "te": "చిలకలూరిపేట ఫిర్యాదులకు అధికారుల స్పందన",
+    "en": "Officials respond to Chilakaluripet grievances on speed breakers, bushes, plastic in drains"
+   },
+   "body": {
+    "te": "చిలకలూరిపేట ట్రాఫిక్ సెంటర్ ప్రాంతంలో స్పీడ్ బ్రేకర్లతో వాహనదారులు ఇబ్బంది పడుతున్నారన్న ఫిర్యాదుకు, ట్రాఫిక్‌కు ఇబ్బంది లేకుండా సమస్యను పరిశీలిస్తామని మున్సిపల్ అధికారులు స్పందించారు. రాజీవ్ గృహకల్ప చుట్టూ పొదలు పెరిగి పాములు తిరుగుతున్నాయన్న ఫిర్యాదుపై పొదలు తొలగిస్తామని చెప్పారు. నరసరావుపేట ప్రధాన డ్రైనేజీ కాలువల్లో ప్లాస్టిక్ వ్యర్థాల ఫిర్యాదును ఉన్నతాధికారుల దృష్టికి తీసుకెళ్లి పరిష్కరిస్తామని పారిశుద్ధ్య అధికారి తెలిపారు.",
+    "en": "On a complaint that speed breakers in the Chilakaluripet traffic centre area trouble motorists, municipal officials responded that the problem would be looked into without troubling traffic. On bushes around Rajiv Gruhakalpa letting snakes move, they said the bushes would be removed. On plastic waste in Narasaraopet's main drainage canals, the sanitation officer said the problem would be taken to senior officials and solved."
+   },
+   "places": [
+    {
+     "mandal_en": "Chilakaluripet",
+     "town_en": "Chilakaluripet",
+     "mandal_te": "చిలకలూరిపేట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-020.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Officials respond to Chilakaluripet grievances on speed breakers, bushes, plastic in drains. Representative photo.",
+     "te": "చిలకలూరిపేట ఫిర్యాదులకు అధికారుల స్పందన. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Biswarup Ganguly, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-021",
+   "category": "weather",
+   "section": "local",
+   "tags": [
+    "palnadu-fog-till-nine"
+   ],
+   "headline": {
+    "te": "తొమ్మిదైనా వీడని మంచు; వాహనాలు లైట్లతో ప్రయాణం",
+    "en": "Fog does not lift even by 9 a.m.; vehicles move with lights on"
+   },
+   "body": {
+    "te": "శుక్రవారం తెల్లవారుజాము నుంచి ఉదయం 9 గంటల వరకు మంచు కారణంగా సూర్యుడు కనిపించలేదని, ప్రయాణికులు ఇబ్బంది పడ్డారని నివేదిక తెలిపింది. అద్దంకి–నార్కట్‌పల్లి రాష్ట్ర రహదారిపై వాహనాలు లైట్లు వేసుకుని ప్రయాణించాయి; ఈ మంచు పంటలకు మంచిదని చాలామంది రైతులు చెప్పారు.",
+    "en": "Fog hid the sun from early morning till 9 a.m. on Friday, troubling travellers, the report said. Vehicles moved with lights on the Addanki-Narkatpally state highway, and many farmers said this fog would do good for crops."
+   },
+   "places": [
+    {
+     "mandal_en": "Narasaraopet",
+     "mandal_te": "నరసరావుపేట"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-021.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Fog does not lift even by 9 a.m.; vehicles move with lights on. Representative photo.",
+     "te": "తొమ్మిదైనా వీడని మంచు; వాహనాలు లైట్లతో ప్రయాణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Trishik Bose, Pexels"
+   }
+  },
+  {
+   "id": "2027-01-02-022",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "palnadu-tatapudi-tanker-death-fog"
+   ],
+   "headline": {
+    "te": "మంచులో ట్యాంకర్ ఆపి దిగిన డ్రైవర్‌ను లారీ ఢీకొని మృతి",
+    "en": "Tanker driver killed by lorry in fog near Tatapudi on national highway"
+   },
+   "body": {
+    "te": "చిలకలూరిపేట గ్రామీణ ప్రాంతం తాటిపూడి వద్ద జాతీయ రహదారిపై శుక్రవారం భారీ మంచు కారణంగా ట్యాంకర్ ఆపి దిగి చూస్తున్న డ్రైవర్‌ను ఒంగోలు వైపు నుంచి వచ్చిన లారీ ఢీకొనడంతో అతను అక్కడికక్కడే మరణించాడని పోలీసులు తెలిపారు. ఫిర్యాదు మేరకు కేసు నమోదు చేశామని గ్రామీణ ఎస్సై చెప్పారు.",
+    "en": "A tanker driver who stopped his vehicle in heavy fog near Tatapudi in Chilakaluripet rural area and got down to check was hit by a lorry coming from the Ongole side on the national highway on Friday and died on the spot, police said. A case was registered on complaint, the rural SI said."
+   },
+   "places": [
+    {
+     "mandal_en": "Chilakaluripet",
+     "village_en": "Tatapudi",
+     "mandal_te": "చిలకలూరిపేట"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-023",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "palnadu-narasaraopet-hotel-fire"
+   ],
+   "headline": {
+    "te": "నరసరావుపేటలో అర్ధరాత్రి హోటల్‌లో అగ్నిప్రమాదం",
+    "en": "Midnight fire guts hotel shed in Narasaraopet; gas leakage suspected"
+   },
+   "body": {
+    "te": "నరసరావుపేట పట్టణం 17వ వార్డు 60 అడుగుల రోడ్డు ప్రాంతంలో గురువారం అర్ధరాత్రి గ్యాస్ లీకేజీ కారణంగా హోటల్ షెడ్‌లో మంటలు చెలరేగి కాలిపోయిందని నివేదిక తెలిపింది. సమాచారం అందుకుని చేరుకున్న అగ్నిమాపక సిబ్బంది మంటలను అదుపులోకి తెచ్చి వ్యాపించకుండా అడ్డుకున్నారు. తమ కుటుంబాన్ని ప్రభుత్వం ఆదుకోవాలని హోటల్ యజమాని కోరారు.",
+    "en": "A fire broke out at midnight on Thursday in a hotel shed in the 60-feet road area of ward 17 in Narasaraopet town due to gas leakage and burnt it down, the report said. Fire staff reached on information and brought the fire under control, preventing spread. The hotel owner asked that the government support their family."
+   },
+   "places": [
+    {
+     "mandal_en": "Narasaraopet",
+     "town_en": "Narasaraopet",
+     "mandal_te": "నరసరావుపేట"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-024",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "palnadu-nuzendla-illegal-sand"
+   ],
+   "headline": {
+    "te": "నూజెండ్లలో అక్రమ ఇసుక రవాణాను అరికడతాం: అధికారులు",
+    "en": "Officials promise to curb illegal sand transport in Nuzendla"
+   },
+   "body": {
+    "te": "అక్రమంగా ఇసుక, మట్టి తవ్వి రవాణా చేసేవారిని గుర్తించి నోటీసులు ఇచ్చి చర్య తీసుకుంటామని అధికారులు నూజెండ్లలో తెలిపారు. గనుల శాఖ, చిన్న నీటిపారుదల, రెవెన్యూ అధికారులు మండలంలో అక్రమ రవాణాను పరిశీలించి అరికడతామని హామీ ఇచ్చారు.",
+    "en": "Officials said in Nuzendla they would identify those illegally digging and transporting sand and soil, issue notices and take action. Mining, minor irrigation and revenue officials inspected illegal transport in the mandal and promised to curb it."
+   },
+   "places": [
+    {
+     "mandal_en": "Nuzendla",
+     "mandal_te": "నూజెండ్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-024.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Officials promise to curb illegal sand transport in Nuzendla. Representative photo.",
+     "te": "నూజెండ్లలో అక్రమ ఇసుక రవాణాను అరికడతాం: అధికారులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "adbh266, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-025",
+   "category": "safety",
+   "section": "local",
+   "tags": [
+    "palnadu-piduguralla-no-helmet-no-petrol"
+   ],
+   "headline": {
+    "te": "పిడుగురాళ్లలో హెల్మెట్ లేకపోతే పెట్రోల్ లేదు",
+    "en": "No helmet, no petrol at Piduguralla petrol bunks from Saturday"
+   },
+   "body": {
+    "te": "పిడుగురాళ్ల పట్టణంలోని పెట్రోల్ బంకుల్లో శనివారం నుంచి 'హెల్మెట్ లేకపోతే పెట్రోల్ లేదు' నియమం అమలు చేస్తామని సీఐ ఎన్. వెంకటరావు తెలిపారు. భద్రత, రోడ్డు ప్రమాదాల నివారణ లక్ష్యంగా ఈ నిర్ణయం తీసుకున్నామని చెప్పారు.",
+    "en": "The 'No Helmet, No Petrol' rule will be implemented from Saturday at petrol bunks in Piduguralla town, CI N. Venkata Rao said. The decision was taken aiming at safety and prevention of road accidents, he said."
+   },
+   "places": [
+    {
+     "mandal_en": "Piduguralla",
+     "town_en": "Piduguralla",
+     "mandal_te": "పిడుగురాళ్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-025.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "No helmet, no petrol at Piduguralla petrol bunks from Saturday. Representative photo.",
+     "te": "పిడుగురాళ్లలో హెల్మెట్ లేకపోతే పెట్రోల్ లేదు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Wasiul Bahar, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-026",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "palnadu-road-safety-phone-driving"
+   ],
+   "headline": {
+    "te": "వాహనం నడుపుతూ ఫోన్ వాడొద్దు: డ్రైవర్లకు అవగాహన",
+    "en": "Do not use phone while driving: awareness programme for drivers in Narasaraopet"
+   },
+   "body": {
+    "te": "వాహనాలు నడిపేటప్పుడు అప్రమత్తంగా ఉండాలని, సెల్‌ఫోన్‌లో మాట్లాడకూడదని ట్రాఫిక్ మోటారు వాహన తనిఖీ అధికారి కరుణాకర్ సూచించారు. జాతీయ రోడ్డు భద్రతా మాసోత్సవం సందర్భంగా శుక్రవారం ఆర్టీసీ డిపో గ్యారేజీలో డ్రైవర్లకు అవగాహన కార్యక్రమం నిర్వహించారు.",
+    "en": "Drivers should be alert while driving and should not talk on cell phones, traffic motor vehicle inspector Karunakar suggested. An awareness programme for drivers was held on Friday at the RTC depot garage on the occasion of National Road Safety Month."
+   },
+   "places": [
+    {
+     "mandal_en": "Narasaraopet",
+     "town_en": "Narasaraopet",
+     "mandal_te": "నరసరావుపేట"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-027",
+   "category": "transport",
+   "section": "local",
+   "tags": [
+    "palnadu-rajupalem-bus-restore"
+   ],
+   "headline": {
+    "te": "సత్తెనపల్లి–ఉప్పలపాడు బస్సు సర్వీసు పునరుద్ధరించాలి",
+    "en": "Villagers demand restoration of Sattenapalli-Uppalapadu bus service"
+   },
+   "body": {
+    "te": "సత్తెనపల్లి నుంచి ఉప్పలపాడు వెళ్లే బస్సు సర్వీసును పునరుద్ధరించాలని రాజుపాలెం ప్రాంత గ్రామస్థులు కోరారు. పాత సర్వీసు రద్దు కావడంతో నరసరావుపేట, సత్తెనపల్లి కళాశాలలకు వెళ్లే విద్యార్థులు, పనుల కోసం వచ్చే గ్రామస్థులు ఇబ్బంది పడి ఇతర వాహనాలపై ఆధారపడుతున్నారు. నెకరికల్లు, కారంపూడి, రొంపిచర్ల తదితర మండలాల వారు ఈ బస్సులో ప్రయాణిస్తారని, ఆర్టీసీ అధికారులు స్పందించి సర్వీసు పునరుద్ధరించాలని కోరారు.",
+    "en": "Villagers in the Rajupalem area demanded restoration of the bus service from Sattenapalli to Uppalapadu. With the earlier service cancelled, students going to colleges in Narasaraopet and Sattenapalli and villagers coming for work face hardship and depend on other vehicles. People of Nekarikallu, Karampudi, Rompicherla and other mandals travel on this bus, and RTC officials should respond and restore it, they said."
+   },
+   "places": [
+    {
+     "mandal_en": "Rajupalem",
+     "mandal_te": "రాజుపాలెం"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-027.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Villagers demand restoration of Sattenapalli-Uppalapadu bus service. Representative photo.",
+     "te": "సత్తెనపల్లి–ఉప్పలపాడు బస్సు సర్వీసు పునరుద్ధరించాలి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "DesiBoy101, CC BY 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-028",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "palnadu-muppalla-godown-no-road"
+   ],
+   "headline": {
+    "te": "దారి లేక నిరుపయోగంగా రూ.40 లక్షల గోదాం",
+    "en": "Multipurpose godown built for Rs 40 lakh unused for lack of road in Muppalla"
+   },
+   "body": {
+    "te": "ముప్పాళ్ల మండలంలోని ఒక గ్రామంలో సుమారు రూ.40 లక్షలు ఖర్చు చేసి నిర్మించిన బహుళార్థ సహకార సంఘం గోదాం రోడ్డు లేక వాడుకలో లేదని స్థానికులు చెప్పారు. రోడ్డు ఏర్పాటు చేసి గోదాంను వినియోగంలోకి తేవాలని అందరూ కోరారు.",
+    "en": "A multipurpose cooperative society godown built spending about Rs 40 lakh in a village in Muppalla mandal is not in use for lack of a road, locals said. Everyone asked that a road be arranged and the godown brought into use."
+   },
+   "places": [
+    {
+     "mandal_en": "Muppalla",
+     "mandal_te": "మప్పాళ్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-028.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Multipurpose godown built for Rs 40 lakh unused for lack of road in Muppalla. Representative photo.",
+     "te": "దారి లేక నిరుపయోగంగా రూ.40 లక్షల గోదాం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Saiphani02, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-029",
+   "category": "civic-works",
+   "section": "local",
+   "tags": [
+    "palnadu-karampudi-cement-roads-borewells"
+   ],
+   "headline": {
+    "te": "ఇనుపరాజుపల్లిలో సిమెంటు రోడ్లు, డ్రైన్లు, బోరుబావులు",
+    "en": "Cement roads, drains and borewells under way in Inuparajupalli, Karampudi"
+   },
+   "body": {
+    "te": "కారంపూడి మండలం ఇనుపరాజుపల్లి గ్రామంలో సిమెంటు ఫ్యాక్టరీ ఆర్థిక సహకారంతో సిమెంటు రోడ్లు, పక్క డ్రైన్లు నిర్మిస్తున్నారని నివేదిక తెలిపింది. గనుల కోసం భూములు ఇచ్చిన గ్రామాల్లో అభివృద్ధి పనులు కొనసాగిస్తున్నామని యాజమాన్యం చెప్పింది. తాగునీటి కొరత తగ్గించేందుకు గ్రామంలో బోరుబావులు తవ్వాలని నిర్ణయించి పనులు చేపట్టారు.",
+    "en": "Cement roads and side drains are being built in Inuparajupalli village in Karampudi mandal with financial support from a cement factory, the report said. The management said development works are continuing in villages that gave lands for mining. Borewells are being dug in the village to reduce drinking-water scarcity."
+   },
+   "places": [
+    {
+     "mandal_en": "Karempudi",
+     "village_en": "Inuparajupalli",
+     "mandal_te": "కారెంపూడి"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-029.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Cement roads, drains and borewells under way in Inuparajupalli, Karampudi. Representative photo.",
+     "te": "ఇనుపరాజుపల్లిలో సిమెంటు రోడ్లు, డ్రైన్లు, బోరుబావులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-030",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "palnadu-piduguralla-water-waste"
+   ],
+   "headline": {
+    "te": "పిడుగురాళ్లలో మూతలు లేని కుళాయిలతో నీటి వృథా",
+    "en": "Water wasted daily from taps without lids in Piduguralla"
+   },
+   "body": {
+    "te": "పిడుగురాళ్ల పట్టణంలో నీటి ట్యాంకుల కుళాయిలకు మూతలు లేక నీరు వృథా అవుతోందని, రోజూ నీరు ప్రవహిస్తోందని స్థానికులు చెప్పారు. అధికారులు స్పందించి మూతలు మూసి నీరు వృథా కాకుండా చూడాలని చాలామంది కోరారు.",
+    "en": "Taps to water tanks in Piduguralla town have no lids and water flows and is wasted daily, locals said. Many asked officials to respond and close the lids so water is not wasted."
+   },
+   "places": [
+    {
+     "mandal_en": "Piduguralla",
+     "town_en": "Piduguralla",
+     "mandal_te": "పిడుగురాళ్ల"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-030.jpg",
+    "kind": "illustration",
+    "caption": {
+     "en": "Water wasted daily from taps without lids in Piduguralla. Illustration.",
+     "te": "పిడుగురాళ్లలో మూతలు లేని కుళాయిలతో నీటి వృథా. చిత్రీకరణ."
+    },
+    "credit": "Ooru Vaartha"
+   }
+  },
+  {
+   "id": "2027-01-02-031",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "palnadu-gurazala-water-motors-pipes"
+   ],
+   "headline": {
+    "te": "గురజాలలో బావుల చుట్టూ మోటార్లు, తాగునీటి పైపుల గందరగోళం",
+    "en": "Motors and tangled drinking-water pipes around wells in Gurazala town"
+   },
+   "body": {
+    "te": "గురజాల పట్టణంలో అనేక చోట్ల బావుల్లో నీరు నిలవడంతో స్థానికులు బావుల చుట్టూ విద్యుత్ మోటార్లు ఏర్పాటు చేశారని, తాగునీటి పైపులు విద్యుత్ తీగల్లా గందరగోళంగా కనిపిస్తున్నాయని నివేదిక తెలిపింది.",
+    "en": "In many places in Gurazala town, as water stagnates in wells, locals have arranged electric motors around the wells and drinking-water pipes look tangled like electric wires, the report said."
+   },
+   "places": [
+    {
+     "mandal_en": "Gurazala",
+     "town_en": "Gurazala",
+     "mandal_te": "గురజాల"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-032",
+   "category": "water",
+   "section": "local",
+   "tags": [
+    "palnadu-durgi-water-tank"
+   ],
+   "headline": {
+    "te": "దుర్గి మండల గ్రామానికి రూ.3 లక్షల నీటి ట్యాంకు అందజేత",
+    "en": "Water tank worth Rs 3 lakh handed over to village in Durgi mandal"
+   },
+   "body": {
+    "te": "దుర్గి మండలంలోని ఒక గ్రామానికి తాగునీటి ఇబ్బందులు తీర్చేందుకు ఒక ట్రస్టు రూ.3 లక్షల విలువైన నీటి ట్యాంకును శుక్రవారం అందజేసిందని నివేదిక తెలిపింది. గ్రామస్థులు దాతను సన్మానించారు.",
+    "en": "A trust handed over a water tank worth Rs 3 lakh on Friday to a village in Durgi mandal to solve drinking-water difficulties, the report said. Villagers felicitated the donor."
+   },
+   "places": [
+    {
+     "mandal_en": "Durgi",
+     "mandal_te": "దుర్గి"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-033",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "palnadu-chilli-pests-advisory"
+   ],
+   "headline": {
+    "te": "మిరపలో తెగుళ్లు; సస్యరక్షణ చర్యలు తీసుకోవాలి",
+    "en": "Chilli crop hit by virus, thrips and whitefly; protection measures advised"
+   },
+   "body": {
+    "te": "ప్రస్తుత వాతావరణంలో మిరప పంట వైరస్, తామర పురుగులు, తెల్లదోమ, బ్యాక్టీరియా వ్యాధులతో దెబ్బతింటోందని పల్నాడు జిల్లా వ్యవసాయ కేంద్రం ప్రధాన శాస్త్రవేత్త డాక్టర్ ఎం. నాగేశ్ తెలిపారు. తెల్లదోమ వల్ల ఆకులు ముడుచుకుని మొగ్గలు రాలుతాయని, తెగుళ్ల నివారణకు అంటు వలలు, వేప ఆధారిత, రసాయన పిచికారీల మోతాదులు పాటించాలని రైతులకు సూచించారు.",
+    "en": "In current weather, chilli crop is affected by virus, thrips, whitefly and bacterial diseases, principal scientist Dr M. Nagesh of the Palnadu district agriculture centre said. Whitefly causes leaves to curl and buds to drop, and farmers were advised on sticky traps and neem-based and chemical spray dosages for pest control."
+   },
+   "places": [
+    {
+     "mandal_en": "Nadendla",
+     "mandal_te": "నాదెండ్ల"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-034",
+   "category": "other",
+   "section": "local",
+   "tags": [
+    "palnadu-paddy-storage-precautions"
+   ],
+   "headline": {
+    "te": "వడ్ల నిల్వలో జాగ్రత్తలు అవసరం: వ్యవసాయ అధికారి",
+    "en": "Precautions needed in paddy storage, agriculture officer advises Gurazala farmers"
+   },
+   "body": {
+    "te": "గురజాల మండలంలో వరి కోత పూర్తవుతున్న నేపథ్యంలో వడ్ల నిల్వలో జాగ్రత్తలు తీసుకోవాలని వ్యవసాయ అధికారి పుల్లారెడ్డి సూచించారు. నిల్వకు ముందు తేమ శాతం చూడాలని, సుమారు 14 రోజులు నీడలో ఆరబెట్టి శుభ్రమైన చోట నిల్వ చేయాలని, ఎలుకలు, పురుగులు, నీరు చేరకుండా జాగ్రత్త పడితే వడ్లు చెడకుండా మంచి ధర వస్తుందని చెప్పారు.",
+    "en": "As paddy harvest is being completed in Gurazala mandal, agriculture officer Pulla Reddy suggested precautions in storing paddy. Moisture should be checked before storage, paddy dried in shade for about 14 days and stored in a clean place, with care against rats, insects and water entry, so it does not spoil and fetches a good price later, he said."
+   },
+   "places": [
+    {
+     "mandal_en": "Gurazala",
+     "mandal_te": "గురజాల"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-035",
+   "category": "education",
+   "section": "local",
+   "tags": [
+    "palnadu-rompicherla-books-students"
+   ],
+   "headline": {
+    "te": "రొంపిచర్లలో పదో తరగతి విద్యార్థులకు పుస్తకాలు అందజేత",
+    "en": "Books handed over to Class 10 students at V. Reddypalem school, Rompicherla"
+   },
+   "body": {
+    "te": "పేద విద్యార్థుల చదువుకు ప్రోత్సాహం ఇవ్వాలని రొంపిచర్ల మండలం వి. రెడ్డిపాలెం జడ్పీ ఉన్నత పాఠశాల పూర్వ విద్యార్థి అన్నారు. పదో తరగతి విద్యార్థుల కోసం సేకరించిన పుస్తకాలను దాత శుక్రవారం విద్యార్థులకు అందజేశారని ప్రధానోపాధ్యాయుడు కె. శ్రీనివాసరావు తెలిపారు.",
+    "en": "Encouragement should be given for poor students' studies, a former student of V. Reddypalem ZP high school in Rompicherla mandal said. Books collected for Class 10 students were handed over by the donor on Friday, headmaster K. Srinivasa Rao said."
+   },
+   "places": [
+    {
+     "mandal_en": "Rompicherla",
+     "village_en": "V. Reddypalem",
+     "mandal_te": "రొంపిచర్ల"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-02-036",
+   "category": "health",
+   "section": "local",
+   "tags": [
+    "palnadu-karampudi-ayurveda-camp"
+   ],
+   "headline": {
+    "te": "కారంపూడిలో ఆయుర్వేద వైద్య శిబిరం; మందులు పంపిణీ",
+    "en": "Ayurveda health camp held in Karampudi; medicines distributed"
+   },
+   "body": {
+    "te": "ఆయుర్వేద మందులు వాడితే ఆరోగ్యం పదిలంగా ఉంటుందని ఆయుర్వేద వైద్యుడు శ్రీనివాసరావు కారంపూడిలో అన్నారు. శుక్రవారం స్థానికంగా ఆరోగ్య శిబిరం నిర్వహించి రోగులకు మందులు పంపిణీ చేశారు.",
+    "en": "Health stays secure by using Ayurveda medicines, Ayurveda doctor Srinivasa Rao said in Karampudi. A health camp was conducted locally on Friday and medicines distributed to the sick."
+   },
+   "places": [
+    {
+     "mandal_en": "Karempudi",
+     "mandal_te": "కారెంపూడి"
+    }
+   ],
+   "image": {
+    "file": "images/2027-01-02-036.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Ayurveda health camp held in Karampudi; medicines distributed. Representative photo.",
+     "te": "కారంపూడిలో ఆయుర్వేద వైద్య శిబిరం; మందులు పంపిణీ. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sumita Roy Dutta, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-037",
+   "category": "safety",
+   "section": "state",
+   "tags": [
+    "road-safety",
+    "accidents"
+   ],
+   "headline": {
+    "en": "At least 14 dead in three New Year road crashes; seven burnt alive near Somandepalli",
+    "te": "కొత్త సంవత్సర రోడ్డు ప్రమాదాల్లో కనీసం 14 మంది మృతి; సోమందేపల్లి సమీపంలో ఏడుగురు సజీవ దహనం"
+   },
+   "body": {
+    "en": "At least 14 people died in three road accidents on New Year's Day. Near Somandepalli in Sri Sathya Sai district, a container truck whose tyre burst crossed the divider on the highway and hit two cars and a two-wheeler; seven people returning from Sabarimala were burnt alive in one car. Four students died when their car hit a tractor near Brahmanakotur in the Nandyal area, and three women died in a car crash in Tirupati district. The Chief Minister expressed shock, sought details and directed preventive measures, a day after a road-safety target for 2027 was announced.",
+    "te": "కొత్త సంవత్సరం రోజున మూడు రోడ్డు ప్రమాదాల్లో కనీసం 14 మంది మరణించారు. శ్రీ సత్యసాయి జిల్లా సోమందేపల్లి సమీపంలో టైరు పేలిన కంటైనర్ లారీ రహదారి డివైడర్ దాటి రెండు కార్లు, ఒక ద్విచక్ర వాహనాన్ని ఢీకొట్టింది; శబరిమల నుంచి తిరిగి వస్తున్న ఏడుగురు ఒక కారులో సజీవ దహనమయ్యారు. నంద్యాల ప్రాంతంలో బ్రహ్మణకోటూరు సమీపంలో కారు ట్రాక్టర్‌ను ఢీకొట్టడంతో నలుగురు విద్యార్థులు, తిరుపతి జిల్లాలో కారు ప్రమాదంలో ముగ్గురు మహిళలు మరణించారు. 2027 కోసం రోడ్డు భద్రతా లక్ష్యం ప్రకటించిన మరుసటి రోజే ఈ ప్రమాదాలు జరగడంతో ముఖ్యమంత్రి దిగ్భ్రాంతి వ్యక్తం చేసి, వివరాలు తెలుసుకుని నివారణ చర్యలు ఆదేశించారు."
+   }
+  },
+  {
+   "id": "2027-01-02-038",
+   "category": "welfare",
+   "section": "state",
+   "tags": [
+    "crop-insurance",
+    "farmers"
+   ],
+   "headline": {
+    "en": "Rs 3,000 crore plan to clear crop insurance dues; rabi enrolment open, helplines given",
+    "te": "పంట బీమా బకాయిల చెల్లింపునకు రూ.3,000 కోట్ల ప్రణాళిక; రబీ నమోదు కొనసాగుతోంది, హెల్ప్‌లైన్లు ఇవి"
+   },
+   "body": {
+    "en": "The state government has drawn up a Rs 3,000 crore plan, approved by the Centre, to clear crop insurance premium subsidy dues pending since 2022-23 in phases: Rs 500 crore in 2026-27, Rs 1,000 crore in 2027-28 and Rs 1,500 crore in 2028-29, with Rs 250 crore released in advance for the current season. For rabi 2026-27, 4.81 lakh applications from 1.85 lakh farmers covering 7.16 lakh acres have been received so far, and eligible farmers were urged to enrol. Helplines: 1800-180-1551, 155251 and 14447.",
+    "te": "2022-23 నుంచి పెండింగ్‌లో ఉన్న పంట బీమా ప్రీమియం సబ్సిడీ బకాయిలను దశలవారీగా చెల్లించేందుకు కేంద్రం ఆమోదంతో రూ.3,000 కోట్ల ప్రణాళికను రాష్ట్ర ప్రభుత్వం రూపొందించింది: 2026-27లో రూ.500 కోట్లు, 2027-28లో రూ.1,000 కోట్లు, 2028-29లో రూ.1,500 కోట్లు; ప్రస్తుత సీజన్ కోసం రూ.250 కోట్లు ముందస్తుగా విడుదల చేశారు. రబీ 2026-27 కోసం ఇప్పటివరకు 1.85 లక్షల మంది రైతుల నుంచి 7.16 లక్షల ఎకరాలకు 4.81 లక్షల దరఖాస్తులు వచ్చాయి, అర్హులైన రైతులు నమోదు చేసుకోవాలని కోరారు. హెల్ప్‌లైన్లు: 1800-180-1551, 155251, 14447."
+   },
+   "image": {
+    "file": "images/2027-01-02-038.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Farmers in a field. Representative photo.",
+     "te": "పొలంలో రైతులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jubair Bin Iqbal, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-039",
+   "category": "health",
+   "section": "state",
+   "tags": [
+    "health",
+    "infant-mortality"
+   ],
+   "headline": {
+    "en": "Health department gets Rs 150 crore Centre incentive; 28 newborn units planned",
+    "te": "ఆరోగ్య శాఖకు కేంద్రం రూ.150 కోట్ల ప్రోత్సాహకం; 28 నవజాత శిశు విభాగాలు ఏర్పాటు"
+   },
+   "body": {
+    "en": "The state health department has received a Rs 150 crore incentive from the Centre for better performance, including Rs 95 crore under the National Health Mission for 2026-27. Of this, Rs 48.80 crore is for reducing infant mortality from 19 per 1,000 live births in 2023 to 18 in 2024, and Rs 46.20 crore for hospital quality standards, where the state stood second in the country. The funds will help set up 28 newborn stabilisation units, the Health Minister said.",
+    "te": "మెరుగైన పనితీరుకు రాష్ట్ర ఆరోగ్య శాఖకు కేంద్రం నుంచి రూ.150 కోట్ల ప్రోత్సాహకం లభించింది, ఇందులో 2026-27 కోసం జాతీయ ఆరోగ్య మిషన్ కింద రూ.95 కోట్లు ఉన్నాయి. శిశు మరణాల రేటు 2023లో వెయ్యి జననాలకు 19 నుంచి 2024లో 18కి తగ్గినందుకు రూ.48.80 కోట్లు, ఆసుపత్రి నాణ్యతా ప్రమాణాల్లో రాష్ట్రం దేశంలో రెండో స్థానంలో నిలిచినందుకు రూ.46.20 కోట్లు ఇందులో ఉన్నాయి. ఈ నిధులతో 28 నవజాత శిశు స్థిరీకరణ విభాగాలు ఏర్పాటు చేస్తారని ఆరోగ్య మంత్రి తెలిపారు."
+   },
+   "image": {
+    "file": "images/2027-01-02-039.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Medical services. Representative photo.",
+     "te": "వైద్య సేవలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sumita Roy Dutta, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-040",
+   "category": "safety",
+   "section": "state",
+   "tags": [
+    "corruption",
+    "acb"
+   ],
+   "headline": {
+    "en": "161 corruption cases in 2026, up 40 percent; revenue department tops the list",
+    "te": "2026లో 161 అవినీతి కేసులు, 40 శాతం పెరుగుదల; రెవెన్యూ శాఖ అగ్రస్థానంలో"
+   },
+   "body": {
+    "en": "The Anti-Corruption Bureau registered 161 cases against officials in 2026, about 40 percent more than the previous year, and detected disproportionate assets worth Rs 54.18 crore, its annual report says. The revenue department accounted for the most cases, followed by municipal and police departments. Reports differ on how many people were trapped or arrested, and the bureau says its 2027 focus will be transparency and use of technology including AI.",
+    "te": "2026లో అధికారులపై అవినీతి నిరోధక శాఖ 161 కేసులు నమోదు చేసింది, ఇది గత ఏడాది కంటే సుమారు 40 శాతం ఎక్కువ, రూ.54.18 కోట్ల అక్రమ ఆస్తులను గుర్తించినట్లు వార్షిక నివేదిక తెలిపింది. రెవెన్యూ శాఖలో అత్యధిక కేసులు నమోదయ్యాయి, తర్వాత పురపాలక, పోలీసు శాఖలు ఉన్నాయి. ఎంతమంది పట్టుబడ్డారనే దానిపై నివేదికలు భిన్నంగా ఉన్నాయి; 2027లో పారదర్శకత, ఏఐ సహా సాంకేతికత వినియోగంపై దృష్టి పెడతామని శాఖ తెలిపింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-040.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Indian rupee banknotes held in a hand. Representative photo.",
+     "te": "చేతిలో రూపాయి నోట్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Dennis Cortés, CC0"
+   }
+  },
+  {
+   "id": "2027-01-02-041",
+   "category": "civic-works",
+   "section": "state",
+   "tags": [
+    "land-records",
+    "re-survey"
+   ],
+   "headline": {
+    "en": "Land re-survey problems to be resolved by July; tahsildars to meet public every afternoon",
+    "te": "భూమి రీ-సర్వే సమస్యలు జులై నాటికి పరిష్కారం; తహసీల్దార్లు ప్రతిరోజూ మధ్యాహ్నం ప్రజలకు అందుబాటులో"
+   },
+   "body": {
+    "en": "All land re-survey problems in the state will be resolved by July this year and problem-free land records given to people, the Revenue Minister said. Errors in about 10,000 villages have been corrected so far, and correction work is being speeded up in 65 of 113 villages where errors were extensive. Tahsildars must now be available in their offices in the afternoon for the public, and strict action was warned against officials negligent in e-KYC and other duties.",
+    "te": "రాష్ట్రంలో భూమి రీ-సర్వే సమస్యలన్నీ ఈ ఏడాది జులై నాటికి పరిష్కరించి, సమస్యలు లేని భూమి రికార్డులు ప్రజలకు ఇస్తామని రెవెన్యూ మంత్రి తెలిపారు. ఇప్పటివరకు సుమారు 10,000 గ్రామాల్లో లోపాలు సరిదిద్దారు, లోపాలు ఎక్కువగా ఉన్న 113 గ్రామాల్లో 65 గ్రామాల్లో సవరణ పనులు వేగవంతం చేస్తున్నారు. తహసీల్దార్లు ఇకపై మధ్యాహ్నం కార్యాలయాల్లో ప్రజలకు అందుబాటులో ఉండాలి, ఈ-కేవైసీ తదితర విధుల్లో నిర్లక్ష్యం వహించే అధికారులపై కఠిన చర్యలు తీసుకుంటామని హెచ్చరించారు."
+   },
+   "image": {
+    "file": "images/2027-01-02-041.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Government land. Representative photo.",
+     "te": "ప్రభుత్వ భూమి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "iMahesh, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-042",
+   "category": "jobs",
+   "section": "state",
+   "tags": [
+    "promotions",
+    "secretariat-staff"
+   ],
+   "headline": {
+    "en": "Promotion path opened for Swarna Gram and Swarna Ward staff",
+    "te": "స్వర్ణ గ్రామ, స్వర్ణ వార్డు సిబ్బందికి పదోన్నతుల మార్గం"
+   },
+   "body": {
+    "en": "Welfare and education assistants in Swarna Gram and Swarna Ward secretariats can now be promoted or transferred to Junior Assistant and Hostel Welfare Officer Grade-3 posts in departments including social, tribal, BC, women and child and minority welfare, school education and panchayat raj. The posts carry a pay scale of Rs 25,220 to Rs 80,190 and will be filled subject to vacancies, qualifications, seniority and service rules, government orders say.",
+    "te": "స్వర్ణ గ్రామ, స్వర్ణ వార్డు సచివాలయాల్లోని సంక్షేమ, విద్యా సహాయకులు ఇకపై సాంఘిక, గిరిజన, బీసీ, మహిళా శిశు, మైనారిటీ సంక్షేమం, పాఠశాల విద్య, పంచాయతీ రాజ్ తదితర శాఖల్లో జూనియర్ అసిస్టెంట్, హాస్టల్ వెల్ఫేర్ ఆఫీసర్ గ్రేడ్-3 పోస్టులకు పదోన్నతి లేదా బదిలీ పొందవచ్చు. ఈ పోస్టుల వేతన శ్రేణి రూ.25,220 నుంచి రూ.80,190 వరకు ఉంటుంది, ఖాళీలు, అర్హతలు, సీనియారిటీ, సర్వీసు నిబంధనలకు లోబడి భర్తీ చేస్తారని ప్రభుత్వ ఉత్తర్వులు తెలిపాయి."
+   },
+   "image": {
+    "file": "images/2027-01-02-042.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Village administration staff. Representative photo.",
+     "te": "గ్రామ పరిపాలన సిబ్బంది. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-043",
+   "category": "jobs",
+   "section": "state",
+   "tags": [
+    "pension",
+    "employees"
+   ],
+   "headline": {
+    "en": "Deadline to switch to old pension scheme extended to January 15",
+    "te": "పాత పింఛను విధానానికి మారే గడువు జనవరి 15 వరకు పొడిగింపు"
+   },
+   "body": {
+    "en": "The one-time option for contributory pension scheme employees to switch to the Old Pension Scheme has been extended to January 15. The earlier deadline was December 31, and difficulties in uploading records were cited for the extension. Eligible employees, retirees and family pensioners can apply through the portal, which one report says will be available from January 7.",
+    "te": "కంట్రిబ్యూటరీ పింఛను విధానంలోని ఉద్యోగులు పాత పింఛను విధానానికి మారే ఒకసారి అవకాశాన్ని జనవరి 15 వరకు పొడిగించారు. మునుపటి గడువు డిసెంబర్ 31, రికార్డులు అప్‌లోడ్ చేయడంలో ఇబ్బందుల వల్ల పొడిగించినట్లు తెలిపారు. అర్హులైన ఉద్యోగులు, పదవీ విరమణ చేసినవారు, కుటుంబ పింఛనుదారులు పోర్టల్ ద్వారా దరఖాస్తు చేసుకోవచ్చు, పోర్టల్ జనవరి 7 నుంచి అందుబాటులో ఉంటుందని ఒక నివేదిక తెలిపింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-043.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A pension beneficiary. Representative photo.",
+     "te": "పింఛను లబ్ధిదారు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Jahnvi Verma, Pexels"
+   }
+  },
+  {
+   "id": "2027-01-02-044",
+   "category": "civic-works",
+   "section": "state",
+   "tags": [
+    "panchayats",
+    "awards"
+   ],
+   "headline": {
+    "en": "Four AP panchayats win national awards, to get Rs 3.50 crore in incentives",
+    "te": "నాలుగు ఏపీ పంచాయతీలకు జాతీయ అవార్డులు, రూ.3.50 కోట్ల ప్రోత్సాహకాలు"
+   },
+   "body": {
+    "en": "Four gram panchayats in Andhra Pradesh have won national panchayat awards for 2026 and will receive Rs 3.50 crore in incentives for development works. The winning panchayats are Boravanipeta in Srikakulam district, Navara Gudem in Krishna district, Saranabandi in Sri Sathya Sai district and Nainaru in Chittoor district. The Chief Minister called the awards recognition of the panchayats' progress.",
+    "te": "ఆంధ్రప్రదేశ్‌లోని నాలుగు గ్రామ పంచాయతీలు 2026 జాతీయ పంచాయతీ అవార్డులు గెలుచుకున్నాయి, అభివృద్ధి పనుల కోసం రూ.3.50 కోట్ల ప్రోత్సాహకాలు పొందుతాయి. శ్రీకాకుళం జిల్లా బొరవానిపేట, కృష్ణా జిల్లా నవర గూడెం, శ్రీ సత్యసాయి జిల్లా శరణబండి, చిత్తూరు జిల్లా నైనారు పంచాయతీలు విజేతలు. ఈ అవార్డులు పంచాయతీల పురోగతికి గుర్తింపు అని ముఖ్యమంత్రి తెలిపారు."
+   },
+   "image": {
+    "file": "images/2027-01-02-044.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A village school campus. Representative photo.",
+     "te": "గ్రామ పాఠశాల ప్రాంగణం. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "મિહિર, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-045",
+   "category": "weather",
+   "section": "national",
+   "tags": [
+    "avalanche",
+    "snow",
+    "rescue"
+   ],
+   "headline": {
+    "en": "Gurez avalanche toll rises to 72, 10 still missing; inquiry into delayed protective barriers",
+    "te": "గురేజ్ మంచు చరియ మృతుల సంఖ్య 72కి పెరిగింది, 10 మంది గల్లంతు; రక్షణ గోడల ఆలస్యంపై విచారణ"
+   },
+   "body": {
+    "en": "The death toll from avalanches in the Gurez area of Jammu and Kashmir has risen to 72, with 10 people still missing; 47 bodies were recovered in GG Sheikh village and 13 more in another village, while rescue and relief operations continued and avalanche warnings were issued for 12 more districts. The Jammu and Kashmir government has ordered a seven-day inquiry into the alleged delay in forest clearance for protective avalanche barriers at GG Sheikh village, for which an application was submitted in October.",
+    "te": "జమ్మూ కశ్మీర్‌లోని గురేజ్ ప్రాంతంలో మంచు చరియల వల్ల మరణించినవారి సంఖ్య 72కి పెరిగింది, 10 మంది ఇంకా గల్లంతయ్యారు; జీజీ షేక్ గ్రామంలో 47 మృతదేహాలు, మరో గ్రామంలో 13 మృతదేహాలు వెలికితీశారు, సహాయక చర్యలు కొనసాగుతున్నాయి, మరో 12 జిల్లాలకు మంచు చరియల హెచ్చరికలు జారీ చేశారు. జీజీ షేక్ గ్రామంలో రక్షణ మంచు గోడల కోసం అటవీ అనుమతి ఆలస్యమైందనే ఆరోపణలపై ఏడు రోజుల విచారణకు జమ్మూ కశ్మీర్ ప్రభుత్వం ఆదేశించింది, ఈ అనుమతి కోసం అక్టోబర్‌లోనే దరఖాస్తు చేశారు."
+   }
+  },
+  {
+   "id": "2027-01-02-046",
+   "category": "other",
+   "section": "national",
+   "tags": [
+    "currency",
+    "rbi"
+   ],
+   "headline": {
+    "en": "Rs 10, Rs 20 and Rs 100 notes to get stronger security features; old notes stay valid",
+    "te": "రూ.10, రూ.20, రూ.100 నోట్లకు మరింత బలమైన భద్రతా లక్షణాలు; పాత నోట్లు చెల్లుబాటులోనే ఉంటాయి"
+   },
+   "body": {
+    "en": "The Reserve Bank will issue Rs 10, Rs 20 and Rs 100 notes with enhanced security features and no change in design or colour. The Rs 10 and Rs 20 notes will have a clearer watermark and fluorescent security fibres, while the Rs 100 note will get a transparent protective coating against dirt and moisture to make it last longer. Existing notes will continue to be legal tender and need not be exchanged.",
+    "te": "డిజైన్, రంగు మార్చకుండా మెరుగైన భద్రతా లక్షణాలతో రూ.10, రూ.20, రూ.100 నోట్లను రిజర్వ్ బ్యాంక్ జారీ చేయనుంది. రూ.10, రూ.20 నోట్లపై స్పష్టమైన వాటర్‌మార్క్, ఫ్లోరోసెంట్ భద్రతా పీచులు ఉంటాయి, రూ.100 నోటుపై మురికి, తేమ నుంచి రక్షణ కోసం పారదర్శక పూత వేస్తారు, దీనివల్ల నోటు ఎక్కువ కాలం మన్నుతుంది. ప్రస్తుత నోట్లు చట్టబద్ధంగా చెల్లుబాటులోనే ఉంటాయి, మార్చుకోవాల్సిన అవసరం లేదు."
+   },
+   "image": {
+    "file": "images/2027-01-02-046.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Indian rupee banknotes held in a hand. Representative photo.",
+     "te": "చేతిలో రూపాయి నోట్లు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Sourabh Jatav, Pexels License (free for personal/commercial use; attribution not required, appreciated)"
+   }
+  },
+  {
+   "id": "2027-01-02-047",
+   "category": "transport",
+   "section": "national",
+   "tags": [
+    "railways",
+    "tickets"
+   ],
+   "headline": {
+    "en": "New railway reservation system by May 15; 1.5 lakh tickets a minute, berth choice promised",
+    "te": "మే 15 నాటికి కొత్త రైల్వే రిజర్వేషన్ విధానం; నిమిషానికి 1.5 లక్షల టిక్కెట్లు, బెర్త్ ఎంపిక అవకాశం"
+   },
+   "body": {
+    "en": "Indian Railways will replace its 40-year-old passenger reservation system with a completely new system by May 15, the Railway Minister said. Ticket booking capacity will rise from 25,000 to 1.5 lakh tickets a minute, and passengers will get the opportunity to choose berths of their liking. New Amrit Bharat trains are also being introduced in January, one report said.",
+    "te": "40 ఏళ్ల నాటి ప్రయాణికుల రిజర్వేషన్ విధానాన్ని మే 15 నాటికి పూర్తిగా కొత్త విధానంతో మార్చనున్నట్లు రైల్వే మంత్రి తెలిపారు. టిక్కెట్ల బుకింగ్ సామర్థ్యం నిమిషానికి 25,000 నుంచి 1.5 లక్షలకు పెరుగుతుంది, ప్రయాణికులు తమకు నచ్చిన బెర్త్‌ను ఎంచుకునే అవకాశం కూడా ఉంటుంది. జనవరిలో కొత్త అమృత్ భారత్ రైళ్లు కూడా ప్రవేశపెడుతున్నారని ఒక నివేదిక తెలిపింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-047.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A train at a station. Representative photo.",
+     "te": "స్టేషన్‌లో రైలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-048",
+   "category": "transport",
+   "section": "national",
+   "tags": [
+    "railways",
+    "penalties"
+   ],
+   "headline": {
+    "en": "Stealing railway linen or damaging seats now punishable under amended law",
+    "te": "రైల్వే దుప్పట్లు దొంగిలించినా, సీట్లు ధ్వంసం చేసినా సవరించిన చట్టం కింద శిక్ష"
+   },
+   "body": {
+    "en": "Railway authorities can now impose penalties for offences such as stone-pelting at trains, stealing linen and deliberately damaging seats and berths, after the Railway Amendment Act came into force with presidential assent. The law also provides a framework for high-speed railway systems, empowers the Railway Protection Force to investigate specified offences, and brings malicious wrecking of trains under the national investigation agency law. A railway employees' federation has opposed the amendment, calling it a route to privatisation and demanding its withdrawal.",
+    "te": "రాష్ట్రపతి ఆమోదంతో రైల్వే సవరణ చట్టం అమల్లోకి వచ్చిన తర్వాత, రైళ్లపై రాళ్లు విసరడం, దుప్పట్లు దొంగిలించడం, సీట్లు, బెర్త్‌లను ఉద్దేశపూర్వకంగా ధ్వంసం చేయడం వంటి నేరాలకు రైల్వే అధికారులు ఇకపై జరిమానాలు విధించవచ్చు. అధిక వేగ రైల్వే వ్యవస్థల కోసం చట్టంలో నిబంధనలు ఉన్నాయి, కొన్ని నేరాలను దర్యాప్తు చేసే అధికారం రైల్వే రక్షణ దళానికి ఇచ్చారు, రైళ్లను ఉద్దేశపూర్వకంగా ధ్వంసం చేయడాన్ని జాతీయ దర్యాప్తు సంస్థ చట్టం పరిధిలోకి తెచ్చారు. ఈ సవరణ ప్రైవేటీకరణకు దారితీస్తుందని రైల్వే ఉద్యోగుల సమాఖ్య వ్యతిరేకించి, ఉపసంహరించుకోవాలని డిమాండ్ చేసింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-048.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Railway tracks and a train. Representative photo.",
+     "te": "రైల్వే పట్టాలు, రైలు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Pinakpani, CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "2027-01-02-049",
+   "category": "education",
+   "section": "national",
+   "tags": [
+    "students",
+    "exams"
+   ],
+   "headline": {
+    "en": "Pariksha Pe Charcha registrations open till January 23 for students, parents, teachers",
+    "te": "విద్యార్థులు, తల్లిదండ్రులు, ఉపాధ్యాయుల కోసం పరీక్షా పే చర్చా నమోదులు జనవరి 23 వరకు"
+   },
+   "body": {
+    "en": "Online registrations have opened for the 10th edition of Pariksha Pe Charcha 2027, with students up to class 12, parents and teachers eligible to apply until January 23. Registrations are through a multiple-choice question competition on the MyGov portal, the education ministry said.",
+    "te": "పరీక్షా పే చర్చా 2027 పదో ఎడిషన్ కోసం ఆన్‌లైన్ నమోదులు ప్రారంభమయ్యాయి, 12వ తరగతి వరకు విద్యార్థులు, తల్లిదండ్రులు, ఉపాధ్యాయులు జనవరి 23 వరకు దరఖాస్తు చేసుకోవచ్చు. మైగవ్ పోర్టల్‌లో బహుళైచ్ఛిక ప్రశ్నల పోటీ ద్వారా నమోదులు జరుగుతాయని విద్యా మంత్రిత్వ శాఖ తెలిపింది."
+   },
+   "image": {
+    "file": "images/2027-01-02-049.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "Students preparing for examinations. Representative photo.",
+     "te": "పరీక్షలకు సిద్ధమవుతున్న విద్యార్థులు. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Alison wood, CC BY 3.0"
+   }
+  },
+  {
+   "id": "2027-01-02-050",
+   "category": "safety",
+   "section": "national",
+   "tags": [
+    "insurance",
+    "traffic"
+   ],
+   "headline": {
+    "en": "Motor insurance premium may rise with traffic violations, fall for clean record",
+    "te": "ట్రాఫిక్ ఉల్లంఘనలతో మోటారు బీమా ప్రీమియం పెరగవచ్చు, ఉల్లంఘనలు లేకపోతే తగ్గవచ్చు"
+   },
+   "body": {
+    "en": "The Centre has proposed linking third-party motor insurance premiums to traffic violations in draft rules. One to five violations in a year would add 1 percent to the premium and more than five would add 2 percent, while drivers with no violations would get a 1 to 2 percent discount. The draft applies to two-wheelers and cars.",
+    "te": "ట్రాఫిక్ ఉల్లంఘనలకు థర్డ్ పార్టీ మోటారు బీమా ప్రీమియంను అనుసంధానించాలని కేంద్రం ముసాయిదా నిబంధనల్లో ప్రతిపాదించింది. ఏడాదిలో ఒకటి నుంచి ఐదు ఉల్లంఘనలకు ప్రీమియంపై 1 శాతం, ఐదుకు మించితే 2 శాతం అదనంగా వసూలు చేస్తారు, ఉల్లంఘనలు లేనివారికి 1 నుంచి 2 శాతం రాయితీ ఇస్తారు. ఈ ముసాయిదా ద్విచక్ర వాహనాలు, కార్లకు వర్తిస్తుంది."
+   },
+   "image": {
+    "file": "images/2027-01-02-050.jpg",
+    "kind": "photo",
+    "caption": {
+     "en": "A road with vehicles. Representative photo.",
+     "te": "వాహనాలతో రహదారి. ప్రాతినిధ్య చిత్రం."
+    },
+    "credit": "Trishik Bose, Pexels"
+   }
+  },
+  {
+   "id": "2027-01-02-051",
+   "category": "other",
+   "section": "national",
+   "tags": [
+    "aadhaar",
+    "documents"
+   ],
+   "headline": {
+    "en": "Aadhaar document update deadline extended; free update for old documents",
+    "te": "ఆధార్ పత్రాల నవీకరణ గడువు పొడిగింపు; పాత పత్రాలకు ఉచిత నవీకరణ"
+   },
+   "body": {
+    "en": "The deadline for updating Aadhaar documents has been extended, with the free update facility available through December 31, 2027 for documents older than 10 years, a report said. People whose identity and address documents were issued more than a decade ago can use the facility to keep their Aadhaar details current.",
+    "te": "ఆధార్ పత్రాల నవీకరణ గడువును పొడిగించారు, 10 ఏళ్లకు మించిన పాత పత్రాలకు డిసెంబర్ 31, 2027 వరకు ఉచిత నవీకరణ సదుపాయం ఉంటుందని ఒక నివేదిక తెలిపింది. గుర్తింపు, చిరునామా పత్రాలు దశాబ్దం క్రితం జారీ అయినవారు ఈ సదుపాయంతో తమ ఆధార్ వివరాలను తాజాగా ఉంచుకోవచ్చు."
+   }
+  },
+  {
+   "id": "2027-01-02-052",
+   "category": "other",
+   "section": "national",
+   "tags": [
+    "lpg",
+    "prices"
+   ],
+   "headline": {
+    "en": "Commercial LPG cylinder prices raised by Rs 12 to Rs 20",
+    "te": "వాణిజ్య ఎల్‌పీజీ సిలిండర్ ధరలు రూ.12 నుంచి రూ.20 వరకు పెరిగాయి"
+   },
+   "body": {
+    "en": "Commercial LPG cylinder prices have been raised by Rs 12 to Rs 20, a report said. A 19 kg commercial cylinder now costs about Rs 2,840.50 in Delhi, with prices varying by city. Hotels, eateries and other commercial users will bear the increase.",
+    "te": "వాణిజ్య ఎల్‌పీజీ సిలిండర్ ధరలను రూ.12 నుంచి రూ.20 వరకు పెంచారని ఒక నివేదిక తెలిపింది. 19 కిలోల వాణిజ్య సిలిండర్ ధర ఢిల్లీలో సుమారు రూ.2,840.50గా ఉంది, నగరాన్ని బట్టి ధరలు మారుతాయి. హోటళ్లు, తినుబండారాల దుకాణాలు, ఇతర వాణిజ్య వినియోగదారులపై ఈ పెరుగుదల భారం పడుతుంది."
+   }
+  }
+ ]
+}

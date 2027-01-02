@@ -37,6 +37,12 @@
    "path": "vizianagaram/2027/2027-01/2027-01-01.json",
    "brief_count": 82,
    "corrected": false
+  },
+  {
+   "date": "2027-01-02",
+   "path": "vizianagaram/2027/2027-01/2027-01-02.json",
+   "brief_count": 93,
+   "corrected": false
   }
  ],
  "held_dates": []

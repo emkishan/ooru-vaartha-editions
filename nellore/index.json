@@ -37,6 +37,12 @@
    "path": "nellore/2027/2027-01/2027-01-01.json",
    "brief_count": 65,
    "corrected": false
+  },
+  {
+   "date": "2027-01-02",
+   "path": "nellore/2027/2027-01/2027-01-02.json",
+   "brief_count": 76,
+   "corrected": false
   }
  ],
  "held_dates": []
